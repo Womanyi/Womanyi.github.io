@@ -158,6 +158,11 @@ async function main() {
       title: document.title,
       lang: document.documentElement.lang,
       cards: document.querySelectorAll('#projectGrid .project-card').length,
+      privateCards: document.querySelectorAll('#privateGrid .private-card').length,
+      privateTitles: Array.from(document.querySelectorAll('#privateGrid .private-card__title')).map(e => e.textContent),
+      mailLinks: document.querySelectorAll('a[href^="mailto:"]').length,
+      directDownloads: document.querySelectorAll('a[href*="releases/download"], a[href*="releases/latest"]').length,
+      leakedRepo: /wode-backup/i.test(document.documentElement.outerHTML),
       feedItems: document.querySelectorAll('#feedList .feed-item').length,
       feedCount: document.querySelector('#feedCount').textContent,
       siteLog: document.querySelectorAll('#siteLogList .sitelog__item').length,
@@ -171,11 +176,14 @@ async function main() {
     check('标题与语言正确', d.title.includes('涟光集') && d.lang === 'zh-CN', d.title);
     check('7 张项目卡片、3 组精选速览', d.cards === 7 && d.showcase === 3, `cards=${d.cards} showcase=${d.showcase}`);
     check('更新日志默认折叠显示 5 条 / 共 16 条', d.feedItems === 5 && d.feedCount === '16', `items=${d.feedItems} count=${d.feedCount}`);
-    check('本站日志 1 条', d.siteLog === 1);
+    check('私有星藏 2 张卡片（番茄书阁 Windows / Android）', d.privateCards === 2 && d.privateTitles.some(t => t.includes('Windows')) && d.privateTitles.some(t => t.includes('Android')), d.privateTitles.join(' / '));
+    check('全站无直接下载链接、存在邮件联系入口', d.directDownloads === 0 && d.mailLinks > 0, `direct=${d.directDownloads} mailto=${d.mailLinks}`);
+    check('页面不包含被排除的 wode-backup 仓库', d.leakedRepo === false);
+    check('本站日志 2 条（v1.1.0 / v1.0.0）', d.siteLog === 2, `log=${d.siteLog}`);
     check('桌面 1440px 无横向溢出', d.overflow <= 1, `overflow=${d.overflow}`);
     check('字体加载成功（子集 woff2）', d.fonts.display && d.fonts.script, JSON.stringify(d.fonts));
     check('首屏主视觉图片加载成功', !!d.heroImg);
-    check('数据统计与实际一致（7/16/42）', d.totals.repos === 7 && d.totals.releases === 16 && d.totals.assets === 42, JSON.stringify(d.totals));
+    check('数据统计与实际一致（公开 7 / 16 / 42，私有 2 个 9 个版本，合计 9 个作品）', d.totals.repos === 7 && d.totals.releases === 16 && d.totals.assets === 42 && d.totals.privateRepos === 2 && d.totals.privateReleases === 9 && d.totals.totalWorks === 9, JSON.stringify(d.totals));
 
     // 等待数字动画结束
     await sleep(1500);
@@ -209,12 +217,15 @@ async function main() {
       gallery: document.querySelectorAll('#modalContent .gal-item').length,
       highlights: document.querySelectorAll('#modalContent .pd-highlights li').length,
       meta: document.querySelectorAll('#modalContent .pd-meta__item').length,
+      downloadTitle: (document.querySelector('#pd-downloads h3') || {}).textContent || '',
+      direct: document.querySelectorAll('#modalContent a[href*="releases/download"], #modalContent a[href*="releases/latest"]').length,
       bodyLocked: document.body.classList.contains('no-scroll'),
       hash: location.hash
     })`);
     check('涟音 BiliDown 弹层打开且锁定页面滚动', bili.open && bili.aria === 'false' && bili.bodyLocked && bili.hash === '#project/bili', `hash=${bili.hash}`);
     check('弹层标题正确', /涟音 BiliDown/.test(bili.title || ''), bili.title);
-    check('最新 Release 5 个附件全部列出并指向 GitHub Releases', bili.assets.length === 5 && bili.assets.every((a) => /^https:\/\/github\.com\/Womanyi\/BiliBilidownload-YIMAN\/releases\/download\//.test(a.href)), bili.assets.map((a) => a.name + ' ' + a.size).join(' | '));
+    check('最新 5 个文件全部列出，获取按钮均为预填内容的邮件链接', bili.assets.length === 5 && bili.assets.every((a) => a.href.startsWith('mailto:womanyi2023@outlook.com?') && decodeURIComponent(a.href).includes(a.name) && decodeURIComponent(a.href).includes('涟音 BiliDown')), bili.assets.map((a) => a.name + ' ' + a.size).join(' | '));
+    check('弹层获取区标题为「获取安装包」且无直接下载链接', bili.downloadTitle === '获取安装包' && bili.direct === 0, bili.downloadTitle);
     check('附件说明与大小已生成', bili.assets.every((a) => a.desc && a.size), bili.assets.map((a) => a.desc).join(' / '));
     check('画廊 8 张、亮点 5 条、信息条 5 项', bili.gallery === 8 && bili.highlights === 5 && bili.meta === 5, `gal=${bili.gallery} hl=${bili.highlights} meta=${bili.meta}`);
     await screenshot('screenshot-project.png');
@@ -235,10 +246,16 @@ async function main() {
     check('再按 Esc 关闭弹层并解除滚动锁定', !state.modal && !state.locked && state.hash === '', JSON.stringify(state));
 
     // 遍历所有项目
-    const allProjects = await evalJS(`(async()=>{ const out=[]; const sleep=ms=>new Promise(r=>setTimeout(r,ms)); for(const p of window.CY_HOME_DATA.projects){ const btn=document.querySelector('#projectGrid [data-detail="'+p.id+'"]'); if(!btn){ out.push({id:p.id,missing:true}); continue; } btn.click(); await sleep(90); const modal=document.querySelector('#projectModal'); const dls=Array.from(modal.querySelectorAll('.dl-item__btn')).map(a=>a.getAttribute('href')); out.push({ id:p.id, open:modal.classList.contains('is-open'), title:(document.querySelector('#modalTitle')||{}).textContent||'', assets:dls, expectedAssets:p.releases[0].assets.length, expectedPrefix:'https://github.com/Womanyi/'+p.repo+'/releases/download/', history:modal.querySelectorAll('.pd-hist').length, expectedHistory:p.releaseCount, gallery:modal.querySelectorAll('.gal-item').length, expectedGallery:p.gallery.length, highlights:modal.querySelectorAll('.pd-highlights li').length, notice:((modal.querySelector('.pd-notice')||{}).textContent||'').length }); document.dispatchEvent(new KeyboardEvent('keydown',{key:'Escape',bubbles:true})); await sleep(80); } return out; })()`);
+    const allProjects = await evalJS(`(async()=>{ const out=[]; const sleep=ms=>new Promise(r=>setTimeout(r,ms)); for(const p of window.CY_HOME_DATA.projects){ const btn=document.querySelector('#projectGrid [data-detail="'+p.id+'"]'); if(!btn){ out.push({id:p.id,missing:true}); continue; } btn.click(); await sleep(90); const modal=document.querySelector('#projectModal'); const dls=Array.from(modal.querySelectorAll('.dl-item__btn')).map(a=>a.getAttribute('href')); out.push({ id:p.id, open:modal.classList.contains('is-open'), title:(document.querySelector('#modalTitle')||{}).textContent||'', assets:dls, expectedAssets:p.releases[0].assets.length, assetsOk:dls.every(h=>h.startsWith('mailto:womanyi2023@outlook.com?') && decodeURIComponent(h).includes(p.name)), history:modal.querySelectorAll('.pd-hist').length, expectedHistory:p.releaseCount, historyLinks:modal.querySelectorAll('.pd-hist a').length, gallery:modal.querySelectorAll('.gal-item').length, expectedGallery:p.gallery.length, highlights:modal.querySelectorAll('.pd-highlights li').length, notice:((modal.querySelector('.pd-notice')||{}).textContent||'').length, direct:modal.querySelectorAll('a[href*="releases/download"], a[href*="releases/latest"]').length }); document.dispatchEvent(new KeyboardEvent('keydown',{key:'Escape',bubbles:true})); await sleep(80); } return out; })()`);
     for (const p of allProjects) {
-      const ok = !p.missing && p.open && p.assets.length === p.expectedAssets && p.assets.every((u) => u.startsWith(p.expectedPrefix) && u.includes('/releases/download/')) && p.history === p.expectedHistory && p.gallery === p.expectedGallery && p.highlights > 0 && p.notice > 10;
-      check(`项目 ${p.id}：弹层 / 附件 ${p.expectedAssets} / 版本 ${p.expectedHistory} / 图文 ${p.expectedGallery}`, ok, ok ? p.title : JSON.stringify(p));
+      const ok = !p.missing && p.open && p.assets.length === p.expectedAssets && p.assetsOk && p.direct === 0 && p.history === p.expectedHistory && p.historyLinks === p.expectedHistory && p.gallery === p.expectedGallery && p.highlights > 0 && p.notice > 10;
+      check(`公开项目 ${p.id}：弹层 / 邮件获取 ${p.expectedAssets} / 版本 ${p.expectedHistory} / 图文 ${p.expectedGallery}`, ok, ok ? p.title : JSON.stringify(p));
+    }
+
+    const privateProjects = await evalJS(`(async()=>{ const out=[]; const sleep=ms=>new Promise(r=>setTimeout(r,ms)); for(const p of window.CY_HOME_DATA.privateProjects){ const btn=document.querySelector('#privateGrid [data-detail="'+p.id+'"]'); if(!btn){ out.push({id:p.id,missing:true}); continue; } btn.click(); await sleep(100); const modal=document.querySelector('#projectModal'); const dls=Array.from(modal.querySelectorAll('.dl-item__btn')).map(a=>a.getAttribute('href')); out.push({ id:p.id, open:modal.classList.contains('is-open'), title:(document.querySelector('#modalTitle')||{}).textContent||'', assets:dls, expectedAssets:p.releases[0].assets.length, assetsOk:dls.every(h=>h.startsWith('mailto:womanyi2023@outlook.com?') && decodeURIComponent(h).includes(p.name)), history:modal.querySelectorAll('.pd-hist').length, expectedHistory:p.releaseCount, historyLinks:modal.querySelectorAll('.pd-hist a').length, gallery:modal.querySelectorAll('.gal-item').length, expectedGallery:p.gallery.length, highlights:modal.querySelectorAll('.pd-highlights li').length, notice:((modal.querySelector('.pd-notice')||{}).textContent||'').length, downloadTitle:(modal.querySelector('#pd-downloads h3')||{}).textContent||'', metaText:Array.from(modal.querySelectorAll('.pd-meta__item')).map(e=>e.textContent).join('|'), githubLinks:modal.querySelectorAll('a[href*="github.com"]').length, direct:modal.querySelectorAll('a[href*="releases/"]').length }); document.dispatchEvent(new KeyboardEvent('keydown',{key:'Escape',bubbles:true})); await sleep(80); } return out; })()`);
+    for (const p of privateProjects) {
+      const ok = !p.missing && p.open && /番茄书阁/.test(p.title) && p.assets.length === p.expectedAssets && p.assetsOk && p.direct === 0 && p.history === p.expectedHistory && p.historyLinks === 0 && p.githubLinks === 0 && p.gallery === p.expectedGallery && p.highlights >= 5 && p.notice > 10 && p.downloadTitle === '获取方式' && p.metaText.includes('仓库状态') && p.metaText.includes('私有仓库（不公开）');
+      check(`私有项目 ${p.id}：弹层 / 邮件获取 ${p.expectedAssets} / 版本 ${p.expectedHistory} / 无仓库·Release链接`, ok, ok ? p.title : JSON.stringify(p));
     }
 
     console.log('\n[4] 更新日志与本站日志');
@@ -251,7 +268,7 @@ async function main() {
     await click('[data-feed-proj="all"]'); await sleep(400);
     await click('#tabSite'); await sleep(350);
     feed = await evalJS(`({ feedHidden: document.querySelector('#panelFeed').hidden, siteHidden: document.querySelector('#panelSite').hidden, log: document.querySelectorAll('#siteLogList .sitelog__item').length, ver: document.querySelector('.sitelog__ver').textContent })`);
-    check('切换到本站日志并显示 v1.0.0', feed.feedHidden && !feed.siteHidden && feed.log === 1 && feed.ver === 'v1.0.0', JSON.stringify(feed));
+    check('切换到本站日志并显示 2 条（最新 v1.1.0）', feed.feedHidden && !feed.siteHidden && feed.log === 2 && feed.ver === 'v1.1.0', JSON.stringify(feed));
     await click('#tabFeed'); await sleep(300);
 
     console.log('\n[5] 主题切换与持久化');
@@ -271,8 +288,8 @@ async function main() {
     await setViewport(390, 844, true);
     await goto(base + '/');
     await sleep(700);
-    let mob = await evalJS(`({ overflow: document.documentElement.scrollWidth - window.innerWidth, cards: document.querySelectorAll('#projectGrid .project-card').length, heroTitle: getComputedStyle(document.querySelector('.hero__title')).fontSize, ghHidden: getComputedStyle(document.querySelector('.header__github')).display === 'none' })`);
-    check('手机 390px 无横向溢出、卡片齐全', mob.overflow <= 1 && mob.cards === 7, JSON.stringify(mob));
+    let mob = await evalJS(`({ overflow: document.documentElement.scrollWidth - window.innerWidth, cards: document.querySelectorAll('#projectGrid .project-card').length, privateCards: document.querySelectorAll('#privateGrid .private-card').length, heroTitle: getComputedStyle(document.querySelector('.hero__title')).fontSize, ghHidden: getComputedStyle(document.querySelector('.header__github')).display === 'none' })`);
+    check('手机 390px 无横向溢出、公开 7 张 + 私有 2 张卡片齐全', mob.overflow <= 1 && mob.cards === 7 && mob.privateCards === 2, JSON.stringify(mob));
     await click('#navToggle'); await sleep(350);
     let nav = await evalJS(`({ open: document.querySelector('#siteNav').classList.contains('is-open'), exp: document.querySelector('#navToggle').getAttribute('aria-expanded'), vis: getComputedStyle(document.querySelector('#siteNav')).display })`);
     check('手机端汉堡菜单可展开', nav.open && nav.exp === 'true' && nav.vis !== 'none', JSON.stringify(nav));

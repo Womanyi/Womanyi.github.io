@@ -5,10 +5,10 @@ window.CY_HOME_DATA = {
     "nameEn": "Cyrene Home",
     "title": "涟光集 · Cyrene Home｜ManYi（LuLu）的个人作品集",
     "tagline": "把散落的灵感，酿成可以握住的星光",
-    "description": "涟光集是 ManYi（LuLu）的个人作品集：独立开发 Android、Windows 应用与 DeepSeek Harness 插件——Chatsuper（昔涟）、GithubUP、涟音 BiliDown、涟舟 FTP、SetupForge 等，附图文介绍与 GitHub Release 下载。",
+    "description": "涟光集是 ManYi（LuLu）的个人作品集：独立开发 Android、Windows 应用与 DeepSeek Harness 插件——Chatsuper（昔涟）、GithubUP、涟音 BiliDown、涟舟 FTP、SetupForge 等，另有私有仓库作品番茄书阁（Windows / Android）的介绍；获取安装包请邮件联系。",
     "url": "https://womanyi.github.io/",
-    "version": "v1.0.0",
-    "updated": "2026-12-29",
+    "version": "v1.1.0",
+    "updated": "2026-12-30",
     "keywords": "ManYi, LuLu, Womanyi, 涟光集, Cyrene Home, 昔涟主题, 个人主页, 作品集, GithubUP, 涟音 BiliDown, 涟舟 FTP, SetupForge, Dsh-Retry, Chatsuper",
     "author": {
       "name": "ManYi（LuLu）",
@@ -68,15 +68,17 @@ window.CY_HOME_DATA = {
     "把灵感",
     "酿成握得住的星光"
   ],
-  "generatedAt": "2026-12-29T14:30:27.214Z",
+  "generatedAt": "2026-12-29T16:08:44.582Z",
   "snapshotAt": "2026-12-29T14:16:06.655Z",
   "totals": {
     "repos": 7,
     "releases": 16,
     "assets": 42,
     "platforms": 3,
-    "downloads": 26,
-    "stars": 1
+    "stars": 1,
+    "privateRepos": 2,
+    "privateReleases": 9,
+    "totalWorks": 9
   },
   "projects": [
     {
@@ -164,11 +166,7 @@ window.CY_HOME_DATA = {
           "assets": [
             {
               "name": "DeepSeekxCyrene-14.7.2.apk",
-              "size": 41644949,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadCount": 3,
-              "updatedAt": "2026-12-27T06:22:27Z",
-              "url": "https://github.com/Womanyi/CyreneChatAndroid/releases/download/v14.7.2/DeepSeekxCyrene-14.7.2.apk"
+              "size": 41644949
             }
           ],
           "note": {
@@ -256,27 +254,15 @@ window.CY_HOME_DATA = {
           "assets": [
             {
               "name": "Dsh-GitHub-UP-0.8.0-standalone-plugin.zip",
-              "size": 190527036,
-              "contentType": "application/octet-stream",
-              "downloadCount": 0,
-              "updatedAt": "2026-12-28T15:42:03Z",
-              "url": "https://github.com/Womanyi/GithubUP/releases/download/v0.8.0/Dsh-GitHub-UP-0.8.0-standalone-plugin.zip"
+              "size": 190527036
             },
             {
               "name": "GithubUP-0.8.0-win-x64-fdd-portable.7z",
-              "size": 97214180,
-              "contentType": "application/octet-stream",
-              "downloadCount": 0,
-              "updatedAt": "2026-12-27T22:47:27Z",
-              "url": "https://github.com/Womanyi/GithubUP/releases/download/v0.8.0/GithubUP-0.8.0-win-x64-fdd-portable.7z"
+              "size": 97214180
             },
             {
               "name": "GithubUP-0.8.0-win-x64-fdd-setup.exe",
-              "size": 100851789,
-              "contentType": "application/octet-stream",
-              "downloadCount": 0,
-              "updatedAt": "2026-12-27T22:46:09Z",
-              "url": "https://github.com/Womanyi/GithubUP/releases/download/v0.8.0/GithubUP-0.8.0-win-x64-fdd-setup.exe"
+              "size": 100851789
             }
           ],
           "note": {
@@ -296,19 +282,11 @@ window.CY_HOME_DATA = {
           "assets": [
             {
               "name": "GithubUP-0.7.0-win-x64-fdd-portable.7z",
-              "size": 97190856,
-              "contentType": "application/octet-stream",
-              "downloadCount": 1,
-              "updatedAt": "2026-12-27T15:08:30Z",
-              "url": "https://github.com/Womanyi/GithubUP/releases/download/v0.7.0/GithubUP-0.7.0-win-x64-fdd-portable.7z"
+              "size": 97190856
             },
             {
               "name": "GithubUP-0.7.0-win-x64-fdd-setup.exe",
-              "size": 100827537,
-              "contentType": "application/octet-stream",
-              "downloadCount": 1,
-              "updatedAt": "2026-12-27T15:07:00Z",
-              "url": "https://github.com/Womanyi/GithubUP/releases/download/v0.7.0/GithubUP-0.7.0-win-x64-fdd-setup.exe"
+              "size": 100827537
             }
           ],
           "note": {
@@ -328,19 +306,11 @@ window.CY_HOME_DATA = {
           "assets": [
             {
               "name": "GithubUP-0.6.0-win-x64-fdd-portable.7z",
-              "size": 97152991,
-              "contentType": "application/octet-stream",
-              "downloadCount": 1,
-              "updatedAt": "2026-12-27T12:11:11Z",
-              "url": "https://github.com/Womanyi/GithubUP/releases/download/v0.6.0/GithubUP-0.6.0-win-x64-fdd-portable.7z"
+              "size": 97152991
             },
             {
               "name": "GithubUP-0.6.0-win-x64-fdd-setup.exe",
-              "size": 100772947,
-              "contentType": "application/octet-stream",
-              "downloadCount": 1,
-              "updatedAt": "2026-12-27T12:08:01Z",
-              "url": "https://github.com/Womanyi/GithubUP/releases/download/v0.6.0/GithubUP-0.6.0-win-x64-fdd-setup.exe"
+              "size": 100772947
             }
           ],
           "note": {
@@ -361,19 +331,11 @@ window.CY_HOME_DATA = {
           "assets": [
             {
               "name": "GithubUP-0.5.0-win-x64-fdd-portable.7z",
-              "size": 97113576,
-              "contentType": "application/octet-stream",
-              "downloadCount": 1,
-              "updatedAt": "2026-12-27T11:29:32Z",
-              "url": "https://github.com/Womanyi/GithubUP/releases/download/v0.5.0/GithubUP-0.5.0-win-x64-fdd-portable.7z"
+              "size": 97113576
             },
             {
               "name": "GithubUP-0.5.0-win-x64-fdd-setup.exe",
-              "size": 100759217,
-              "contentType": "application/octet-stream",
-              "downloadCount": 1,
-              "updatedAt": "2026-12-27T11:28:06Z",
-              "url": "https://github.com/Womanyi/GithubUP/releases/download/v0.5.0/GithubUP-0.5.0-win-x64-fdd-setup.exe"
+              "size": 100759217
             }
           ],
           "note": {
@@ -393,19 +355,11 @@ window.CY_HOME_DATA = {
           "assets": [
             {
               "name": "GithubUP-0.4.0-win-x64-fdd-portable.7z",
-              "size": 97111819,
-              "contentType": "application/octet-stream",
-              "downloadCount": 1,
-              "updatedAt": "2026-12-27T11:01:49Z",
-              "url": "https://github.com/Womanyi/GithubUP/releases/download/v0.4.0/GithubUP-0.4.0-win-x64-fdd-portable.7z"
+              "size": 97111819
             },
             {
               "name": "GithubUP-0.4.0-win-x64-fdd-setup.exe",
-              "size": 100751807,
-              "contentType": "application/octet-stream",
-              "downloadCount": 1,
-              "updatedAt": "2026-12-27T11:00:08Z",
-              "url": "https://github.com/Womanyi/GithubUP/releases/download/v0.4.0/GithubUP-0.4.0-win-x64-fdd-setup.exe"
+              "size": 100751807
             }
           ],
           "note": {
@@ -425,19 +379,11 @@ window.CY_HOME_DATA = {
           "assets": [
             {
               "name": "GithubUP-0.3.0-win-x64-fdd-portable.7z",
-              "size": 96297929,
-              "contentType": "application/octet-stream",
-              "downloadCount": 1,
-              "updatedAt": "2026-12-27T09:48:52Z",
-              "url": "https://github.com/Womanyi/GithubUP/releases/download/v0.3.0/GithubUP-0.3.0-win-x64-fdd-portable.7z"
+              "size": 96297929
             },
             {
               "name": "GithubUP-0.3.0-win-x64-fdd-setup.exe",
-              "size": 99922861,
-              "contentType": "application/octet-stream",
-              "downloadCount": 4,
-              "updatedAt": "2026-12-27T09:47:32Z",
-              "url": "https://github.com/Womanyi/GithubUP/releases/download/v0.3.0/GithubUP-0.3.0-win-x64-fdd-setup.exe"
+              "size": 99922861
             }
           ],
           "note": {
@@ -457,19 +403,11 @@ window.CY_HOME_DATA = {
           "assets": [
             {
               "name": "GithubUP-0.2.0-win-x64-fdd-portable.7z",
-              "size": 96289225,
-              "contentType": "application/octet-stream",
-              "downloadCount": 1,
-              "updatedAt": "2026-12-27T09:29:15Z",
-              "url": "https://github.com/Womanyi/GithubUP/releases/download/v0.2.0/GithubUP-0.2.0-win-x64-fdd-portable.7z"
+              "size": 96289225
             },
             {
               "name": "GithubUP-0.2.0-win-x64-fdd-setup.exe",
-              "size": 99917632,
-              "contentType": "application/octet-stream",
-              "downloadCount": 1,
-              "updatedAt": "2026-12-27T09:28:23Z",
-              "url": "https://github.com/Womanyi/GithubUP/releases/download/v0.2.0/GithubUP-0.2.0-win-x64-fdd-setup.exe"
+              "size": 99917632
             }
           ],
           "note": {
@@ -489,19 +427,11 @@ window.CY_HOME_DATA = {
           "assets": [
             {
               "name": "GithubUP-0.1.0-win-x64-fdd-portable.7z",
-              "size": 96279320,
-              "contentType": "application/octet-stream",
-              "downloadCount": 1,
-              "updatedAt": "2026-12-27T08:54:13Z",
-              "url": "https://github.com/Womanyi/GithubUP/releases/download/v0.1.0/GithubUP-0.1.0-win-x64-fdd-portable.7z"
+              "size": 96279320
             },
             {
               "name": "GithubUP-0.1.0-win-x64-fdd-setup.exe",
-              "size": 99913272,
-              "contentType": "application/octet-stream",
-              "downloadCount": 1,
-              "updatedAt": "2026-12-27T08:53:26Z",
-              "url": "https://github.com/Womanyi/GithubUP/releases/download/v0.1.0/GithubUP-0.1.0-win-x64-fdd-setup.exe"
+              "size": 99913272
             }
           ],
           "note": {
@@ -621,43 +551,23 @@ window.CY_HOME_DATA = {
           "assets": [
             {
               "name": "LianyinBiliDown-1.2.1-android-universal.apk",
-              "size": 45504513,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadCount": 1,
-              "updatedAt": "2026-12-27T09:57:01Z",
-              "url": "https://github.com/Womanyi/BiliBilidownload-YIMAN/releases/download/v1.3.0-1.2.1/LianyinBiliDown-1.2.1-android-universal.apk"
+              "size": 45504513
             },
             {
               "name": "LianyinBiliDown-1.3.0-Setup-x64.exe",
-              "size": 53070164,
-              "contentType": "application/octet-stream",
-              "downloadCount": 1,
-              "updatedAt": "2026-12-27T09:56:48Z",
-              "url": "https://github.com/Womanyi/BiliBilidownload-YIMAN/releases/download/v1.3.0-1.2.1/LianyinBiliDown-1.3.0-Setup-x64.exe"
+              "size": 53070164
             },
             {
               "name": "LianyinBiliDown-1.3.0-win-x64.7z",
-              "size": 49770249,
-              "contentType": "application/octet-stream",
-              "downloadCount": 1,
-              "updatedAt": "2026-12-27T09:56:53Z",
-              "url": "https://github.com/Womanyi/BiliBilidownload-YIMAN/releases/download/v1.3.0-1.2.1/LianyinBiliDown-1.3.0-win-x64.7z"
+              "size": 49770249
             },
             {
               "name": "LianyinBiliDown-Docs-1.3.0-1.2.1.7z",
-              "size": 35811,
-              "contentType": "application/octet-stream",
-              "downloadCount": 1,
-              "updatedAt": "2026-12-27T09:57:02Z",
-              "url": "https://github.com/Womanyi/BiliBilidownload-YIMAN/releases/download/v1.3.0-1.2.1/LianyinBiliDown-Docs-1.3.0-1.2.1.7z"
+              "size": 35811
             },
             {
               "name": "SHA256SUMS.txt",
-              "size": 314,
-              "contentType": "application/octet-stream",
-              "downloadCount": 1,
-              "updatedAt": "2026-12-27T09:57:03Z",
-              "url": "https://github.com/Womanyi/BiliBilidownload-YIMAN/releases/download/v1.3.0-1.2.1/SHA256SUMS.txt"
+              "size": 314
             }
           ],
           "note": {
@@ -764,11 +674,7 @@ window.CY_HOME_DATA = {
           "assets": [
             {
               "name": "LianzhouFTP-v1.0.3.apk",
-              "size": 5068769,
-              "contentType": "application/vnd.android.package-archive",
-              "downloadCount": 2,
-              "updatedAt": "2026-12-27T09:42:52Z",
-              "url": "https://github.com/Womanyi/FPTBrowser/releases/download/v1.0.3/LianzhouFTP-v1.0.3.apk"
+              "size": 5068769
             }
           ],
           "note": {
@@ -881,35 +787,19 @@ window.CY_HOME_DATA = {
           "assets": [
             {
               "name": "SetupForge_2.0.0_SelfContained.exe",
-              "size": 121017970,
-              "contentType": "application/octet-stream",
-              "downloadCount": 1,
-              "updatedAt": "2026-12-27T22:13:55Z",
-              "url": "https://github.com/Womanyi/SetUPForge/releases/download/v2.0.0/SetupForge_2.0.0_SelfContained.exe"
+              "size": 121017970
             },
             {
               "name": "SetupForge_2.0.0_Setup.exe",
-              "size": 8677851,
-              "contentType": "application/octet-stream",
-              "downloadCount": 1,
-              "updatedAt": "2026-12-27T22:11:54Z",
-              "url": "https://github.com/Womanyi/SetUPForge/releases/download/v2.0.0/SetupForge_2.0.0_Setup.exe"
+              "size": 8677851
             },
             {
               "name": "SetupForge_2.0.0_SingleFile.exe",
-              "size": 46129778,
-              "contentType": "application/octet-stream",
-              "downloadCount": 1,
-              "updatedAt": "2026-12-27T22:12:06Z",
-              "url": "https://github.com/Womanyi/SetUPForge/releases/download/v2.0.0/SetupForge_2.0.0_SingleFile.exe"
+              "size": 46129778
             },
             {
               "name": "SetupForge_2.0.0_Standard.exe",
-              "size": 46137970,
-              "contentType": "application/octet-stream",
-              "downloadCount": 1,
-              "updatedAt": "2026-12-27T22:12:00Z",
-              "url": "https://github.com/Womanyi/SetUPForge/releases/download/v2.0.0/SetupForge_2.0.0_Standard.exe"
+              "size": 46137970
             }
           ],
           "note": {
@@ -991,27 +881,15 @@ window.CY_HOME_DATA = {
           "assets": [
             {
               "name": "Dsh-Retry-1.1.1.7z",
-              "size": 64186,
-              "contentType": "application/octet-stream",
-              "downloadCount": 1,
-              "updatedAt": "2026-12-28T22:12:37Z",
-              "url": "https://github.com/Womanyi/Dsh-Retry/releases/download/v1.1.1/Dsh-Retry-1.1.1.7z"
+              "size": 64186
             },
             {
               "name": "dsh-retry-1.1.1.tgz",
-              "size": 33021,
-              "contentType": "application/octet-stream",
-              "downloadCount": 1,
-              "updatedAt": "2026-12-28T22:12:38Z",
-              "url": "https://github.com/Womanyi/Dsh-Retry/releases/download/v1.1.1/dsh-retry-1.1.1.tgz"
+              "size": 33021
             },
             {
               "name": "SHA256SUMS.txt",
-              "size": 173,
-              "contentType": "application/octet-stream",
-              "downloadCount": 1,
-              "updatedAt": "2026-12-28T22:12:39Z",
-              "url": "https://github.com/Womanyi/Dsh-Retry/releases/download/v1.1.1/SHA256SUMS.txt"
+              "size": 173
             }
           ],
           "note": {
@@ -1031,27 +909,15 @@ window.CY_HOME_DATA = {
           "assets": [
             {
               "name": "Dsh-Retry-1.0.1.7z",
-              "size": 53690,
-              "contentType": "application/octet-stream",
-              "downloadCount": 1,
-              "updatedAt": "2026-12-28T16:49:41Z",
-              "url": "https://github.com/Womanyi/Dsh-Retry/releases/download/v1.0.1/Dsh-Retry-1.0.1.7z"
+              "size": 53690
             },
             {
               "name": "dsh-retry-1.0.1.tgz",
-              "size": 21204,
-              "contentType": "application/octet-stream",
-              "downloadCount": 1,
-              "updatedAt": "2026-12-28T16:49:42Z",
-              "url": "https://github.com/Womanyi/Dsh-Retry/releases/download/v1.0.1/dsh-retry-1.0.1.tgz"
+              "size": 21204
             },
             {
               "name": "SHA256SUMS.txt",
-              "size": 173,
-              "contentType": "application/octet-stream",
-              "downloadCount": 1,
-              "updatedAt": "2026-12-28T16:49:44Z",
-              "url": "https://github.com/Womanyi/Dsh-Retry/releases/download/v1.0.1/SHA256SUMS.txt"
+              "size": 173
             }
           ],
           "note": {
@@ -1071,27 +937,15 @@ window.CY_HOME_DATA = {
           "assets": [
             {
               "name": "Dsh-Retry-1.0.0.7z",
-              "size": 52561,
-              "contentType": "application/octet-stream",
-              "downloadCount": 1,
-              "updatedAt": "2026-12-28T16:42:13Z",
-              "url": "https://github.com/Womanyi/Dsh-Retry/releases/download/v1.0.0/Dsh-Retry-1.0.0.7z"
+              "size": 52561
             },
             {
               "name": "dsh-retry-1.0.0.tgz",
-              "size": 19841,
-              "contentType": "application/octet-stream",
-              "downloadCount": 1,
-              "updatedAt": "2026-12-28T16:42:14Z",
-              "url": "https://github.com/Womanyi/Dsh-Retry/releases/download/v1.0.0/dsh-retry-1.0.0.tgz"
+              "size": 19841
             },
             {
               "name": "SHA256SUMS.txt",
-              "size": 173,
-              "contentType": "application/octet-stream",
-              "downloadCount": 1,
-              "updatedAt": "2026-12-28T16:42:15Z",
-              "url": "https://github.com/Womanyi/Dsh-Retry/releases/download/v1.0.0/SHA256SUMS.txt"
+              "size": 173
             }
           ],
           "note": {
@@ -1180,43 +1034,23 @@ window.CY_HOME_DATA = {
           "assets": [
             {
               "name": "dsh-prompt-editor-1.0.1.7z",
-              "size": 13238,
-              "contentType": "application/octet-stream",
-              "downloadCount": 2,
-              "updatedAt": "2026-12-27T14:45:30Z",
-              "url": "https://github.com/Womanyi/dsh-prompts-fix/releases/download/v1.0.1/dsh-prompt-editor-1.0.1.7z"
+              "size": 13238
             },
             {
               "name": "dsh-prompt-editor-1.0.1.tgz",
-              "size": 15174,
-              "contentType": "application/octet-stream",
-              "downloadCount": 2,
-              "updatedAt": "2026-12-27T14:45:28Z",
-              "url": "https://github.com/Womanyi/dsh-prompts-fix/releases/download/v1.0.1/dsh-prompt-editor-1.0.1.tgz"
+              "size": 15174
             },
             {
               "name": "dsh-prompt-editor-1.0.1.zip",
-              "size": 19966,
-              "contentType": "application/octet-stream",
-              "downloadCount": 2,
-              "updatedAt": "2026-12-27T14:45:29Z",
-              "url": "https://github.com/Womanyi/dsh-prompts-fix/releases/download/v1.0.1/dsh-prompt-editor-1.0.1.zip"
+              "size": 19966
             },
             {
               "name": "INSTALL.md",
-              "size": 2462,
-              "contentType": "application/octet-stream",
-              "downloadCount": 1,
-              "updatedAt": "2026-12-27T14:45:32Z",
-              "url": "https://github.com/Womanyi/dsh-prompts-fix/releases/download/v1.0.1/INSTALL.md"
+              "size": 2462
             },
             {
               "name": "SHA256SUMS.txt",
-              "size": 329,
-              "contentType": "application/octet-stream",
-              "downloadCount": 2,
-              "updatedAt": "2026-12-27T14:45:31Z",
-              "url": "https://github.com/Womanyi/dsh-prompts-fix/releases/download/v1.0.1/SHA256SUMS.txt"
+              "size": 329
             }
           ],
           "note": {
@@ -1228,6 +1062,272 @@ window.CY_HOME_DATA = {
           }
         }
       ]
+    }
+  ],
+  "privateProjects": [
+    {
+      "id": "tomato-win",
+      "private": true,
+      "repo": "Tomato-book-Windows",
+      "name": "番茄书阁 · Windows 版",
+      "en": "Tomato-book-Windows · 私有仓库",
+      "badge": "私有 · Windows",
+      "accent": "#ff9f8a",
+      "accent2": "#ffd08a",
+      "tagline": "把找书、看书、听书与收藏，装进一扇桌面书窗",
+      "summary": "「番茄书阁」Windows 版把「找书—看书—听书—离线保存—继续阅读 / 收听」的体验带到桌面：原生 WinForms 自绘微涟 M3 界面与 WebView2 前端界面，支持搜索、推荐、详情、阅读、听书、下载、缓存、历史与书架管理，是一个可直接使用的本地阅读、下载、听书与书架管理工具。",
+      "tags": [
+        "C# / WinForms",
+        "WebView2",
+        "Windows 10 1809+",
+        "GPL-3.0"
+      ],
+      "filters": [
+        "private"
+      ],
+      "layout": "wide",
+      "primaryAsset": "portable\\.7z$",
+      "cover": "assets/img/concepts/tomato-win.svg",
+      "coverAlt": "番茄书阁 Windows 版主题概念插画：暖橙与暮紫色的桌面书窗、打开的书本与耳机",
+      "coverMode": "art",
+      "icon": "assets/img/concepts/icon-tomato.svg",
+      "language": "C#",
+      "license": "GPL-3.0",
+      "latestTag": "v2.97.0",
+      "latestAt": "2026-12-29T15:24:13Z",
+      "releaseCount": 5,
+      "highlights": [
+        "找书—看书—听书—离线保存—继续阅读 / 收听全流程；微涟 M3 界面，底部悬浮胶囊五 Tab（v2.x 默认 WebUI，可 --classic 回退经典界面）",
+        "多 AI 音色与真人讲书：通过官方签名 playinfo 获取对应音色音频，支持纯听书专辑、倍速、定时关闭与听书缓存批量下载",
+        "书架与阅读：本地收藏、分类 / 排序、阅读历史、续读恢复、分页 / 滚动阅读、翻页动画、字符级划线 / 选中复制 / 整段划线",
+        "下载与导出：整本 / 区间下载、断点续传、TXT 导出、封面查看与下载；官方缓存导入与密钥管理",
+        "系统集成：SMTC 系统媒体卡片与耳机媒体键控制、Windows SAPI 本地朗读回退、高 DPI 适配、托盘最小化；Cookie 仅保存在本机"
+      ],
+      "notice": "本仓库为私有仓库，源码与安装包不公开展示；以上介绍整理自项目 README，最新状态以项目实际为准。应用为第三方学习研究工具，与番茄小说官方无任何关联；请遵守当地法律法规与平台协议，请支持正版。",
+      "assetHints": {
+        "installer.exe": "安装包：Inno Setup，静默安装与干净卸载（约 26.5 MB，需本机具备 .NET Framework 4.7.2 与 WebView2）",
+        "portable.7z": "绿色压缩包：解压即用，含程序、WebView2 托管组件与文档（约 24.6 MB）",
+        "runtime-check.exe": "运行库检测版：安装前检测 .NET Framework 4.7.2 与 WebView2 Runtime，缺失时引导安装（约 26.5 MB）",
+        "full-bundled.exe": "全包含版：内置 WebView2 与 .NET Framework 4.7.2 离线运行库，适合无网环境（约 620 MB）"
+      },
+      "galleryNote": "本卡片封面与概念插画为本站原创主题插画，并非软件界面截图。",
+      "gallery": [
+        {
+          "src": "assets/img/concepts/tomato-win.svg",
+          "caption": "主题概念插画 · 桌面书窗",
+          "kind": "art"
+        }
+      ],
+      "repoNote": "该仓库为私有仓库，不公开源代码、提交记录与安装包下载；介绍内容整理自项目 README。如需试用或交流，欢迎邮件联系。",
+      "releases": [
+        {
+          "tag": "v2.97.0",
+          "name": "番茄书阁 v2.97.0 (Windows)",
+          "publishedAt": "2026-12-29T15:24:13Z",
+          "htmlUrl": "",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "TomatoBook-WinForms-v2.97.0-installer.exe",
+              "size": 27788315
+            },
+            {
+              "name": "TomatoBook-WinForms-v2.97.0-portable.7z",
+              "size": 25745229
+            },
+            {
+              "name": "TomatoBook-WinForms-v2.97.0-runtime-check.exe",
+              "size": 27789836
+            },
+            {
+              "name": "TomatoBook-WinForms-v2.97.0-full-bundled.exe",
+              "size": 650288320
+            }
+          ],
+          "note": {
+            "title": "番茄书阁 v2.97.0 (Windows)",
+            "text": "",
+            "tags": []
+          }
+        },
+        {
+          "tag": "v2.96.0",
+          "name": "番茄书阁 v2.96.0 (Windows)",
+          "publishedAt": "2026-12-28T22:18:54Z",
+          "htmlUrl": "",
+          "prerelease": false,
+          "assets": [],
+          "note": {
+            "title": "番茄书阁 v2.96.0 (Windows)",
+            "text": "",
+            "tags": []
+          }
+        },
+        {
+          "tag": "v2.95.0",
+          "name": "番茄书阁 v2.95.0 (Windows)",
+          "publishedAt": "2026-12-28T16:44:45Z",
+          "htmlUrl": "",
+          "prerelease": false,
+          "assets": [],
+          "note": {
+            "title": "番茄书阁 v2.95.0 (Windows)",
+            "text": "",
+            "tags": []
+          }
+        },
+        {
+          "tag": "v2.94.0",
+          "name": "番茄书阁 v2.94.0 (Windows)",
+          "publishedAt": "2026-12-28T16:06:49Z",
+          "htmlUrl": "",
+          "prerelease": false,
+          "assets": [],
+          "note": {
+            "title": "番茄书阁 v2.94.0 (Windows)",
+            "text": "",
+            "tags": []
+          }
+        },
+        {
+          "tag": "v2.93.0",
+          "name": "番茄书阁 v2.93.0 (Windows)",
+          "publishedAt": "2026-12-27T06:27:46Z",
+          "htmlUrl": "",
+          "prerelease": false,
+          "assets": [],
+          "note": {
+            "title": "番茄书阁 v2.93.0 (Windows)",
+            "text": "",
+            "tags": []
+          }
+        }
+      ],
+      "github": "",
+      "archiveUrl": "",
+      "stars": 0,
+      "forks": 0,
+      "createdAt": "",
+      "pushedAt": "2026-12-29T15:24:13Z",
+      "latestName": "番茄书阁 v2.97.0 (Windows)"
+    },
+    {
+      "id": "tomato-android",
+      "private": true,
+      "repo": "Tomato-book-Android",
+      "name": "番茄书阁 · Android 版",
+      "en": "Tomato-book-Android · 私有仓库",
+      "badge": "私有 · Android",
+      "accent": "#ff8f9c",
+      "accent2": "#ffc48a",
+      "tagline": "把整座书阁，轻轻放进口袋里",
+      "summary": "「番茄书阁」Android 版（FanqieShelf / Tomato book Android）是一个能搜、能看、能听、能存的番茄小说客户端：微涟 M3 设计系统、多套主题色与毛玻璃效果，支持推荐、搜索、排行榜、详情、阅读、书架、下载缓存、在线听书与本地导入，带来完整的移动端阅读与听书体验。",
+      "tags": [
+        "Kotlin",
+        "Android 7.1+",
+        "微涟 M3",
+        "GPL-3.0"
+      ],
+      "filters": [
+        "private"
+      ],
+      "layout": "wide",
+      "primaryAsset": "\\.apk$",
+      "cover": "assets/img/concepts/tomato-android.svg",
+      "coverAlt": "番茄书阁 Android 版主题概念插画：暖橙与星紫色的手机书页、耳机与声波",
+      "coverMode": "art",
+      "icon": "assets/img/concepts/icon-tomato.svg",
+      "language": "Kotlin",
+      "license": "GPL-3.0",
+      "latestTag": "v3.38.0",
+      "latestAt": "2026-12-29T15:46:28Z",
+      "releaseCount": 4,
+      "highlights": [
+        "推荐 / 搜索 / 排行榜 / 详情：多入口发现好书，关键词搜索与跨页去重，卡片展示真实评分、字数与连载 / 完结状态",
+        "阅读体验：沉浸式排版、多档背景、字号与字体调节、章节位置记忆、自动阅读，段评 / 章评 / 书评与图片回复",
+        "听书：在线音频播放与多 AI 音色 / 真人讲书切换，耳机线控、通知栏播控、批量缓存与断流续传",
+        "书架与下载：仅手动收藏才进书架；账号书架 / 阅读进度同步，整本或区间下载、断点续跑、TXT 导出与官方缓存导入解密",
+        "界面与细节：多套主题色、毛玻璃效果、全应用按键独立描边、四柱光浪加载动画、应用内更新日志与诊断日志导出"
+      ],
+      "notice": "本仓库为私有仓库，源码与安装包不公开展示；以上介绍整理自项目 README，最新状态以项目实际为准。应用为第三方学习研究工具，与番茄小说官方无任何关联；请遵守当地法律法规与平台协议，请支持正版。",
+      "assetHints": {
+        ".apk": "Android 通用 APK：支持 Android 7.1+，含 arm64-v8a / armeabi-v7a / x86_64 ABI"
+      },
+      "galleryNote": "本卡片封面与概念插画为本站原创主题插画，并非软件界面截图。",
+      "gallery": [
+        {
+          "src": "assets/img/concepts/tomato-android.svg",
+          "caption": "主题概念插画 · 掌中书阁",
+          "kind": "art"
+        }
+      ],
+      "repoNote": "该仓库为私有仓库，不公开源代码、提交记录与安装包下载；介绍内容整理自项目 README。如需试用或交流，欢迎邮件联系。",
+      "releases": [
+        {
+          "tag": "v3.38.0",
+          "name": "v3.38.0 · AI 音色真正生效 / 纯听书 / 耳机控制 / 评论发图 / 搜索优化",
+          "publishedAt": "2026-12-29T15:46:28Z",
+          "htmlUrl": "",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "FanqieShelf-3.38.0-android-universal.apk",
+              "size": 38223982
+            }
+          ],
+          "note": {
+            "title": "v3.38.0 · AI 音色真正生效 / 纯听书 / 耳机控制 / 评论发图 / 搜索优化",
+            "text": "",
+            "tags": []
+          }
+        },
+        {
+          "tag": "v3.37.0",
+          "name": "v3.37.0 · 番茄书阁 Tomato book Android · AI 音色切换修复",
+          "publishedAt": "2026-12-28T22:03:58Z",
+          "htmlUrl": "",
+          "prerelease": false,
+          "assets": [],
+          "note": {
+            "title": "v3.37.0 · 番茄书阁 Tomato book Android · AI 音色切换修复",
+            "text": "",
+            "tags": []
+          }
+        },
+        {
+          "tag": "v3.36.0",
+          "name": "v3.36.0 · 番茄书阁 Tomato book Android · UI 体验大修",
+          "publishedAt": "2026-12-28T16:45:26Z",
+          "htmlUrl": "",
+          "prerelease": false,
+          "assets": [],
+          "note": {
+            "title": "v3.36.0 · 番茄书阁 Tomato book Android · UI 体验大修",
+            "text": "",
+            "tags": []
+          }
+        },
+        {
+          "tag": "v3.35.0",
+          "name": "v3.35.0 · 番茄书阁 Tomato book Android",
+          "publishedAt": "2026-12-27T06:09:04Z",
+          "htmlUrl": "",
+          "prerelease": false,
+          "assets": [],
+          "note": {
+            "title": "v3.35.0 · 番茄书阁 Tomato book Android",
+            "text": "",
+            "tags": []
+          }
+        }
+      ],
+      "github": "",
+      "archiveUrl": "",
+      "stars": 0,
+      "forks": 0,
+      "createdAt": "",
+      "pushedAt": "2026-12-29T15:46:28Z",
+      "latestName": "v3.38.0 · AI 音色真正生效 / 纯听书 / 耳机控制 / 评论发图 / 搜索优化"
     }
   ],
   "showcases": [
@@ -1566,6 +1666,20 @@ window.CY_HOME_DATA = {
     }
   ],
   "siteChangelog": [
+    {
+      "version": "v1.1.0",
+      "date": "2026-12-30",
+      "title": "私有星藏 · 邮件联系获取",
+      "text": "新增「私有星藏」板块，首次介绍番茄书阁 Windows / Android 两个私有仓库作品；全站获取方式改为邮件联系。",
+      "items": [
+        "新增「私有星藏」板块：介绍番茄书阁 Windows 版（v2.97.0）与 Android 版（v3.38.0）两个私有仓库作品的定位、亮点与最新版本",
+        "全站下载入口统一改为邮件联系：项目卡片、详情弹层与附件列表均预填邮件主题与正文，一键唤起邮件客户端",
+        "详情弹层新增私有仓库标识与获取说明；私有项目不展示仓库链接、源码地址与版本链接，仅保留介绍与邮件联系",
+        "公开项目仍保留 GitHub 仓库与 Release 笔记入口，便于阅读源码与更新记录；站点不再提供直接下载链接",
+        "新增两幅原创主题概念插画（桌面书窗 / 掌中书阁）与番茄书阁图标；开源字体子集同步收录新增用字",
+        "用户协议、免责声明与开源许可页同步更新私有仓库与邮件获取相关说明"
+      ]
+    },
     {
       "version": "v1.0.0",
       "date": "2026-12-29",

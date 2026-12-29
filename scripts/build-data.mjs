@@ -4,6 +4,8 @@
  * 输入：data/github-snapshot.json + data/projects.config.mjs
  * 输出：assets/js/data.js（window.CY_HOME_DATA）
  *       data/release-feed.json（聚合后的更新日志，供核对）
+ * 注意：data.js 中的附件信息已去除任何下载 URL；所有「获取」入口由页面生成邮件联系链接。
+ *       data.js 中不包含私有仓库的任何源码链接或下载地址。
  * 用法：node scripts/build-data.mjs
  */
 import fs from 'node:fs';
@@ -46,9 +48,38 @@ const projects = cfg.projects.map((p) => {
       publishedAt: r.publishedAt,
       htmlUrl: r.htmlUrl,
       prerelease: r.prerelease,
-      assets: r.assets,
+      // 站点数据不再携带任何附件下载 URL
+      assets: (r.assets || []).map((a) => ({ name: a.name, size: a.size })),
       note: cfg.releaseNotes[`${repo.name}@${r.tag}`] || { title: r.name, text: '', tags: [] },
     })),
+  };
+});
+
+// 私有仓库作品：只取人工整理的公开介绍、版本号与文件名，不带任何仓库 / Release / 下载链接
+const privateProjects = (cfg.privateProjects || []).map((p) => {
+  const releases = (p.releases || []).map((r) => ({
+    tag: r.tag,
+    name: r.name || r.tag,
+    publishedAt: r.publishedAt,
+    htmlUrl: '',
+    prerelease: false,
+    assets: (r.assets || []).map((a) => ({ name: a.name, size: a.size })),
+    note: { title: r.name || r.tag, text: '', tags: [] },
+  }));
+  const latest = releases[0] || null;
+  return {
+    ...p,
+    github: '',
+    archiveUrl: '',
+    stars: 0,
+    forks: 0,
+    createdAt: '',
+    pushedAt: latest?.publishedAt || '',
+    latestTag: latest?.tag || p.latestTag || '',
+    latestAt: latest?.publishedAt || p.latestAt || '',
+    latestName: latest?.name || '',
+    releaseCount: releases.length,
+    releases,
   };
 });
 
@@ -83,8 +114,10 @@ const totals = {
   releases: feed.length,
   assets: projects.reduce((n, p) => n + p.releases.reduce((m, r) => m + r.assets.length, 0), 0),
   platforms: ['Windows', 'Android', 'DSH 插件'].length,
-  downloads: projects.reduce((n, p) => n + (p.releases[0]?.assets?.reduce((m, a) => m + (a.downloadCount || 0), 0) || 0), 0),
   stars: projects.reduce((n, p) => n + (p.stars || 0), 0),
+  privateRepos: privateProjects.length,
+  privateReleases: privateProjects.reduce((n, p) => n + p.releaseCount, 0),
+  totalWorks: projects.length + privateProjects.length,
 };
 
 const data = {
@@ -95,6 +128,7 @@ const data = {
   snapshotAt: snapshot.syncedAt,
   totals,
   projects,
+  privateProjects,
   showcases: cfg.showcases,
   feed,
   siteChangelog: cfg.siteChangelog,
@@ -111,6 +145,7 @@ const banner = `/* 涟光集 Cyrene Home · 数据由 scripts/build-data.mjs 生
 fs.writeFileSync(path.join(ROOT, 'assets', 'js', 'data.js'), `${banner}window.CY_HOME_DATA = ${JSON.stringify(data, null, 2)};\n`, 'utf8');
 fs.writeFileSync(path.join(ROOT, 'data', 'release-feed.json'), JSON.stringify({ generatedAt: data.generatedAt, totals, feed }, null, 2), 'utf8');
 
-console.log(`✓ 已生成 data.js：${projects.length} 个项目 / ${feed.length} 条 Release / ${totals.assets} 个附件`);
-console.log(`  首发下载累计 ${totals.downloads} 次，Star 合计 ${totals.stars}`);
+console.log(`✓ 已生成 data.js：${projects.length} 个公开项目 / ${feed.length} 条 Release / ${totals.assets} 个附件`);
+console.log(`  私有项目 ${privateProjects.length} 个（${totals.privateReleases} 个版本），合计 ${totals.totalWorks} 个作品；Star 合计 ${totals.stars}`);
+console.log('  附件数据已去除下载 URL，页面统一通过邮件联系获取。');
 if (missingNotes.length) process.exitCode = 2;

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffb18f"/>
+      <stop offset=".48" stop-color="#ff8f9c"/>
+      <stop offset="1" stop-color="#c9a0ff"/>
+    </linearGradient>
+    <linearGradient id="p" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffaf5"/>
+      <stop offset="1" stop-color="#ffe9df"/>
+    </linearGradient>
+    <radialGradient id="h" cx=".28" cy=".18" r=".9">
+      <stop offset="0" stop-color="#fff" stop-opacity=".7"/>
+      <stop offset=".55" stop-color="#fff" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="128" height="128" rx="34" fill="#1c0f2e"/>
+  <rect x="7" y="7" width="114" height="114" rx="29" fill="url(#g)"/>
+  <rect x="7" y="7" width="114" height="114" rx="29" fill="url(#h)"/>
+  <!-- 打开的书 -->
+  <path d="M24 50c13-7 26-6 40 1v40c-14-7-27-8-40-1z" fill="url(#p)"/>
+  <path d="M104 50c-13-7-26-6-40 1v40c14-7 27-8 40-1z" fill="url(#p)" opacity=".96"/>
+  <path d="M64 51v40" stroke="#d4677a" stroke-width="3" stroke-linecap="round" opacity=".55"/>
+  <g stroke="#e0788e" stroke-linecap="round" fill="none" opacity=".65">
+    <path d="M34 60c8-4 16-4 22-1" stroke-width="3"/>
+    <path d="M34 69c8-4 16-4 22-1" stroke-width="3" opacity=".7"/>
+    <path d="M72 59c8-3 15-3 22 1" stroke-width="3"/>
+    <path d="M72 68c8-3 15-3 22 1" stroke-width="3" opacity=".7"/>
+  </g>
+  <path d="M84 34l3.4 8.6L96 46l-8.6 3.4L84 58l-3.4-8.6L72 46l8.6-3.4z" fill="#fff7e8" opacity=".95"/>
+  <path d="M38 32l2 5.2 5.2 2-5.2 2-2 5.2-2-5.2-5.2-2 5.2-2z" fill="#fff" opacity=".8"/>
+  <!-- 书签 -->
+  <path d="M94 88l0 20 6-5 6 5 0-20z" fill="#fff2c9" opacity=".9"/>
+</svg>

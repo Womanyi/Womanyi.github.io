@@ -1,0 +1,187 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-label="番茄书阁 Android 版主题概念插画">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#150b23"/>
+      <stop offset=".5" stop-color="#27122f"/>
+      <stop offset="1" stop-color="#1b1338"/>
+    </linearGradient>
+    <radialGradient id="gCoral" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ff8a6a" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#ff8a6a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gGold" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ffd08a" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#ffd08a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="gViolet" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#b08cff" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#b08cff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="screen" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#301a46"/>
+      <stop offset="1" stop-color="#190e2e"/>
+    </linearGradient>
+    <linearGradient id="cover" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#ffb08f"/>
+      <stop offset=".5" stop-color="#ff8fa8"/>
+      <stop offset="1" stop-color="#b89cff"/>
+    </linearGradient>
+    <linearGradient id="cream" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff8f1"/>
+      <stop offset="1" stop-color="#ffe1d2"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffd08a"/>
+      <stop offset="1" stop-color="#ff9f8a"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <circle cx="1180" cy="230" r="420" fill="url(#gCoral)"/>
+  <circle cx="340" cy="800" r="420" fill="url(#gGold)"/>
+  <circle cx="800" cy="520" r="480" fill="url(#gViolet)"/>
+
+  <!-- 星点 -->
+  <g fill="#fff">
+    <circle cx="130" cy="140" r="2.2" opacity=".8"/><circle cx="300" cy="90" r="1.4" opacity=".55"/>
+    <circle cx="560" cy="140" r="1.8" opacity=".65"/><circle cx="780" cy="80" r="1.4" opacity=".5"/>
+    <circle cx="1040" cy="110" r="2" opacity=".65"/><circle cx="1260" cy="80" r="1.5" opacity=".55"/>
+    <circle cx="1440" cy="150" r="2.2" opacity=".75"/><circle cx="1510" cy="420" r="1.6" opacity=".55"/>
+    <circle cx="90" cy="450" r="1.6" opacity=".55"/><circle cx="170" cy="660" r="2" opacity=".6"/>
+    <circle cx="1330" cy="900" r="1.8" opacity=".55"/><circle cx="240" cy="920" r="1.6" opacity=".5"/>
+    <circle cx="1050" cy="930" r="1.6" opacity=".5"/>
+  </g>
+  <g fill="#ffe3b8">
+    <path d="M300 200 l5 15 15 5 -15 5 -5 15 -5-15 -15-5 15-5z" opacity=".85"/>
+    <path d="M1370 280 l6 16 16 6 -16 6 -6 16 -6-16 -16-6 16-6z" opacity=".85"/>
+    <path d="M1100 760 l4 11 11 4 -11 4 -4 11 -4-11 -11-4 11-4z" opacity=".7"/>
+  </g>
+
+  <!-- 底部柔光 -->
+  <path d="M0 840 C 300 770 560 880 860 820 C 1140 764 1370 840 1600 790 L1600 1000 L0 1000 Z" fill="#0d071a" opacity=".65"/>
+
+  <!-- 手机主体 -->
+  <g transform="translate(560 106)">
+    <rect x="-14" y="10" width="432" height="812" rx="64" fill="#0c0617" opacity=".6"/>
+    <rect x="0" y="0" width="408" height="800" rx="56" fill="#231435" stroke="#fff" stroke-opacity=".24" stroke-width="3"/>
+    <rect x="14" y="14" width="380" height="772" rx="44" fill="url(#screen)"/>
+    <rect x="150" y="30" width="108" height="26" rx="13" fill="#0d071a"/>
+    <circle cx="240" cy="43" r="5" fill="#3a2648"/>
+
+    <!-- 状态栏 -->
+    <rect x="38" y="70" width="52" height="9" rx="4.5" fill="#fff" opacity=".55"/>
+    <rect x="316" y="70" width="50" height="9" rx="4.5" fill="#fff" opacity=".4"/>
+
+    <!-- 问候与搜索 -->
+    <rect x="38" y="106" width="160" height="18" rx="9" fill="#fff" opacity=".82"/>
+    <rect x="38" y="132" width="110" height="10" rx="5" fill="#fff" opacity=".32"/>
+    <rect x="38" y="164" width="332" height="44" rx="22" fill="#fff" opacity=".07" stroke="#fff" stroke-opacity=".12"/>
+    <circle cx="66" cy="186" r="7" fill="none" stroke="#fff" stroke-opacity=".5" stroke-width="2.4"/>
+    <path d="M71 191l6 6" stroke="#fff" stroke-opacity=".5" stroke-width="2.4" stroke-linecap="round"/>
+    <rect x="90" y="181" width="150" height="10" rx="5" fill="#fff" opacity=".28"/>
+
+    <!-- 主书封卡 -->
+    <g transform="translate(38 232)">
+      <rect x="0" y="0" width="332" height="262" rx="26" fill="#fff" opacity=".055" stroke="#fff" stroke-opacity=".12"/>
+      <g transform="translate(20 22)">
+        <rect x="0" y="0" width="126" height="176" rx="16" fill="url(#cover)"/>
+        <path d="M18 38c24-12 50-11 43 5v78c0-16-19-18-43-5z" fill="url(#cream)" opacity=".95"/>
+        <path d="M108 38c-24-12-50-11-43 5v78c0-16 19-18 43-5z" fill="url(#cream)" opacity=".9"/>
+        <path d="M63 42v80" stroke="#d56a84" stroke-width="2.6" opacity=".5"/>
+        <path d="M98 16l4 10 10 4 -10 4 -4 10 -4-10 -10-4 10-4z" fill="#fff8e6" opacity=".9"/>
+      </g>
+      <g transform="translate(168 30)">
+        <rect x="0" y="0" width="66" height="22" rx="11" fill="#ffb08f" opacity=".22"/>
+        <circle cx="14" cy="11" r="4" fill="#ffb08f"/>
+        <rect x="24" y="7" width="32" height="8" rx="4" fill="#ffcfc0" opacity=".8"/>
+        <rect x="0" y="40" width="140" height="16" rx="8" fill="#fff" opacity=".82"/>
+        <rect x="0" y="68" width="92" height="10" rx="5" fill="#fff" opacity=".38"/>
+        <rect x="0" y="100" width="140" height="8" rx="4" fill="#fff" opacity=".22"/>
+        <rect x="0" y="116" width="118" height="8" rx="4" fill="#fff" opacity=".18"/>
+        <rect x="0" y="142" width="112" height="34" rx="17" fill="url(#gold)"/>
+        <path d="M20 150l11 9 -11 9z" fill="#2a1230"/>
+        <rect x="38" y="155" width="56" height="9" rx="4.5" fill="#2a1230" opacity=".7"/>
+      </g>
+      <rect x="20" y="218" width="292" height="7" rx="3.5" fill="#fff" opacity=".14"/>
+      <rect x="20" y="218" width="150" height="7" rx="3.5" fill="url(#gold)" opacity=".9"/>
+      <circle cx="300" cy="222" r="10" fill="#fff" opacity=".75"/>
+      <path d="M297 216v12l9-6z" fill="#2a1230"/>
+    </g>
+
+    <!-- 段落 -->
+    <g transform="translate(38 520)">
+      <rect x="0" y="0" width="120" height="14" rx="7" fill="#fff" opacity=".7"/>
+      <rect x="0" y="30" width="330" height="9" rx="4.5" fill="#fff" opacity=".22"/>
+      <rect x="0" y="50" width="300" height="9" rx="4.5" fill="#fff" opacity=".2"/>
+      <rect x="0" y="70" width="318" height="9" rx="4.5" fill="#fff" opacity=".18"/>
+      <rect x="0" y="90" width="250" height="9" rx="4.5" fill="#fff" opacity=".18"/>
+      <rect x="0" y="110" width="286" height="9" rx="4.5" fill="#fff" opacity=".14"/>
+    </g>
+
+    <!-- 底部迷你播放器 -->
+    <g transform="translate(38 676)">
+      <rect x="0" y="0" width="332" height="72" rx="24" fill="#fff" opacity=".075" stroke="#fff" stroke-opacity=".14"/>
+      <circle cx="42" cy="36" r="24" fill="url(#cover)"/>
+      <path d="M37 26l14 10 -14 10z" fill="#fff" opacity=".95"/>
+      <rect x="80" y="20" width="120" height="11" rx="5.5" fill="#fff" opacity=".72"/>
+      <rect x="80" y="40" width="78" height="8" rx="4" fill="#fff" opacity=".34"/>
+      <g fill="#ffb08f" opacity=".85">
+        <rect x="218" y="28" width="5" height="16" rx="2.5"/><rect x="228" y="22" width="5" height="28" rx="2.5"/>
+        <rect x="238" y="30" width="5" height="12" rx="2.5"/><rect x="248" y="20" width="5" height="32" rx="2.5"/>
+        <rect x="258" y="26" width="5" height="20" rx="2.5"/><rect x="268" y="31" width="5" height="10" rx="2.5"/>
+      </g>
+      <circle cx="298" cy="36" r="17" fill="#fff" opacity=".1" stroke="#fff" stroke-opacity=".2"/>
+      <path d="M298 28v16M290 36h16" stroke="#fff" stroke-opacity=".7" stroke-width="2.2" stroke-linecap="round"/>
+    </g>
+    <rect x="160" y="764" width="88" height="6" rx="3" fill="#fff" opacity=".32"/>
+  </g>
+
+  <!-- 左侧悬浮：书签 / 书架卡 -->
+  <g transform="translate(250 250)">
+    <rect x="0" y="0" width="230" height="270" rx="28" fill="#2a173c" opacity=".9" stroke="#fff" stroke-opacity=".18" transform="rotate(-7)"/>
+    <g transform="rotate(-7)">
+      <rect x="28" y="24" width="84" height="118" rx="14" fill="url(#cover)"/>
+      <rect x="128" y="24" width="74" height="118" rx="14" fill="#ffd08a" opacity=".9"/>
+      <rect x="40" y="40" width="38" height="7" rx="3.5" fill="#fff" opacity=".8"/>
+      <rect x="40" y="108" width="54" height="6" rx="3" fill="#fff" opacity=".6"/>
+      <rect x="138" y="40" width="52" height="7" rx="3.5" fill="#4a2320" opacity=".55"/>
+      <rect x="138" y="108" width="42" height="6" rx="3" fill="#4a2320" opacity=".4"/>
+      <rect x="20" y="172" width="190" height="56" rx="18" fill="#fff" opacity=".07"/>
+      <circle cx="52" cy="200" r="15" fill="#ffb08f" opacity=".85"/>
+      <path d="M46 200l14 0M53 192v16" stroke="#2a1230" stroke-width="2.6" stroke-linecap="round"/>
+      <rect x="80" y="190" width="94" height="9" rx="4.5" fill="#fff" opacity=".6"/>
+      <rect x="80" y="206" width="62" height="7" rx="3.5" fill="#fff" opacity=".3"/>
+    </g>
+    <circle cx="196" cy="62" r="22" fill="#ffb08f" opacity=".22"/>
+  </g>
+
+  <!-- 右侧悬浮：听书耳机卡 -->
+  <g transform="translate(1120 300)">
+    <circle r="170" fill="#ff9f8a" opacity=".18"/>
+    <circle r="132" fill="#251639" stroke="#fff" stroke-opacity=".22" stroke-width="2"/>
+    <circle r="164" fill="none" stroke="#ffd08a" stroke-opacity=".35" stroke-width="2" stroke-dasharray="8 16"/>
+    <path d="M-66 -8 a66 74 0 0 1 132 0" fill="none" stroke="url(#cream)" stroke-width="15" stroke-linecap="round"/>
+    <rect x="-88" y="-14" width="42" height="78" rx="21" fill="url(#cover)" stroke="#fff" stroke-opacity=".35" stroke-width="2"/>
+    <rect x="46" y="-14" width="42" height="78" rx="21" fill="url(#cover)" stroke="#fff" stroke-opacity=".35" stroke-width="2"/>
+    <path d="M-64 66c18 24 42 34 64 34s46-10 64-34" fill="none" stroke="#ffb08f" stroke-width="4" stroke-linecap="round" opacity=".5" stroke-dasharray="2 10"/>
+  </g>
+
+  <!-- 右侧悬浮：语音胶囊 -->
+  <g transform="translate(1080 610)">
+    <rect x="0" y="0" width="300" height="86" rx="26" fill="#2a173c" opacity=".92" stroke="#fff" stroke-opacity=".2"/>
+    <g fill="#ffb08f" opacity=".9">
+      <rect x="30" y="34" width="6" height="18" rx="3"/><rect x="44" y="24" width="6" height="38" rx="3"/>
+      <rect x="58" y="32" width="6" height="22" rx="3"/><rect x="72" y="18" width="6" height="50" rx="3"/>
+      <rect x="86" y="28" width="6" height="30" rx="3"/><rect x="100" y="36" width="6" height="14" rx="3"/>
+      <rect x="114" y="24" width="6" height="38" rx="3"/><rect x="128" y="32" width="6" height="22" rx="3"/>
+    </g>
+    <rect x="164" y="26" width="108" height="12" rx="6" fill="#fff" opacity=".68"/>
+    <rect x="164" y="48" width="68" height="9" rx="4.5" fill="#fff" opacity=".32"/>
+  </g>
+
+  <!-- 右侧柔光星 -->
+  <g fill="#ffe3b8">
+    <path d="M1430 640 l6 16 16 6 -16 6 -6 16 -6-16 -16-6 16-6z" opacity=".85"/>
+    <path d="M1310 820 l4 11 11 4 -11 4 -4 11 -4-11 -11-4 11-4z" opacity=".7"/>
+  </g>
+</svg>
