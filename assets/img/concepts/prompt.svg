@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-label="系统提示词编辑器主题概念插画">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#101128"/>
+      <stop offset=".5" stop-color="#1b1538"/>
+      <stop offset="1" stop-color="#2b163f"/>
+    </linearGradient>
+    <radialGradient id="warm" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ffb49a" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#ffb49a" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="cool" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#9fc6ff" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#9fc6ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="pageL" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff8f0" stop-opacity=".96"/>
+      <stop offset="1" stop-color="#ffd9e0" stop-opacity=".88"/>
+    </linearGradient>
+    <linearGradient id="pageR" x1="1" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fffdfb" stop-opacity=".96"/>
+      <stop offset="1" stop-color="#eadcff" stop-opacity=".9"/>
+    </linearGradient>
+    <linearGradient id="quill" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#ffe3c4"/>
+      <stop offset=".5" stop-color="#ffb3d1"/>
+      <stop offset="1" stop-color="#c7b4ff"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff3d6"/>
+      <stop offset="1" stop-color="#ffc48f"/>
+    </linearGradient>
+    <filter id="b1"><feGaussianBlur stdDeviation="26"/></filter>
+    <filter id="b2"><feGaussianBlur stdDeviation="8"/></filter>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <circle cx="420" cy="240" r="380" fill="url(#cool)"/>
+  <circle cx="1220" cy="760" r="420" fill="url(#warm)"/>
+
+  <!-- 星点 -->
+  <g fill="#fff">
+    <circle cx="120" cy="120" r="2.2" opacity=".75"/><circle cx="300" cy="80" r="1.5" opacity=".55"/>
+    <circle cx="520" cy="130" r="1.8" opacity=".65"/><circle cx="760" cy="70" r="1.5" opacity=".55"/>
+    <circle cx="980" cy="120" r="2" opacity=".7"/><circle cx="1200" cy="80" r="1.6" opacity=".6"/>
+    <circle cx="1420" cy="130" r="2.4" opacity=".8"/><circle cx="1500" cy="330" r="1.6" opacity=".6"/>
+    <circle cx="90" cy="440" r="1.8" opacity=".6"/><circle cx="140" cy="660" r="2" opacity=".6"/>
+    <circle cx="1440" cy="900" r="1.8" opacity=".55"/><circle cx="260" cy="900" r="1.6" opacity=".5"/>
+    <circle cx="1100" cy="920" r="1.6" opacity=".5"/>
+  </g>
+  <g fill="url(#gold)">
+    <path d="M250 200 l6 16 16 6 -16 6 -6 16 -6-16 -16-6 16-6z" opacity=".85"/>
+    <path d="M1340 210 l5 14 14 5 -14 5 -5 14 -5-14 -14-5 14-5z" opacity=".8"/>
+    <path d="M1130 330 l4 11 11 4 -11 4 -4 11 -4-11 -11-4 11-4z" opacity=".7"/>
+  </g>
+
+  <!-- 底部柔山 -->
+  <path d="M0 800 C 300 740 520 830 820 780 C 1100 730 1320 820 1600 750 L1600 1000 L0 1000 Z" fill="#0c0819" opacity=".6"/>
+
+  <!-- 打开的书 -->
+  <g transform="translate(800 610)">
+    <!-- 光晕 -->
+    <ellipse cx="0" cy="-60" rx="520" ry="300" fill="#ffd1e8" opacity=".22" filter="url(#b1)"/>
+    <!-- 封面 -->
+    <path d="M-470 -30 C -330 -100 -150 -90 0 -20 C 150 -90 330 -100 470 -30 L 470 190 C 330 130 170 140 0 230 C -170 140 -330 130 -470 190 Z" fill="#2c1a52" stroke="#fff" stroke-opacity=".16" stroke-width="2"/>
+    <!-- 左页 -->
+    <path d="M-436 -40 C -310 -100 -150 -92 0 -26 L 0 210 C -150 130 -300 124 -436 180 Z" fill="url(#pageL)"/>
+    <!-- 右页 -->
+    <path d="M436 -40 C 310 -100 150 -92 0 -26 L 0 210 C 150 130 300 124 436 180 Z" fill="url(#pageR)"/>
+    <!-- 书脊阴影 -->
+    <path d="M0 -26 L0 210" stroke="#6b4a8a" stroke-opacity=".35" stroke-width="6"/>
+    <path d="M-8 -20 C-12 60 -10 140 -6 200" stroke="#fff" stroke-opacity=".6" stroke-width="4" fill="none"/>
+    <!-- 左页文字行 -->
+    <g stroke="#8a5a8a" stroke-linecap="round" opacity=".55">
+      <path d="M-380 -8 C -300 -40 -210 -44 -120 -22" stroke-width="10" fill="none"/>
+      <path d="M-380 30 C -300 -2 -210 -6 -80 20" stroke-width="7" fill="none" opacity=".6"/>
+      <path d="M-380 66 C -300 34 -200 30 -70 52" stroke-width="7" fill="none" opacity=".5"/>
+      <path d="M-380 102 C -290 72 -190 68 -60 90" stroke-width="7" fill="none" opacity=".5"/>
+      <path d="M-360 136 C -280 112 -190 110 -100 126" stroke-width="7" fill="none" opacity=".4"/>
+    </g>
+    <!-- 右页代码/提示词行 -->
+    <g stroke-linecap="round">
+      <path d="M80 -10 C 160 -40 260 -44 360 -16" stroke="#a06aa8" stroke-width="10" fill="none" opacity=".55"/>
+      <path d="M70 28 C 160 -2 250 -6 320 12" stroke="#ff8eb9" stroke-width="8" fill="none" opacity=".8"/>
+      <path d="M120 64 C 180 44 250 42 330 58" stroke="#9a8edc" stroke-width="8" fill="none" opacity=".75"/>
+      <path d="M70 100 C 150 74 240 72 350 92" stroke="#6fb8e8" stroke-width="8" fill="none" opacity=".7"/>
+      <path d="M100 136 C 170 116 240 114 300 126" stroke="#a06aa8" stroke-width="8" fill="none" opacity=".45"/>
+    </g>
+    <!-- 光标 -->
+    <rect x="318" y="-56" width="8" height="58" rx="4" fill="#ff7fb4"/>
+    <!-- 书签 -->
+    <path d="M332 -96 l0 60 l14 -12 l14 12 l0 -60 z" fill="url(#gold)" opacity=".95"/>
+  </g>
+
+  <!-- 羽毛笔 -->
+  <g transform="translate(1080 190) rotate(18)">
+    <path d="M0 380 C 15 260 60 140 150 0 C 176 110 130 260 40 372 Z" fill="url(#quill)" stroke="#fff" stroke-opacity=".4" stroke-width="2"/>
+    <path d="M22 372 C 70 250 110 140 146 24" stroke="#fff" stroke-opacity=".65" stroke-width="4" fill="none"/>
+    <path d="M48 300 C 70 292 96 296 118 310 M66 250 C 90 244 112 246 132 258 M86 196 C 108 190 126 192 142 202 M104 142 C 120 138 134 140 146 148" stroke="#fff" stroke-opacity=".4" stroke-width="3" fill="none" stroke-linecap="round"/>
+    <path d="M4 376 L-18 424 L24 386 Z" fill="#3c265f"/>
+  </g>
+
+  <!-- 飘散的光粒与字符 -->
+  <g fill="#fff" opacity=".85">
+    <circle cx="690" cy="230" r="5"/><circle cx="760" cy="180" r="3"/><circle cx="840" cy="240" r="4"/>
+    <circle cx="920" cy="160" r="3"/><circle cx="610" cy="280" r="3"/><circle cx="1000" cy="250" r="4"/>
+  </g>
+  <g filter="url(#b2)" opacity=".65">
+    <circle cx="700" cy="300" r="22" fill="#ffb3d1"/>
+    <circle cx="880" cy="280" r="18" fill="#c9b6ff"/>
+    <circle cx="800" cy="240" r="16" fill="#ffd9a8"/>
+  </g>
+  <!-- 左侧漂浮的小卡片 -->
+  <g transform="translate(250 430) rotate(-8)" opacity=".9">
+    <rect x="0" y="0" width="150" height="46" rx="23" fill="#2a1d54" stroke="#fff" stroke-opacity=".25"/>
+    <circle cx="30" cy="23" r="9" fill="#ffb3d1"/>
+    <rect x="52" y="18" width="70" height="10" rx="5" fill="#fff" opacity=".45"/>
+  </g>
+  <g transform="translate(1210 500) rotate(6)" opacity=".9">
+    <rect x="0" y="0" width="170" height="46" rx="23" fill="#2a1d54" stroke="#fff" stroke-opacity=".25"/>
+    <circle cx="30" cy="23" r="9" fill="#9fc6ff"/>
+    <rect x="52" y="18" width="86" height="10" rx="5" fill="#fff" opacity=".45"/>
+  </g>
+</svg>

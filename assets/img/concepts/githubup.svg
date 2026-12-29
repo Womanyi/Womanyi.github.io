@@ -1,0 +1,160 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-label="GithubUP 主题概念插画">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d0a22"/>
+      <stop offset=".5" stop-color="#1a1238"/>
+      <stop offset="1" stop-color="#251243"/>
+    </linearGradient>
+    <radialGradient id="glowPink" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#ff9ecb" stop-opacity=".55"/>
+      <stop offset="1" stop-color="#ff9ecb" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowBlue" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#7fd0ff" stop-opacity=".5"/>
+      <stop offset="1" stop-color="#7fd0ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowViolet" cx=".5" cy=".5" r=".5">
+      <stop offset="0" stop-color="#9d86ff" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#9d86ff" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="lens" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff" stop-opacity=".22"/>
+      <stop offset=".45" stop-color="#c9b6ff" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#ffb3d1" stop-opacity=".16"/>
+    </linearGradient>
+    <linearGradient id="card" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#3a2a68" stop-opacity=".95"/>
+      <stop offset="1" stop-color="#241a49" stop-opacity=".95"/>
+    </linearGradient>
+    <linearGradient id="pathA" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0" stop-color="#ff9ecb" stop-opacity="0"/>
+      <stop offset=".35" stop-color="#ffb3d1"/>
+      <stop offset=".7" stop-color="#c9b6ff"/>
+      <stop offset="1" stop-color="#8fd4ff" stop-opacity=".2"/>
+    </linearGradient>
+    <linearGradient id="star" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff6fb"/>
+      <stop offset="1" stop-color="#ffb3d1"/>
+    </linearGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="26"/>
+    </filter>
+    <filter id="soft2" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="10"/>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#bg)"/>
+  <circle cx="1280" cy="230" r="360" fill="url(#glowBlue)"/>
+  <circle cx="330" cy="760" r="380" fill="url(#glowPink)"/>
+  <circle cx="820" cy="520" r="420" fill="url(#glowViolet)"/>
+
+  <!-- 星尘 -->
+  <g fill="#fff">
+    <circle cx="120" cy="140" r="2.4" opacity=".8"/><circle cx="240" cy="90" r="1.5" opacity=".6"/>
+    <circle cx="420" cy="170" r="2" opacity=".7"/><circle cx="600" cy="80" r="1.4" opacity=".5"/>
+    <circle cx="760" cy="160" r="2.2" opacity=".7"/><circle cx="980" cy="90" r="1.6" opacity=".6"/>
+    <circle cx="1130" cy="150" r="2" opacity=".7"/><circle cx="1420" cy="110" r="2.4" opacity=".8"/>
+    <circle cx="1500" cy="300" r="1.6" opacity=".6"/><circle cx="80" cy="430" r="1.8" opacity=".6"/>
+    <circle cx="160" cy="620" r="2" opacity=".6"/><circle cx="90" cy="840" r="2.2" opacity=".7"/>
+    <circle cx="360" cy="900" r="1.6" opacity=".5"/><circle cx="700" cy="920" r="1.8" opacity=".55"/>
+    <circle cx="1050" cy="880" r="2" opacity=".6"/><circle cx="1320" cy="920" r="1.5" opacity=".5"/>
+    <circle cx="1500" cy="800" r="2" opacity=".65"/><circle cx="1460" cy="560" r="1.6" opacity=".5"/>
+    <circle cx="1230" cy="430" r="1.4" opacity=".5"/><circle cx="540" cy="640" r="1.4" opacity=".5"/>
+  </g>
+  <g fill="url(#star)">
+    <path d="M310 120 l6 18 18 6 -18 6 -6 18 -6-18 -18-6 18-6z" opacity=".85"/>
+    <path d="M1340 180 l5 14 14 5 -14 5 -5 14 -5-14 -14-5 14-5z" opacity=".9"/>
+    <path d="M860 110 l4 11 11 4 -11 4 -4 11 -4-11 -11-4 11-4z" opacity=".7"/>
+  </g>
+
+  <!-- 远山般的柔光地平线 -->
+  <path d="M0 760 C 280 690 480 800 760 740 C 1040 680 1280 780 1600 700 L1600 1000 L0 1000 Z" fill="#0b0718" opacity=".55"/>
+  <path d="M0 810 C 300 750 560 850 840 790 C 1120 730 1360 820 1600 760 L1600 1000 L0 1000 Z" fill="#0a0616" opacity=".7"/>
+
+  <!-- 中央星桥涟漪 -->
+  <g fill="none" stroke="#ffd1e8" opacity=".35">
+    <ellipse cx="800" cy="560" rx="460" ry="300" stroke-width="1.4" stroke-dasharray="4 14"/>
+    <ellipse cx="800" cy="560" rx="360" ry="236" stroke-width="1.2" stroke-dasharray="2 16" opacity=".7"/>
+  </g>
+
+  <!-- 左侧：本机文件卡片组 -->
+  <g transform="translate(210 310) rotate(-6)">
+    <rect x="0" y="60" width="330" height="400" rx="34" fill="#2a1d55" opacity=".55"/>
+    <rect x="22" y="28" width="330" height="400" rx="34" fill="#33245f" opacity=".8"/>
+    <rect x="44" y="0" width="330" height="400" rx="34" fill="url(#card)" stroke="#fff" stroke-opacity=".22" stroke-width="2"/>
+    <rect x="44" y="0" width="330" height="76" rx="34" fill="#fff" opacity=".06"/>
+    <circle cx="92" cy="38" r="9" fill="#ff9ecb" opacity=".9"/>
+    <circle cx="122" cy="38" r="9" fill="#ffd8a8" opacity=".8"/>
+    <circle cx="152" cy="38" r="9" fill="#9ddcff" opacity=".8"/>
+    <!-- 文件行 -->
+    <g transform="translate(80 108)">
+      <rect x="0" y="0" width="258" height="56" rx="16" fill="#fff" opacity=".08"/>
+      <path d="M26 16 h22 l8 10 h26 v22 h-56z" fill="#ffc4de" opacity=".95"/>
+      <rect x="98" y="18" width="112" height="9" rx="4.5" fill="#fff" opacity=".6"/>
+      <rect x="98" y="35" width="72" height="7" rx="3.5" fill="#fff" opacity=".28"/>
+    </g>
+    <g transform="translate(80 180)">
+      <rect x="0" y="0" width="258" height="56" rx="16" fill="#fff" opacity=".05"/>
+      <rect x="24" y="14" width="44" height="32" rx="8" fill="#b79cff" opacity=".9"/>
+      <rect x="98" y="18" width="130" height="9" rx="4.5" fill="#fff" opacity=".45"/>
+      <rect x="98" y="35" width="60" height="7" rx="3.5" fill="#fff" opacity=".22"/>
+    </g>
+    <g transform="translate(80 252)">
+      <rect x="0" y="0" width="258" height="56" rx="16" fill="#fff" opacity=".05"/>
+      <path d="M24 14 h44 v32 h-44z" rx="8" fill="#8fd4ff" opacity=".85"/>
+      <rect x="98" y="18" width="96" height="9" rx="4.5" fill="#fff" opacity=".45"/>
+      <rect x="98" y="35" width="84" height="7" rx="3.5" fill="#fff" opacity=".22"/>
+    </g>
+    <rect x="80" y="330" width="120" height="34" rx="17" fill="url(#star)" opacity=".9"/>
+    <rect x="96" y="342" width="88" height="9" rx="4.5" fill="#3a1c44" opacity=".8"/>
+  </g>
+
+  <!-- 飞行的文件与光迹 -->
+  <path d="M560 560 C 720 430 820 460 980 420" stroke="url(#pathA)" stroke-width="5" fill="none" stroke-linecap="round"/>
+  <path d="M600 640 C 760 540 900 560 1050 500" stroke="url(#pathA)" stroke-width="3" fill="none" stroke-linecap="round" opacity=".8"/>
+  <path d="M590 480 C 720 330 860 330 1000 320" stroke="url(#pathA)" stroke-width="2.4" fill="none" stroke-linecap="round" opacity=".6" stroke-dasharray="2 14"/>
+  <g filter="url(#soft2)" opacity=".7">
+    <circle cx="760" cy="470" r="34" fill="#ffb3d1"/>
+    <circle cx="920" cy="430" r="28" fill="#c9b6ff"/>
+    <circle cx="860" cy="540" r="24" fill="#8fd4ff"/>
+  </g>
+  <g transform="translate(716 466) rotate(14)">
+    <rect x="-34" y="-26" width="68" height="54" rx="14" fill="#ffe4f1" opacity=".96"/>
+    <path d="M-12 -8 h24 M-12 4 h16 M-12 16 h20" stroke="#b55a8c" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <g transform="translate(896 428) rotate(-10)">
+    <rect x="-26" y="-22" width="52" height="44" rx="12" fill="#e6dcff" opacity=".95"/>
+    <path d="M-9 -6 h18 M-9 6 h12" stroke="#6f58b8" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- 右侧：云端传送门 -->
+  <g transform="translate(1210 520)">
+    <circle r="290" fill="#7fd0ff" opacity=".16" filter="url(#soft)"/>
+    <circle r="228" fill="url(#lens)" stroke="#fff" stroke-opacity=".3" stroke-width="2.4"/>
+    <circle r="292" fill="none" stroke="#ffd1e8" stroke-opacity=".45" stroke-width="2" stroke-dasharray="10 18"/>
+    <circle r="348" fill="none" stroke="#b79cff" stroke-opacity=".3" stroke-width="1.6" stroke-dasharray="2 20"/>
+    <!-- 星环 -->
+    <ellipse rx="260" ry="86" fill="none" stroke="#ffb3d1" stroke-width="4" opacity=".6" transform="rotate(-24)"/>
+    <ellipse rx="260" ry="86" fill="none" stroke="#8fd4ff" stroke-width="2" opacity=".6" transform="rotate(36)"/>
+    <!-- 云 -->
+    <path d="M-118 36 a44 44 0 0 1 26 -80 a62 62 0 0 1 118 -16 a52 52 0 0 1 66 54 a40 40 0 0 1 -12 78 h-176 a38 38 0 0 1 -22 -70z" fill="#fff" opacity=".92"/>
+    <path d="M-84 40 a28 28 0 0 1 18 -52 a40 40 0 0 1 76 -10 a34 34 0 0 1 44 36 a26 26 0 0 1 -8 50 h-114 a24 24 0 0 1 -16 -42z" fill="#e7dcff" opacity=".85"/>
+    <!-- 上传箭头 -->
+    <g transform="translate(0 20)">
+      <path d="M0 34 V -22 M-24 -2 L0 -30 L24 -2" fill="none" stroke="#6e4fd0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <!-- 环上的光点 -->
+    <circle cx="176" cy="-118" r="8" fill="#ffd1e8"/>
+    <circle cx="-196" cy="92" r="6" fill="#8fd4ff"/>
+    <circle cx="54" cy="242" r="5" fill="#c9b6ff"/>
+    <path d="M-150 -130 l7 20 20 7 -20 7 -7 20 -7-20 -20-7 20-7z" fill="#fff" opacity=".9"/>
+  </g>
+
+  <!-- 漂浮的小星 -->
+  <g fill="url(#star)" opacity=".9">
+    <path d="M1010 760 l5 14 14 5 -14 5 -5 14 -5-14 -14-5 14-5z"/>
+    <path d="M1480 690 l6 16 16 6 -16 6 -6 16 -6-16 -16-6 16-6z" opacity=".8"/>
+    <circle cx="640" cy="840" r="4" fill="#ffd1e8"/>
+  </g>
+</svg>

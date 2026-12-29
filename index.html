@@ -1,0 +1,617 @@
+<!DOCTYPE html>
+<html lang="zh-CN" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>涟光集 · Cyrene Home｜ManYi（LuLu）的个人作品集</title>
+  <meta name="description" content="涟光集是 ManYi（LuLu）的个人作品集：独立开发 Android、Windows 应用与 DeepSeek Harness 插件——Chatsuper（昔涟）、GithubUP、涟音 BiliDown、涟舟 FTP、SetupForge 等，附图文介绍与 GitHub Release 下载。">
+  <meta name="keywords" content="ManYi, LuLu, Womanyi, 涟光集, Cyrene Home, 昔涟主题, 个人主页, 作品集, GithubUP, 涟音 BiliDown, 涟舟 FTP, SetupForge, Dsh-Retry, Chatsuper">
+  <meta name="author" content="ManYi（LuLu）">
+  <meta name="theme-color" content="#0b0718">
+  <meta name="color-scheme" content="dark light">
+  <link rel="canonical" href="https://womanyi.github.io/">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/img/icons/githubup.webp">
+
+  <!-- Open Graph / 分享卡片 -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="涟光集 · Cyrene Home">
+  <meta property="og:title" content="涟光集 · Cyrene Home｜ManYi（LuLu）的个人作品集">
+  <meta property="og:description" content="把散落的灵感，酿成可以握住的星光。七个开源项目、十六次版本发布，附图文介绍与 GitHub Release 下载。">
+  <meta property="og:url" content="https://womanyi.github.io/">
+  <meta property="og:image" content="https://womanyi.github.io/assets/img/og-cover.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:locale" content="zh_CN">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="涟光集 · Cyrene Home｜ManYi（LuLu）">
+  <meta name="twitter:description" content="把散落的灵感，酿成可以握住的星光。个人作品集，附图文介绍与 GitHub Release 下载。">
+  <meta name="twitter:image" content="https://womanyi.github.io/assets/img/og-cover.jpg">
+
+  <!-- 字体与关键图片预加载 -->
+  <link rel="preload" href="assets/fonts/ZCOOLXiaoWei-Subset.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/MaShanZheng-Subset.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/img/cyrene/hero.webp" as="image" type="image/webp" fetchpriority="high">
+  <link rel="stylesheet" href="assets/css/style.css">
+
+  <!-- 主题预设（避免闪烁）与 no-js 标记 -->
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem('cyrene-theme');
+        if (t === 'light') document.documentElement.setAttribute('data-theme', 'light');
+      } catch (e) {}
+      document.documentElement.className = document.documentElement.className.replace('no-js', 'js');
+    })();
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Person",
+        "@id": "https://womanyi.github.io/#person",
+        "name": "ManYi（LuLu）",
+        "alternateName": ["ManYi", "LuLu", "Womanyi"],
+        "email": "mailto:womanyi2023@outlook.com",
+        "url": "https://womanyi.github.io/",
+        "image": "https://womanyi.github.io/assets/img/avatar.webp",
+        "sameAs": ["https://github.com/Womanyi"],
+        "jobTitle": "独立开发者",
+        "knowsAbout": ["Android", "Windows", "DeepSeek Harness", "Kotlin", "C#"]
+      },
+      {
+        "@type": "WebSite",
+        "@id": "https://womanyi.github.io/#website",
+        "name": "涟光集 · Cyrene Home",
+        "url": "https://womanyi.github.io/",
+        "inLanguage": "zh-CN",
+        "author": { "@id": "https://womanyi.github.io/#person" },
+        "description": "ManYi（LuLu）的个人作品集，昔涟主题，收录七个开源项目的图文介绍、更新日志与下载。"
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- 顶部导航 -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header__inner">
+      <a class="brand" href="#home" aria-label="涟光集 Cyrene Home 首页">
+        <span class="brand__mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" width="36" height="36"><use href="#icon-logo"></use></svg>
+        </span>
+        <span class="brand__text">涟光集<span class="brand__en">Cyrene Home</span></span>
+      </a>
+
+      <nav class="nav" id="siteNav" aria-label="主导航">
+        <a class="nav__link is-active" href="#home">首页</a>
+        <a class="nav__link" href="#about">关于</a>
+        <a class="nav__link" href="#works">作品</a>
+        <a class="nav__link" href="#showcase">速览</a>
+        <a class="nav__link" href="#journal">日志</a>
+        <a class="nav__link" href="#contact">联系</a>
+        <a class="nav__github-m" href="https://github.com/Womanyi" target="_blank" rel="noopener">GitHub ↗</a>
+      </nav>
+
+      <div class="header__actions">
+        <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-label="切换为晨光主题" title="切换星夜 / 晨光主题">
+          <svg class="icon-sun" viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><use href="#icon-sun"></use></svg>
+          <svg class="icon-moon" viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><use href="#icon-moon"></use></svg>
+        </button>
+        <a class="btn btn--glass btn--sm header__github" href="https://github.com/Womanyi" target="_blank" rel="noopener">
+          <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><use href="#icon-github"></use></svg>
+          <span>GitHub</span>
+        </a>
+        <button class="nav-toggle" id="navToggle" type="button" aria-label="打开导航菜单" aria-expanded="false" aria-controls="siteNav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- 首屏 Hero -->
+    <section class="hero" id="home" aria-labelledby="heroTitle">
+      <canvas class="hero__canvas" id="stars" aria-hidden="true"></canvas>
+      <div class="hero__aurora" aria-hidden="true">
+        <span class="aurora aurora--1"></span>
+        <span class="aurora aurora--2"></span>
+        <span class="aurora aurora--3"></span>
+      </div>
+
+      <div class="container hero__inner">
+        <div class="hero__copy">
+          <p class="eyebrow hero__eyebrow hero-in" style="--d:.05s"><span class="pulse-dot" aria-hidden="true"></span>MANYI (LULU) · 个人作品集</p>
+          <h1 class="hero__title" id="heroTitle">
+            <span class="line hero-in" style="--d:.15s">把灵感</span>
+            <span class="line line--grad hero-in" style="--d:.3s">酿成握得住的星光</span>
+          </h1>
+          <p class="hero__role hero-in" style="--d:.45s" aria-live="polite"><span class="hero__role-prefix">我是</span> <span class="hero__typer" id="typer">独立开发者</span><span class="caret" aria-hidden="true"></span></p>
+          <p class="hero__desc hero-in" style="--d:.55s">你好呀，我是 <strong>ManYi（LuLu）</strong>——独立开发者。把日常里的小愿望，做成 <em>Android</em>、<em>Windows</em> 与 <em>DeepSeek Harness</em> 上顺手又好看的工具。</p>
+          <div class="hero__actions hero-in" style="--d:.65s">
+            <a class="btn btn--primary" href="#works">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><use href="#icon-sparkle"></use></svg>
+              漫游作品星图
+              <svg class="arrow-down" viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><use href="#icon-arrow-down"></use></svg>
+            </a>
+            <a class="btn btn--glass" href="https://github.com/Womanyi" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><use href="#icon-github"></use></svg>
+              前往 GitHub
+            </a>
+          </div>
+          <ul class="hero__meta hero-in" style="--d:.75s" aria-label="数据概览">
+            <li><span class="dot dot--pink" aria-hidden="true"></span>7 个开源项目</li>
+            <li><span class="dot dot--violet" aria-hidden="true"></span>16 次版本发布</li>
+            <li><span class="dot dot--blue" aria-hidden="true"></span>42 个下载附件</li>
+          </ul>
+        </div>
+
+        <div class="hero__visual hero-in" style="--d:.35s" aria-label="昔涟主题主视觉">
+          <div class="hero-stage" id="heroStage">
+            <div class="hero-stage__ring ring--1" aria-hidden="true"></div>
+            <div class="hero-stage__ring ring--2" aria-hidden="true"></div>
+            <div class="hero-stage__ring ring--3" aria-hidden="true"></div>
+            <figure class="hero-card">
+              <img src="assets/img/cyrene/hero.webp" width="1200" height="2094" alt="昔涟主题壁纸：粉紫色星夜与柔光中的人物（来自 CyreneChatAndroid 仓库内置壁纸）" fetchpriority="high" decoding="async">
+              <figcaption class="hero-card__caption">
+                <span class="hero-card__badge"><svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><use href="#icon-star"></use></svg>昔涟 · 星涟梦境</span>
+              </figcaption>
+            </figure>
+            <div class="float-chip float-chip--a" aria-hidden="true">
+              <span class="float-chip__icon float-chip__icon--pink"><svg viewBox="0 0 24 24" width="17" height="17"><use href="#icon-chat"></use></svg></span>
+              <span class="float-chip__text"><strong>Chatsuper</strong><small>v14.7.2 · Android</small></span>
+            </div>
+            <div class="float-chip float-chip--b" aria-hidden="true">
+              <span class="float-chip__icon float-chip__icon--violet"><svg viewBox="0 0 24 24" width="17" height="17"><use href="#icon-sparkle"></use></svg></span>
+              <span class="float-chip__text"><strong>涟光集</strong><small>Cyrene Home · v1.0.0</small></span>
+            </div>
+            <div class="float-chip float-chip--c" aria-hidden="true">
+              <svg viewBox="0 0 24 24" width="14" height="14"><use href="#icon-sparkle"></use></svg>
+              <span>把灵感收进记忆</span>
+            </div>
+            <svg class="hero__star hero__star--1" viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><use href="#icon-sparkle"></use></svg>
+            <svg class="hero__star hero__star--2" viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><use href="#icon-sparkle"></use></svg>
+            <svg class="hero__star hero__star--3" viewBox="0 0 24 24" width="12" height="12" aria-hidden="true"><use href="#icon-star"></use></svg>
+          </div>
+        </div>
+      </div>
+
+      <a class="hero__scroll" href="#about" aria-label="向下滚动到关于我">
+        <span class="hero__scroll-line" aria-hidden="true"></span>
+        <span>向下漫游</span>
+      </a>
+    </section>
+
+    <!-- 数据星屑 -->
+    <section class="stats-section" aria-label="作品数据概览">
+      <div class="container">
+        <div class="stats reveal">
+          <div class="stat">
+            <span class="stat__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><use href="#icon-folder"></use></svg></span>
+            <div class="stat__body"><span class="stat__num" data-count="7">7</span><span class="stat__label">个开源项目</span></div>
+          </div>
+          <div class="stat">
+            <span class="stat__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><use href="#icon-flag"></use></svg></span>
+            <div class="stat__body"><span class="stat__num" data-count="16">16</span><span class="stat__label">次版本发布</span></div>
+          </div>
+          <div class="stat">
+            <span class="stat__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><use href="#icon-download"></use></svg></span>
+            <div class="stat__body"><span class="stat__num" data-count="42">42</span><span class="stat__label">个发布附件</span></div>
+          </div>
+          <div class="stat">
+            <span class="stat__icon" aria-hidden="true"><svg viewBox="0 0 24 24" width="22" height="22"><use href="#icon-layers"></use></svg></span>
+            <div class="stat__body"><span class="stat__num" data-count="3">3</span><span class="stat__label">端同步覆盖</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 关于我 -->
+    <section class="section about" id="about" aria-labelledby="aboutTitle">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow__no">01</span>ABOUT ME</p>
+          <h2 class="section-title" id="aboutTitle">在代码与星光之间，<em>做一个温柔的手艺人</em></h2>
+        </div>
+
+        <div class="about__grid">
+          <aside class="portrait-card reveal" aria-label="个人名片">
+            <div class="portrait-card__glow" aria-hidden="true"></div>
+            <svg class="portrait-card__spark portrait-card__spark--1" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><use href="#icon-sparkle"></use></svg>
+            <svg class="portrait-card__spark portrait-card__spark--2" viewBox="0 0 24 24" width="12" height="12" aria-hidden="true"><use href="#icon-sparkle"></use></svg>
+            <div class="portrait">
+              <img class="portrait__img" src="assets/img/avatar.webp" width="420" height="420" loading="lazy" alt="ManYi（LuLu）的 GitHub 头像">
+            </div>
+            <h3 class="portrait-card__name">ManYi <span>（LuLu）</span></h3>
+            <p class="portrait-card__role">独立开发者 · 工具作者</p>
+            <p class="portrait-card__status"><span class="status-dot" aria-hidden="true"></span>正在把想法酿成作品</p>
+            <div class="portrait-card__divider" aria-hidden="true"></div>
+            <ul class="portrait-card__tags" aria-label="关注方向">
+              <li>Android</li><li>Windows</li><li>DSH 插件</li><li>微涟 M3</li>
+            </ul>
+            <a class="portrait-card__gh" href="https://github.com/Womanyi" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><use href="#icon-github"></use></svg>
+              github.com/Womanyi
+            </a>
+          </aside>
+
+          <div class="about__content reveal" style="--delay:120">
+            <p class="about__lead">你好呀，我是 ManYi（LuLu）。</p>
+            <p>一个喜欢把日常里的小愿望，慢慢做成顺手又好看的工具的独立开发者。写 Android 与 Windows 应用，也给 DeepSeek Harness 做插件——希望技术不只是「能用」，还能带着一点温度与呼吸感。</p>
+            <p>从 AI 对话客户端、视频下载器、FTP 文件管理器到安装包制作工具，这里的每一个作品都来自真实的使用场景。欢迎点开卡片看看它们长什么样，也欢迎直接去 GitHub 读源码、提建议。</p>
+
+            <blockquote class="about__quote">
+              <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><use href="#icon-quote"></use></svg>
+              <p>把复杂的事理清楚，把小小的愿望慢慢变成现实。</p>
+            </blockquote>
+
+            <dl class="facts">
+              <div class="fact">
+                <dt>GitHub</dt>
+                <dd><a href="https://github.com/Womanyi" target="_blank" rel="noopener">@Womanyi</a><span>2023 年 9 月加入</span></dd>
+              </div>
+              <div class="fact">
+                <dt>邮箱</dt>
+                <dd><a href="mailto:womanyi2023@outlook.com">womanyi2023@outlook.com</a><span>欢迎来信</span></dd>
+              </div>
+              <div class="fact">
+                <dt>方向</dt>
+                <dd>Android · Windows · DSH 插件<span>独立开发</span></dd>
+              </div>
+              <div class="fact">
+                <dt>开源许可</dt>
+                <dd>GPL-3.0 / MIT<span>源码开放</span></dd>
+              </div>
+            </dl>
+
+            <div class="about__actions">
+              <a class="btn btn--primary btn--md" href="mailto:womanyi2023@outlook.com">
+                <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><use href="#icon-mail"></use></svg>
+                写封信给我
+              </a>
+              <button class="btn btn--glass btn--md" id="copyEmail" type="button" data-email="womanyi2023@outlook.com">
+                <svg viewBox="0 0 24 24" width="17" height="17" aria-hidden="true"><use href="#icon-copy"></use></svg>
+                <span>复制邮箱</span>
+              </button>
+              <a class="btn btn--text btn--md" href="https://github.com/Womanyi?tab=repositories" target="_blank" rel="noopener">
+                浏览全部仓库
+                <svg viewBox="0 0 24 24" width="15" height="15" aria-hidden="true"><use href="#icon-arrow-up-right"></use></svg>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 作品星图 -->
+    <section class="section works" id="works" aria-labelledby="worksTitle">
+      <div class="container">
+        <div class="section-head section-head--row reveal">
+          <div>
+            <p class="eyebrow"><span class="eyebrow__no">02</span>WORKS · 作品星图</p>
+            <h2 class="section-title" id="worksTitle">七颗小星星，<em>各自发着光</em></h2>
+            <p class="section-lead">每一个项目都带着真实的界面、版本与下载入口。点开卡片，看看它们的故事。</p>
+          </div>
+          <div class="filter" id="filterBar" role="tablist" aria-label="按平台筛选作品">
+            <button class="filter__btn is-active" type="button" role="tab" aria-selected="true" data-filter="all">全部作品 <span>7</span></button>
+            <button class="filter__btn" type="button" role="tab" aria-selected="false" data-filter="android">Android <span>3</span></button>
+            <button class="filter__btn" type="button" role="tab" aria-selected="false" data-filter="windows">Windows <span>3</span></button>
+            <button class="filter__btn" type="button" role="tab" aria-selected="false" data-filter="dsh">DSH 插件 <span>3</span></button>
+          </div>
+        </div>
+
+        <div class="project-grid" id="projectGrid" aria-live="polite"></div>
+
+        <noscript>
+          <div class="noscript-card">
+            <h3>作品列表（未启用 JavaScript 时的静态版）</h3>
+            <ul>
+              <li><a href="https://github.com/Womanyi/CyreneChatAndroid">Chatsuper（昔涟）</a> — Android AI 对话客户端，多供应商、智能体工具、Markdown / LaTeX 渲染与 TTS。<a href="https://github.com/Womanyi/CyreneChatAndroid/releases/latest">下载</a></li>
+              <li><a href="https://github.com/Womanyi/GithubUP">GithubUP</a> — 图形化 GitHub 上传工具与「GitHub 工作台」，支持 Release 附件、仓库同步与 DSH 插件。<a href="https://github.com/Womanyi/GithubUP/releases/latest">下载</a></li>
+              <li><a href="https://github.com/Womanyi/BiliBilidownload-YIMAN">涟音 BiliDown</a> — Windows / Android 视频下载工具，断点续传、FFmpeg 无损封装。<a href="https://github.com/Womanyi/BiliBilidownload-YIMAN/releases/latest">下载</a></li>
+              <li><a href="https://github.com/Womanyi/FPTBrowser">涟舟 FTP</a> — Android 多账号 FTP / FTPS 文件管理器，微涟 M3 设计。<a href="https://github.com/Womanyi/FPTBrowser/releases/latest">下载</a></li>
+              <li><a href="https://github.com/Womanyi/SetUPForge">SetupForge</a> — WinUI 3 版 Windows 安装包制作工具，底层 Inno Setup 6。<a href="https://github.com/Womanyi/SetUPForge/releases/latest">下载</a></li>
+              <li><a href="https://github.com/Womanyi/Dsh-Retry">Dsh-Retry 自动重试</a> — 给 DSH 会话加一层可预期的自动重试，v1.1.1 带可视化设置页。<a href="https://github.com/Womanyi/Dsh-Retry/releases/latest">下载</a></li>
+              <li><a href="https://github.com/Womanyi/dsh-prompts-fix">系统提示词编辑器</a> — 在 DSH 设置里直接编辑 / 追加 / 替换系统提示词。<a href="https://github.com/Womanyi/dsh-prompts-fix/releases/latest">下载</a></li>
+            </ul>
+            <p>启用 JavaScript 后可以查看完整图文详情、截图画廊与全部下载附件。</p>
+          </div>
+        </noscript>
+      </div>
+    </section>
+
+    <!-- 精选速览 -->
+    <section class="section showcase" id="showcase" aria-labelledby="showcaseTitle">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow__no">03</span>SHOWCASE · 精选速览</p>
+          <h2 class="section-title" id="showcaseTitle">靠近一点，<em>看看它们的模样</em></h2>
+          <p class="section-lead">三组真实界面，三种不同的温度。挑一组喜欢的，再走进完整的图文故事。</p>
+        </div>
+        <div class="showcase-list" id="showcaseList"></div>
+      </div>
+    </section>
+
+    <!-- 更新日志 -->
+    <section class="section journal" id="journal" aria-labelledby="journalTitle">
+      <div class="container">
+        <div class="section-head reveal">
+          <p class="eyebrow"><span class="eyebrow__no">04</span>JOURNAL · 更新日志</p>
+          <h2 class="section-title" id="journalTitle">每一次更新，<em>都是时间留下的涟漪</em></h2>
+          <p class="section-lead">项目更新同步自 GitHub Releases；这里也记录涟光集自己的成长。</p>
+        </div>
+
+        <div class="journal__tabs reveal" role="tablist" aria-label="更新日志分类">
+          <button class="journal__tab is-active" type="button" role="tab" id="tabFeed" aria-selected="true" aria-controls="panelFeed">项目更新 <span id="feedCount">16</span></button>
+          <button class="journal__tab" type="button" role="tab" id="tabSite" aria-selected="false" aria-controls="panelSite">本站日志 <span id="siteCount">1</span></button>
+        </div>
+
+        <div class="journal__panel" id="panelFeed" role="tabpanel" aria-labelledby="tabFeed">
+          <div class="feed-layout">
+            <aside class="feed-side reveal" aria-label="按项目筛选更新日志">
+              <h3 class="feed-side__title">按项目浏览</h3>
+              <div class="feed-side__list" id="feedFilter"></div>
+              <div class="feed-side__note">
+                <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><use href="#icon-refresh"></use></svg>
+                <p>数据同步自 GitHub Releases<br><span id="syncedAt">2026-12-29</span></p>
+              </div>
+            </aside>
+            <div class="feed-main">
+              <div class="feed-list" id="feedList" aria-live="polite"></div>
+              <div class="feed-more-wrap">
+                <button class="btn btn--glass btn--md" id="feedMore" type="button" aria-expanded="false">展开全部</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="journal__panel" id="panelSite" role="tabpanel" aria-labelledby="tabSite" hidden>
+          <div class="sitelog" id="siteLogList"></div>
+          <div class="sitelog__more">
+            <a class="btn btn--glass btn--md" href="CHANGELOG.md">
+              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true"><use href="#icon-file"></use></svg>
+              查看完整 CHANGELOG
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 联系 -->
+    <section class="section contact" id="contact" aria-labelledby="contactTitle">
+      <div class="container">
+        <div class="contact__card reveal">
+          <div class="contact__aurora" aria-hidden="true"><span></span><span></span></div>
+          <div class="contact__ripples" aria-hidden="true"><i></i><i></i><i></i></div>
+          <p class="eyebrow contact__eyebrow"><svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><use href="#icon-sparkle"></use></svg>LET'S CONNECT</p>
+          <h2 class="contact__title" id="contactTitle">愿你今天，<em>也有一束光</em></h2>
+          <p class="contact__text">想聊聊项目、反馈一个问题，或者只是打个招呼——都欢迎来信。<br>我会带着一杯热茶，认真读完它。</p>
+          <div class="contact__actions">
+            <a class="btn btn--primary btn--lg" href="mailto:womanyi2023@outlook.com?subject=Hello%20ManYi">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><use href="#icon-mail"></use></svg>
+              womanyi2023@outlook.com
+            </a>
+            <a class="btn btn--glass btn--lg" href="https://github.com/Womanyi" target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><use href="#icon-github"></use></svg>
+              github.com/Womanyi
+            </a>
+          </div>
+          <p class="contact__sign">—— ManYi（LuLu）</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 页脚 -->
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <a class="brand" href="#home" aria-label="回到涟光集首页">
+            <span class="brand__mark" aria-hidden="true"><svg viewBox="0 0 64 64" width="34" height="34"><use href="#icon-logo"></use></svg></span>
+            <span class="brand__text">涟光集<span class="brand__en">Cyrene Home</span></span>
+          </a>
+          <p>把散落的灵感，酿成可以握住的星光。<br>这里是 ManYi（LuLu）的个人作品集。</p>
+          <p class="footer__disclaim">本站为个人作品集，与米哈游 / HoYoverse、DeepSeek、哔哩哔哩等官方均无隶属或背书关系。</p>
+        </div>
+        <nav class="footer__col" aria-label="页面导航">
+          <h3>漫游</h3>
+          <a href="#home">首页</a>
+          <a href="#about">关于我</a>
+          <a href="#works">作品星图</a>
+          <a href="#showcase">精选速览</a>
+          <a href="#journal">更新日志</a>
+        </nav>
+        <nav class="footer__col" aria-label="项目与法务">
+          <h3>更多</h3>
+          <a href="https://github.com/Womanyi" target="_blank" rel="noopener">GitHub 主页</a>
+          <a href="https://github.com/Womanyi?tab=repositories" target="_blank" rel="noopener">全部仓库</a>
+          <a href="terms.html">用户协议</a>
+          <a href="disclaimer.html">免责声明</a>
+          <a href="licenses.html">开源许可与第三方声明</a>
+        </nav>
+        <div class="footer__col footer__contact">
+          <h3>寄一片星光</h3>
+          <a href="mailto:womanyi2023@outlook.com">womanyi2023@outlook.com</a>
+          <p>作者：ManYi（LuLu）</p>
+          <p>本站源码以 GPL-3.0 许可开源。<br>各项目内容遵循其各自许可证。</p>
+          <div class="footer__social">
+            <a class="icon-btn" href="https://github.com/Womanyi" target="_blank" rel="noopener" aria-label="GitHub"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><use href="#icon-github"></use></svg></a>
+            <a class="icon-btn" href="mailto:womanyi2023@outlook.com" aria-label="邮箱"><svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><use href="#icon-mail"></use></svg></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© <span id="year">2026</span> ManYi（LuLu） · 涟光集 Cyrene Home · 保留所有权利</p>
+        <p class="footer__ver">本站版本 <span id="siteVersion">v1.0.0</span> · 最后更新 <span id="siteUpdated">2026-12-29</span> · <a href="https://github.com/Womanyi/Womanyi.github.io" target="_blank" rel="noopener">网站源码 ↗</a></p>
+      </div>
+      <p class="footer__note">昔涟主题为个人喜爱的设计灵感；相关角色与素材权利归原权利人所有。下载文件均来自作者本人的 GitHub Releases。</p>
+    </div>
+  </footer>
+
+  <!-- 回到顶部 -->
+  <button class="to-top" id="toTop" type="button" aria-label="回到顶部" title="回到顶部">
+    <svg viewBox="0 0 24 24" width="19" height="19" aria-hidden="true"><use href="#icon-arrow-up"></use></svg>
+  </button>
+
+  <!-- 项目详情弹层 -->
+  <div class="modal" id="projectModal" aria-hidden="true">
+    <div class="modal__backdrop" data-close-modal></div>
+    <div class="modal__dialog" role="dialog" aria-modal="true" aria-labelledby="modalTitle" tabindex="-1">
+      <button class="modal__close" type="button" data-close-modal aria-label="关闭详情">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><use href="#icon-close"></use></svg>
+      </button>
+      <div class="modal__scroll" id="modalContent"></div>
+    </div>
+  </div>
+
+  <!-- 图片灯箱 -->
+  <div class="lightbox" id="lightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="图片预览">
+    <button class="lightbox__btn lightbox__close" type="button" data-lb-close aria-label="关闭图片预览">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><use href="#icon-close"></use></svg>
+    </button>
+    <button class="lightbox__btn lightbox__arrow lightbox__arrow--prev" type="button" data-lb-prev aria-label="上一张">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><use href="#icon-chevron-left"></use></svg>
+    </button>
+    <figure class="lightbox__figure">
+      <img id="lightboxImg" alt="">
+      <figcaption><span id="lightboxCap"></span><span class="lightbox__count" id="lightboxCount"></span></figcaption>
+    </figure>
+    <button class="lightbox__btn lightbox__arrow lightbox__arrow--next" type="button" data-lb-next aria-label="下一张">
+      <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true"><use href="#icon-chevron-right"></use></svg>
+    </button>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <!-- 图标雪碧图 -->
+  <svg xmlns="http://www.w3.org/2000/svg" style="display:none" aria-hidden="true">
+    <defs>
+      <linearGradient id="logo-g" x1="0" y1="0" x2="1" y2="1">
+        <stop offset="0" stop-color="#ffb3d1"/><stop offset=".55" stop-color="#b79cff"/><stop offset="1" stop-color="#7fc8ff"/>
+      </linearGradient>
+      <radialGradient id="logo-h" cx=".3" cy=".2" r=".9">
+        <stop offset="0" stop-color="#fff" stop-opacity=".75"/><stop offset=".5" stop-color="#fff" stop-opacity="0"/>
+      </radialGradient>
+    </defs>
+    <symbol id="icon-logo" viewBox="0 0 64 64">
+      <rect width="64" height="64" rx="18" fill="url(#logo-g)" opacity=".92"/>
+      <rect width="64" height="64" rx="18" fill="url(#logo-h)"/>
+      <g fill="none" stroke="#fff" stroke-linecap="round">
+        <circle cx="32" cy="32" r="19" stroke-width="2.4" stroke-dasharray="16 11" stroke-opacity=".9"/>
+        <circle cx="32" cy="32" r="12" stroke-width="1.6" stroke-dasharray="6 8" stroke-opacity=".55"/>
+      </g>
+      <path d="M32 16 C33.2 25 38 29.8 47 31 C38 32.2 33.2 37 32 46 C30.8 37 26 32.2 17 31 C26 29.8 30.8 25 32 16Z" fill="#fff9fd"/>
+    </symbol>
+    <symbol id="icon-sparkle" viewBox="0 0 24 24">
+      <path d="M12 2.5 C13 7.2 15.3 10 20 12 C15.3 14 13 16.8 12 21.5 C11 16.8 8.7 14 4 12 C8.7 10 11 7.2 12 2.5Z" fill="currentColor"/>
+      <path d="M19 3 l1.2 3.2 L23.4 7.4 l-3.2 1.2 L19 11.8 l-1.2-3.2 L14.6 7.4 l3.2-1.2z" fill="currentColor" opacity=".7"/>
+    </symbol>
+    <symbol id="icon-star" viewBox="0 0 24 24">
+      <path d="M12 2.6 l2.7 5.9 6.4.7 -4.8 4.4 1.3 6.4 -5.6 -3.2 -5.6 3.2 1.3 -6.4 -4.8 -4.4 6.4 -.7z" fill="currentColor"/>
+    </symbol>
+    <symbol id="icon-sun" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+        <circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M18.7 5.3l-1.6 1.6M6.9 17.1l-1.6 1.6"/>
+      </g>
+    </symbol>
+    <symbol id="icon-moon" viewBox="0 0 24 24">
+      <path d="M20.4 14.2A8.6 8.6 0 0 1 9.8 3.6a8.7 8.7 0 1 0 10.6 10.6Z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M17.5 4.2 l.9 2.3 2.3.9 -2.3.9 -.9 2.3 -.9 -2.3 -2.3 -.9 2.3 -.9z" fill="currentColor" opacity=".8"/>
+    </symbol>
+    <symbol id="icon-github" viewBox="0 0 24 24">
+      <path fill="currentColor" d="M12 1.6a10.5 10.5 0 0 0-3.32 20.46c.53.1.72-.23.72-.51v-1.96c-2.92.63-3.54-1.25-3.54-1.25-.48-1.22-1.17-1.54-1.17-1.54-.96-.66.07-.65.07-.65 1.06.08 1.62 1.09 1.62 1.09.94 1.62 2.47 1.15 3.07.88.1-.68.37-1.15.67-1.41-2.33-.27-4.78-1.17-4.78-5.19 0-1.15.41-2.08 1.08-2.82-.11-.27-.47-1.34.1-2.79 0 0 .88-.28 2.89 1.08a10 10 0 0 1 5.26 0c2-1.36 2.88-1.08 2.88-1.08.58 1.45.22 2.52.11 2.79.68.74 1.08 1.67 1.08 2.82 0 4.03-2.46 4.91-4.8 5.18.38.32.71.96.71 1.94v2.88c0 .28.19.62.73.51A10.5 10.5 0 0 0 12 1.6Z"/>
+    </symbol>
+    <symbol id="icon-arrow-down" viewBox="0 0 24 24">
+      <path d="M12 4v15M5.5 13 12 19.5 18.5 13" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-arrow-up" viewBox="0 0 24 24">
+      <path d="M12 20V5M5.5 11 12 4.5 18.5 11" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-arrow-up-right" viewBox="0 0 24 24">
+      <path d="M7 17 17 7M8.5 7H17v8.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-arrow-right" viewBox="0 0 24 24">
+      <path d="M4 12h15M13 5.5 19.5 12 13 18.5" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-chevron-left" viewBox="0 0 24 24">
+      <path d="M15 5 8 12l7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-chevron-right" viewBox="0 0 24 24">
+      <path d="M9 5l7 7-7 7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-chevron-down" viewBox="0 0 24 24">
+      <path d="M5 9l7 7 7-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-close" viewBox="0 0 24 24">
+      <path d="M5.5 5.5l13 13M18.5 5.5l-13 13" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>
+    </symbol>
+    <symbol id="icon-download" viewBox="0 0 24 24">
+      <path d="M12 3.5v11.5M7.3 10.8 12 15.5l4.7-4.7M4.5 19.5h15" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-mail" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <rect x="3" y="5.2" width="18" height="13.6" rx="3"/><path d="M4 7.2 12 13l8-5.8"/>
+      </g>
+    </symbol>
+    <symbol id="icon-copy" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+        <rect x="8.5" y="8.5" width="11.5" height="11.5" rx="2.6"/><path d="M15.5 5.5v-.6A2 2 0 0 0 13.7 3H5.6a2 2 0 0 0-2 2v8.1a2 2 0 0 0 2 2h.5" stroke-linecap="round"/>
+      </g>
+    </symbol>
+    <symbol id="icon-folder" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M3.2 6.8a2 2 0 0 1 2-2h4l2 2.4h7.6a2 2 0 0 1 2 2v8.4a2 2 0 0 1-2 2H5.2a2 2 0 0 1-2-2z"/>
+      </g>
+    </symbol>
+    <symbol id="icon-flag" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M6 21V4M6 4.6c4-2.4 8 2.4 12 0v9c-4 2.4-8-2.4-12 0"/>
+      </g>
+    </symbol>
+    <symbol id="icon-layers" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M12 3.5 3.2 8 12 12.5 20.8 8z"/><path d="M3.2 12.2 12 16.7l8.8-4.5"/><path d="M3.2 16.2 12 20.7l8.8-4.5"/>
+      </g>
+    </symbol>
+    <symbol id="icon-quote" viewBox="0 0 24 24">
+      <path d="M9.5 5.5C6 6.6 3.8 9.2 3.8 12.9c0 2.7 1.6 4.6 3.9 4.6 2 0 3.5-1.5 3.5-3.5 0-1.9-1.3-3.3-3.1-3.3-.3 0-.7.1-.9.1.4-1.6 1.7-2.8 3.6-3.4zm10 0c-3.5 1.1-5.7 3.7-5.7 7.4 0 2.7 1.6 4.6 3.9 4.6 2 0 3.5-1.5 3.5-3.5 0-1.9-1.3-3.3-3.1-3.3-.3 0-.7.1-.9.1.4-1.6 1.7-2.8 3.6-3.4z" fill="currentColor"/>
+    </symbol>
+    <symbol id="icon-chat" viewBox="0 0 24 24">
+      <path d="M4 6.6A2.6 2.6 0 0 1 6.6 4h10.8A2.6 2.6 0 0 1 20 6.6v7.2a2.6 2.6 0 0 1-2.6 2.6H10l-4.4 3.4v-3.4h-1A.6.6 0 0 1 4 15V6.6z" fill="currentColor"/>
+      <path d="M8 8.8h8M8 12h5" stroke="#1b1035" stroke-width="1.6" stroke-linecap="round" fill="none"/>
+    </symbol>
+    <symbol id="icon-refresh" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M20 5.5v5h-5M4 18.5v-5h5"/><path d="M5.6 9.2A7 7 0 0 1 19 8.4M18.4 14.8A7 7 0 0 1 5 15.6"/>
+      </g>
+    </symbol>
+    <symbol id="icon-file" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round">
+        <path d="M6 3.5h8l4.5 4.5v12.5H6z"/><path d="M14 3.5V8h4.5M9 12.5h6M9 16h4.5"/>
+      </g>
+    </symbol>
+    <symbol id="icon-external" viewBox="0 0 24 24">
+      <path d="M9 5H5.5A1.5 1.5 0 0 0 4 6.5v12A1.5 1.5 0 0 0 5.5 20h12a1.5 1.5 0 0 0 1.5-1.5V15M14 4h6v6M20 4 10.5 13.5" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+    </symbol>
+    <symbol id="icon-clock" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+        <circle cx="12" cy="12" r="8.5"/><path d="M12 7.2V12l3.2 2"/>
+      </g>
+    </symbol>
+    <symbol id="icon-shield" viewBox="0 0 24 24">
+      <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round">
+        <path d="M12 3 4.8 6v5.4c0 4.6 2.9 7.7 7.2 9.6 4.3-1.9 7.2-5 7.2-9.6V6z"/><path d="M8.8 11.8 11.2 14l4-4.2" stroke-linecap="round"/>
+      </g>
+    </symbol>
+  </svg>
+
+  <script src="assets/js/data.js" defer></script>
+  <script src="assets/js/app.js" defer></script>
+</body>
+</html>

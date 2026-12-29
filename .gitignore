@@ -1,0 +1,18 @@
+# 依赖与缓存
+node_modules/
+__pycache__/
+*.pyc
+
+# 本地系统与编辑器
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# 测试产物（docs/ 下只保留需要展示的图）
+.test-output/
+*.log
+
+# 发布压缩包不进入仓库
+dist/
+release/

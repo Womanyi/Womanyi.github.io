@@ -1,0 +1,254 @@
+{
+  "generatedAt": "2026-12-29T14:30:27.214Z",
+  "totals": {
+    "repos": 7,
+    "releases": 16,
+    "assets": 42,
+    "platforms": 3,
+    "downloads": 26,
+    "stars": 1
+  },
+  "feed": [
+    {
+      "projectId": "dshretry",
+      "projectName": "Dsh-Retry 自动重试",
+      "accent": "#ffcf8f",
+      "accent2": "#ff9ec4",
+      "tag": "v1.1.1",
+      "title": "Dsh-Retry 1.1.1 · 可视化设置页",
+      "text": "在 DSH「设置 → Dsh-Retry 自动重试」即可调整总开关、三个重试范围、延迟计划与不重试工具，保存并即时应用；新增设置相关单元测试共 16 项全部通过。",
+      "tags": [
+        "功能"
+      ],
+      "publishedAt": "2026-12-28T22:12:26Z",
+      "htmlUrl": "https://github.com/Womanyi/Dsh-Retry/releases/tag/v1.1.1",
+      "assetCount": 3
+    },
+    {
+      "projectId": "dshretry",
+      "projectName": "Dsh-Retry 自动重试",
+      "accent": "#ffcf8f",
+      "accent2": "#ff9ec4",
+      "tag": "v1.0.1",
+      "title": "Dsh-Retry 1.0.1 · 文档与配置说明",
+      "text": "文档与配置说明改进版本，运行时重试逻辑与 1.0.0 相同；补充费用与副作用提示，Config 六个字段说明改为中英双语。",
+      "tags": [
+        "文档"
+      ],
+      "publishedAt": "2026-12-28T16:49:34Z",
+      "htmlUrl": "https://github.com/Womanyi/Dsh-Retry/releases/tag/v1.0.1",
+      "assetCount": 3
+    },
+    {
+      "projectId": "dshretry",
+      "projectName": "Dsh-Retry 自动重试",
+      "accent": "#ffcf8f",
+      "accent2": "#ff9ec4",
+      "tag": "v1.0.0",
+      "title": "Dsh-Retry 1.0.0 · 首个公开版本",
+      "text": "为 DSH 会话提供模型请求、工具异常与意外回合失败三层自动延迟重试；默认 5 次、5 / 10 / 15 / 20 / 25 秒，写入原生 llm/retry 记录。",
+      "tags": [
+        "首发"
+      ],
+      "publishedAt": "2026-12-28T16:42:00Z",
+      "htmlUrl": "https://github.com/Womanyi/Dsh-Retry/releases/tag/v1.0.0",
+      "assetCount": 3
+    },
+    {
+      "projectId": "setupforge",
+      "projectName": "SetupForge",
+      "accent": "#c0a4ff",
+      "accent2": "#ffc0e4",
+      "tag": "v2.0.0",
+      "title": "SetupForge 2.0.0 · WinUI 3 版",
+      "text": "首个 WinUI 3 版本：7 个功能页、中英双语、打包进度百分比、控制台错误分析、.reg 导入、激活码与证书签名，提供精简 / 标准 / 单文件 / 自包含四种分发版本。",
+      "tags": [
+        "里程碑"
+      ],
+      "publishedAt": "2026-12-27T22:11:50Z",
+      "htmlUrl": "https://github.com/Womanyi/SetUPForge/releases/tag/v2.0.0",
+      "assetCount": 4
+    },
+    {
+      "projectId": "githubup",
+      "projectName": "GithubUP",
+      "accent": "#8fd4ff",
+      "accent2": "#8f96ff",
+      "tag": "v0.8.0",
+      "title": "GithubUP 0.8.0 · 标签与更多 GitHub 能力",
+      "text": "新增仓库 Labels 管理与 Issues / PR 标签操作，补齐 Milestones、Webhooks、协作者、Topics、Pages、组织与 Teams；52 项测试全部通过。",
+      "tags": [
+        "功能"
+      ],
+      "publishedAt": "2026-12-27T15:26:24Z",
+      "htmlUrl": "https://github.com/Womanyi/GithubUP/releases/tag/v0.8.0",
+      "assetCount": 3
+    },
+    {
+      "projectId": "githubup",
+      "projectName": "GithubUP",
+      "accent": "#8fd4ff",
+      "accent2": "#8f96ff",
+      "tag": "v0.7.0",
+      "title": "GithubUP 0.7.0 · GitHub 工作台",
+      "text": "新增「GitHub 工作台」页面：分支、Tag、提交、Issue、PR、Actions、Star / Fork 一站完成，插件 github_up 全功能同步。",
+      "tags": [
+        "功能"
+      ],
+      "publishedAt": "2026-12-27T15:05:00Z",
+      "htmlUrl": "https://github.com/Womanyi/GithubUP/releases/tag/v0.7.0",
+      "assetCount": 2
+    },
+    {
+      "projectId": "prompt",
+      "projectName": "系统提示词编辑器",
+      "accent": "#ffb49a",
+      "accent2": "#9fc6ff",
+      "tag": "v1.0.1",
+      "title": "系统提示词编辑器 1.0.1 · 开源发布",
+      "text": "公开发布到 Womanyi/dsh-prompts-fix 仓库：补齐仓库元信息与关键词、重写安装说明与权限说明，功能与 1.0.0 一致，保持 MIT 许可。",
+      "tags": [
+        "发布"
+      ],
+      "publishedAt": "2026-12-27T14:45:14Z",
+      "htmlUrl": "https://github.com/Womanyi/dsh-prompts-fix/releases/tag/v1.0.1",
+      "assetCount": 5
+    },
+    {
+      "projectId": "githubup",
+      "projectName": "GithubUP",
+      "accent": "#8fd4ff",
+      "accent2": "#8f96ff",
+      "tag": "v0.6.0",
+      "title": "GithubUP 0.6.0 · 中文名转全拼与仓库快选",
+      "text": "中文上传文件名自动转为英文全拼；修复 Release 附件已存在冲突；新增账号仓库列表与按类型快速选择。",
+      "tags": [
+        "功能",
+        "修复"
+      ],
+      "publishedAt": "2026-12-27T12:01:32Z",
+      "htmlUrl": "https://github.com/Womanyi/GithubUP/releases/tag/v0.6.0",
+      "assetCount": 2
+    },
+    {
+      "projectId": "githubup",
+      "projectName": "GithubUP",
+      "accent": "#8fd4ff",
+      "accent2": "#8f96ff",
+      "tag": "v0.5.0",
+      "title": "GithubUP 0.5.0 · 文件夹不打包原样上传",
+      "text": "文件夹一律不压缩、不打包，保留原格式上传；只有单个文件超过 2GB 才自动按 2000 MiB 分卷，测试扩充至 46 项。",
+      "tags": [
+        "体验"
+      ],
+      "publishedAt": "2026-12-27T11:26:40Z",
+      "htmlUrl": "https://github.com/Womanyi/GithubUP/releases/tag/v0.5.0",
+      "assetCount": 2
+    },
+    {
+      "projectId": "githubup",
+      "projectName": "GithubUP",
+      "accent": "#8fd4ff",
+      "accent2": "#8f96ff",
+      "tag": "v0.4.0",
+      "title": "GithubUP 0.4.0 · Git LFS 与仓库下载",
+      "text": "普通 Git 超过 100 MiB 至 2GB 自动走 Git LFS；Release 支持大文件仅存储分卷；仓库页可从 GitHub 下载文件与文件夹（LFS 自动还原）。",
+      "tags": [
+        "功能"
+      ],
+      "publishedAt": "2026-12-27T10:58:19Z",
+      "htmlUrl": "https://github.com/Womanyi/GithubUP/releases/tag/v0.4.0",
+      "assetCount": 2
+    },
+    {
+      "projectId": "bili",
+      "projectName": "涟音 BiliDown",
+      "accent": "#ff8fc4",
+      "accent2": "#9298ff",
+      "tag": "v1.3.0-1.2.1",
+      "title": "涟音 BiliDown：Windows 1.3.0 / Android 1.2.1",
+      "text": "Windows 新增侧边栏「已下载」页面与下载页折叠条；Android 换用昔涟粉色新图标、加固旧机型「已下载」页并新增全局崩溃日志。",
+      "tags": [
+        "双端"
+      ],
+      "publishedAt": "2026-12-27T09:56:35Z",
+      "htmlUrl": "https://github.com/Womanyi/BiliBilidownload-YIMAN/releases/tag/v1.3.0-1.2.1",
+      "assetCount": 5
+    },
+    {
+      "projectId": "githubup",
+      "projectName": "GithubUP",
+      "accent": "#8fd4ff",
+      "accent2": "#8f96ff",
+      "tag": "v0.3.0",
+      "title": "GithubUP 0.3.0 · 仓库页直接上传",
+      "text": "仓库页支持直接上传本地文件与文件夹到当前目录，多个文件合成一个提交、保留目录结构；DSH 插件新增 repo.upload。",
+      "tags": [
+        "功能"
+      ],
+      "publishedAt": "2026-12-27T09:46:09Z",
+      "htmlUrl": "https://github.com/Womanyi/GithubUP/releases/tag/v0.3.0",
+      "assetCount": 2
+    },
+    {
+      "projectId": "ftp",
+      "projectName": "涟舟 FTP",
+      "accent": "#8fd8ff",
+      "accent2": "#ffa9d6",
+      "tag": "v1.0.3",
+      "title": "涟舟 FTP 1.0.3",
+      "text": "源码切换为 GPL-3.0；预置默认服务器并修复 IIS 不支持 MLSD 时目录为空；文件类型全部改为自绘图标，签名密钥不进公开仓库。",
+      "tags": [
+        "发布"
+      ],
+      "publishedAt": "2026-12-27T09:41:45Z",
+      "htmlUrl": "https://github.com/Womanyi/FPTBrowser/releases/tag/v1.0.3",
+      "assetCount": 1
+    },
+    {
+      "projectId": "githubup",
+      "projectName": "GithubUP",
+      "accent": "#8fd4ff",
+      "accent2": "#8f96ff",
+      "tag": "v0.2.0",
+      "title": "GithubUP 0.2.0 · 仓库页与 Releases 页",
+      "text": "新增「仓库」页（访问仓库、图形化编辑文本文件、修改与删除仓库）和「Releases」页（管理与上传附件），插件同步仓库 / 文件 / 分支 / Release 能力。",
+      "tags": [
+        "功能"
+      ],
+      "publishedAt": "2026-12-27T09:27:28Z",
+      "htmlUrl": "https://github.com/Womanyi/GithubUP/releases/tag/v0.2.0",
+      "assetCount": 2
+    },
+    {
+      "projectId": "githubup",
+      "projectName": "GithubUP",
+      "accent": "#8fd4ff",
+      "accent2": "#8f96ff",
+      "tag": "v0.1.0",
+      "title": "GithubUP 0.1.0 · 首个版本",
+      "text": "首次发布：快速上传、仓库同步、发布 Release 附件三种模式，支持经典与 fine-grained 令牌，附可选 Dsh-GitHub-UP 扩展。",
+      "tags": [
+        "首发"
+      ],
+      "publishedAt": "2026-12-27T08:52:26Z",
+      "htmlUrl": "https://github.com/Womanyi/GithubUP/releases/tag/v0.1.0",
+      "assetCount": 2
+    },
+    {
+      "projectId": "cyrenechat",
+      "projectName": "Chatsuper（昔涟）",
+      "accent": "#ff9ecb",
+      "accent2": "#b79bff",
+      "tag": "v14.7.2",
+      "title": "Chatsuper 14.7.2",
+      "text": "TRAE 渠道适配 3.2.6 并修复 403 拒绝：切换至 raw chat 端点与 raw 请求头，内置 41 个模型的 raw 路由表；保留渠道错误分类、自动换号 / 冷却与断流修复。",
+      "tags": [
+        "修复"
+      ],
+      "publishedAt": "2026-12-27T06:21:14Z",
+      "htmlUrl": "https://github.com/Womanyi/CyreneChatAndroid/releases/tag/v14.7.2",
+      "assetCount": 1
+    }
+  ]
+}

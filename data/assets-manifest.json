@@ -1,0 +1,292 @@
+{
+  "downloadedAt": "2026-12-29T22:18:42+0800",
+  "items": [
+    {
+      "ok": true,
+      "rel": "../fonts/MaShanZheng-Regular.ttf",
+      "bytes": 5857936
+    },
+    {
+      "ok": true,
+      "rel": "../fonts/OFL-MaShanZheng.txt",
+      "bytes": 4397
+    },
+    {
+      "ok": true,
+      "rel": "../fonts/OFL-ZCOOLXiaoWei.txt",
+      "bytes": 4400
+    },
+    {
+      "ok": true,
+      "rel": "../fonts/ZCOOLXiaoWei-Regular.ttf",
+      "bytes": 6313808
+    },
+    {
+      "ok": true,
+      "rel": "avatar.webp",
+      "w": 420,
+      "h": 420,
+      "bytes": 1260,
+      "src_bytes": 3282
+    },
+    {
+      "ok": true,
+      "rel": "bili/bangumi.webp",
+      "w": 1200,
+      "h": 810,
+      "bytes": 60844,
+      "src_bytes": 188146
+    },
+    {
+      "ok": true,
+      "rel": "bili/batch-import.webp",
+      "w": 696,
+      "h": 689,
+      "bytes": 10400,
+      "src_bytes": 23285
+    },
+    {
+      "ok": true,
+      "rel": "bili/direct-links.webp",
+      "w": 836,
+      "h": 649,
+      "bytes": 55960,
+      "src_bytes": 49166
+    },
+    {
+      "ok": true,
+      "rel": "bili/library.webp",
+      "w": 1200,
+      "h": 810,
+      "bytes": 21776,
+      "src_bytes": 47228
+    },
+    {
+      "ok": true,
+      "rel": "bili/login.webp",
+      "w": 796,
+      "h": 919,
+      "bytes": 48346,
+      "src_bytes": 120890
+    },
+    {
+      "ok": true,
+      "rel": "bili/main-download.webp",
+      "w": 1200,
+      "h": 810,
+      "bytes": 47346,
+      "src_bytes": 153957
+    },
+    {
+      "ok": true,
+      "rel": "bili/preview.webp",
+      "w": 1016,
+      "h": 719,
+      "bytes": 39122,
+      "src_bytes": 969439
+    },
+    {
+      "ok": true,
+      "rel": "bili/queue.webp",
+      "w": 1200,
+      "h": 810,
+      "bytes": 29326,
+      "src_bytes": 88685
+    },
+    {
+      "ok": true,
+      "rel": "cyrene/artwork.webp",
+      "w": 880,
+      "h": 1060,
+      "bytes": 129252,
+      "src_bytes": 195859
+    },
+    {
+      "ok": true,
+      "rel": "cyrene/chrysos.webp",
+      "w": 737,
+      "h": 1080,
+      "bytes": 95326,
+      "src_bytes": 145104
+    },
+    {
+      "ok": true,
+      "rel": "cyrene/hero.webp",
+      "w": 1200,
+      "h": 2094,
+      "bytes": 410974,
+      "src_bytes": 578525
+    },
+    {
+      "ok": true,
+      "rel": "cyrene/night.webp",
+      "w": 880,
+      "h": 496,
+      "bytes": 45108,
+      "src_bytes": 67952
+    },
+    {
+      "ok": true,
+      "rel": "cyrene/ripples.webp",
+      "w": 880,
+      "h": 880,
+      "bytes": 108206,
+      "src_bytes": 169725
+    },
+    {
+      "ok": true,
+      "rel": "cyrene/wallpaper.webp",
+      "w": 880,
+      "h": 496,
+      "bytes": 54900,
+      "src_bytes": 84976
+    },
+    {
+      "ok": true,
+      "rel": "ftp/account-edit.webp",
+      "w": 900,
+      "h": 1600,
+      "bytes": 30146,
+      "src_bytes": 104826
+    },
+    {
+      "ok": true,
+      "rel": "ftp/file-icons.webp",
+      "w": 900,
+      "h": 1600,
+      "bytes": 31934,
+      "src_bytes": 92967
+    },
+    {
+      "ok": true,
+      "rel": "ftp/home-dark.webp",
+      "w": 900,
+      "h": 1600,
+      "bytes": 22138,
+      "src_bytes": 82232
+    },
+    {
+      "ok": true,
+      "rel": "ftp/home.webp",
+      "w": 900,
+      "h": 1600,
+      "bytes": 21438,
+      "src_bytes": 81309
+    },
+    {
+      "ok": true,
+      "rel": "ftp/preview-image.webp",
+      "w": 900,
+      "h": 1600,
+      "bytes": 11416,
+      "src_bytes": 30813
+    },
+    {
+      "ok": true,
+      "rel": "ftp/settings.webp",
+      "w": 900,
+      "h": 1600,
+      "bytes": 43212,
+      "src_bytes": 158461
+    },
+    {
+      "ok": true,
+      "rel": "ftp/transfers.webp",
+      "w": 900,
+      "h": 1600,
+      "bytes": 48832,
+      "src_bytes": 176646
+    },
+    {
+      "ok": true,
+      "rel": "icons/bili.webp",
+      "w": 512,
+      "h": 512,
+      "bytes": 13666,
+      "src_bytes": 129894
+    },
+    {
+      "ok": true,
+      "rel": "icons/dsh-prompt.svg",
+      "bytes": 887
+    },
+    {
+      "ok": true,
+      "rel": "icons/dsh-retry.svg",
+      "bytes": 873
+    },
+    {
+      "ok": true,
+      "rel": "icons/githubup.webp",
+      "w": 256,
+      "h": 256,
+      "bytes": 7124,
+      "src_bytes": 20549
+    },
+    {
+      "ok": true,
+      "rel": "icons/setupforge.webp",
+      "w": 512,
+      "h": 512,
+      "bytes": 10642,
+      "src_bytes": 59509
+    },
+    {
+      "ok": true,
+      "rel": "setupforge/tab-appearance.webp",
+      "w": 1500,
+      "h": 873,
+      "bytes": 50294,
+      "src_bytes": 106308
+    },
+    {
+      "ok": true,
+      "rel": "setupforge/tab-basic.webp",
+      "w": 1500,
+      "h": 873,
+      "bytes": 40324,
+      "src_bytes": 64318
+    },
+    {
+      "ok": true,
+      "rel": "setupforge/tab-build.webp",
+      "w": 1500,
+      "h": 873,
+      "bytes": 26292,
+      "src_bytes": 49729
+    },
+    {
+      "ok": true,
+      "rel": "setupforge/tab-console.webp",
+      "w": 1500,
+      "h": 873,
+      "bytes": 25484,
+      "src_bytes": 57584
+    },
+    {
+      "ok": true,
+      "rel": "setupforge/tab-license.webp",
+      "w": 1500,
+      "h": 873,
+      "bytes": 29262,
+      "src_bytes": 53360
+    },
+    {
+      "ok": true,
+      "rel": "setupforge/tab-registry.webp",
+      "w": 1500,
+      "h": 873,
+      "bytes": 36750,
+      "src_bytes": 57818
+    },
+    {
+      "ok": true,
+      "rel": "setupforge/tab-security.webp",
+      "w": 1500,
+      "h": 873,
+      "bytes": 38276,
+      "src_bytes": 62171
+    }
+  ],
+  "failures": []
+}

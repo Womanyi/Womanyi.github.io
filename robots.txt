@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://womanyi.github.io/sitemap.xml
