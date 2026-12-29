@@ -4,8 +4,8 @@
  * 输入：data/github-snapshot.json + data/projects.config.mjs
  * 输出：assets/js/data.js（window.CY_HOME_DATA）
  *       data/release-feed.json（聚合后的更新日志，供核对）
- * 注意：data.js 中的附件信息已去除任何下载 URL；所有「获取」入口由页面生成邮件联系链接。
- *       data.js 中不包含私有仓库的任何源码链接或下载地址。
+ * 注意：data.js 中公开项目的附件 URL 指向各自 GitHub Releases 原始附件；
+ *       私有项目（番茄书阁）的安装包 URL 指向本站公开 Release（源代码仍不公开）。
  * 用法：node scripts/build-data.mjs
  */
 import fs from 'node:fs';
@@ -48,14 +48,14 @@ const projects = cfg.projects.map((p) => {
       publishedAt: r.publishedAt,
       htmlUrl: r.htmlUrl,
       prerelease: r.prerelease,
-      // 站点数据不再携带任何附件下载 URL
-      assets: (r.assets || []).map((a) => ({ name: a.name, size: a.size })),
+      // 公开项目附件直链：GitHub Releases 原始附件
+      assets: (r.assets || []).map((a) => ({ name: a.name, size: a.size, url: a.url || '' })),
       note: cfg.releaseNotes[`${repo.name}@${r.tag}`] || { title: r.name, text: '', tags: [] },
     })),
   };
 });
 
-// 私有仓库作品：只取人工整理的公开介绍、版本号与文件名，不带任何仓库 / Release / 下载链接
+// 私有仓库作品：人工整理的公开介绍 + 本站公开 Release 上的安装包直链（不带任何私有仓库链接）
 const privateProjects = (cfg.privateProjects || []).map((p) => {
   const releases = (p.releases || []).map((r) => ({
     tag: r.tag,
@@ -63,7 +63,7 @@ const privateProjects = (cfg.privateProjects || []).map((p) => {
     publishedAt: r.publishedAt,
     htmlUrl: '',
     prerelease: false,
-    assets: (r.assets || []).map((a) => ({ name: a.name, size: a.size })),
+    assets: (r.assets || []).map((a) => ({ name: a.name, size: a.size, url: a.url || '' })),
     note: { title: r.name || r.tag, text: '', tags: [] },
   }));
   const latest = releases[0] || null;
@@ -87,6 +87,15 @@ if (missingNotes.length) {
   console.warn('⚠ 以下 Release 缺少人工摘要，请补充到 data/projects.config.mjs 的 releaseNotes：');
   missingNotes.forEach((k) => console.warn('  -', k));
 }
+
+// 直链完整性检查：每个项目最新版本的所有文件都应有下载地址
+const noUrl = [];
+for (const p of [...projects, ...privateProjects]) {
+  const latest = p.releases[0];
+  if (!latest) continue;
+  for (const a of latest.assets) if (!a.url) noUrl.push(`${p.id}: ${a.name}`);
+}
+if (noUrl.length) console.warn('⚠ 以下最新附件缺少直链地址，请补充到 data/projects.config.mjs：\n  ' + noUrl.join('\n  '));
 
 // 聚合更新日志（所有项目的正式 Release 按发布时间倒序）
 const feed = [];
@@ -147,5 +156,6 @@ fs.writeFileSync(path.join(ROOT, 'data', 'release-feed.json'), JSON.stringify({ 
 
 console.log(`✓ 已生成 data.js：${projects.length} 个公开项目 / ${feed.length} 条 Release / ${totals.assets} 个附件`);
 console.log(`  私有项目 ${privateProjects.length} 个（${totals.privateReleases} 个版本），合计 ${totals.totalWorks} 个作品；Star 合计 ${totals.stars}`);
-console.log('  附件数据已去除下载 URL，页面统一通过邮件联系获取。');
+console.log('  附件直链：公开项目来自各自 GitHub Releases；私有项目来自本站公开 Release。');
+if (noUrl.length) process.exitCode = 2;
 if (missingNotes.length) process.exitCode = 2;

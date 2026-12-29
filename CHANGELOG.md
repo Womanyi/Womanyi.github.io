@@ -4,6 +4,41 @@
 
 ---
 
+## v1.2.0 — 2026-12-30 · 直链下载版
+
+**主题：把每一份作品，都直接递到想认识它的人手里。**
+
+### 变更
+
+- **公开项目恢复直链下载**：7 个公开项目的卡片「下载」、详情弹层「立即下载」与文件列表「下载」全部指向各自 GitHub Releases 的原始附件（`https://github.com/Womanyi/<仓库>/releases/download/<标签>/<文件名>`）；公开项目继续保留 GitHub 仓库与 Release 说明页链接。
+- **私有仓库作品公开提供安装包直链**：将「番茄书阁」Windows v2.97.0 的 4 个最新文件（安装包、绿色版 7z、运行库检测版、全包含版）与 Android v3.38.0 的通用 APK 公开上传到本站 GitHub Release **v1.2.0**，并在「私有星藏」卡片、详情弹层与文件列表中提供直接下载。5 个文件上传前已逐一核对与私有仓库原始发布文件的大小及 SHA-256 一致。
+- **私有仓库源代码仍保持私有**：`Tomato-book-Windows` 与 `Tomato-book-Android` 的源代码、提交记录不公开；站点数据中仍不包含私有仓库链接、私有 Release 链接或源代码，仅包含本站 Release 的公开安装包直链。
+- 移除 v1.1.0 引入的「邮件获取 / 邮箱联系获取」下载按钮与 `mailtoFor` 生成逻辑；联系邮箱仍保留在「关于我」「联系」与页脚，用于交流与反馈，不再承担下载申请功能。
+- `build-data.mjs` 恢复输出公开项目附件 `url`，并保留私有项目的公开直链；新增直链完整性检查（若最新附件缺少 `url` 会告警并以非零退出码提示补充）。
+- 私有项目最新文件说明与下载区标题更新：「下载最新版」、「立即下载」与「下载」按钮；弹层元信息「仓库状态」显示「私有仓库（源码不公开）」。
+- 首页无 JavaScript 静态列表同步更新为直链（公开项目主文件与番茄书阁安装包 / APK），私有项目列表补充直接下载链接。
+- `check-links.mjs` 升级为直链与隐私校验：检查公开项目直链是否指向对应仓库 Releases、私有项目直链是否指向本站 Release v1.2.0、私有仓库不得泄露、站点文件中禁止残留邮件获取字样与被排除的仓库名；`--online` 可一次性 HEAD 校验线上页面与全部 27 个最新附件直链。
+- 用户协议、免责声明、开源许可页更新为 v1.2.0 直链下载条款，并说明番茄书阁安装包公开、源代码不公开及 GPL-3.0 许可情况。
+
+### 公开上传到本站 Release v1.2.0 的番茄书阁文件
+
+| 平台 | 文件 | 字节 | SHA-256（与私有仓库原始文件一致） |
+| --- | --- | --- | --- |
+| Windows | `TomatoBook-WinForms-v2.97.0-installer.exe` | 27,788,315 | `e17ecd739dace2364b402dab7aeb175b0a9deef6fb2f2834faa2fa1c188250ae` |
+| Windows | `TomatoBook-WinForms-v2.97.0-portable.7z` | 25,745,229 | `faea2c2b3cabd8acd18e4b6617548e83ba628781430571293e70b95c3004101a` |
+| Windows | `TomatoBook-WinForms-v2.97.0-runtime-check.exe` | 27,789,836 | `d3321bb84c719efbb0e50ccf9e33f953873e124953edc543ccfd91fb7fc57f4c` |
+| Windows | `TomatoBook-WinForms-v2.97.0-full-bundled.exe` | 650,288,320 | `fd0145b9b1254fdf37602ca70afa440b9b92bdb6228f17bc3c98600bf49ed959` |
+| Android | `FanqieShelf-3.38.0-android-universal.apk` | 38,223,982 | `623d5f396c1faada8ddb73db62126ee91a9f7040d693245add9b571255cfa167` |
+
+> 全部文件直链前缀：`https://github.com/Womanyi/Womanyi.github.io/releases/download/v1.2.0/`。私有仓库本身不公开，介绍内容整理自项目 README，最新状态以项目实际为准；「番茄书阁」与番茄小说官方无任何关联，请遵守法律法规与平台协议、支持正版。
+
+### 已知说明
+
+- 卡片与详情弹层的默认「下载 / 立即下载」主文件：番茄书阁 Windows 版为 `portable.7z`（绿色版），Android 版为 `FanqieShelf-3.38.0-android-universal.apk`；全部 5 个文件均可在对应详情弹层下载。
+- 后续上传番茄书阁新版本时，请同步上传新文件到本站 Release，并更新 `data/projects.config.mjs` 中 `privateProjects` 的 `latestTag`、`latestAt`、`releases[0].assets`（名称、大小与 `url`）。
+
+---
+
 ## v1.1.0 — 2026-12-30 · 私有星藏与邮件联系获取
 
 **主题：把藏起来的星，也轻轻介绍给你；把获取的方式，交还给一次真诚的通信。**

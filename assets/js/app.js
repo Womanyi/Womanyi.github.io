@@ -127,25 +127,6 @@
   function findProject(id) {
     return allProjects().find(function (p) { return p.id === id; });
   }
-  /**
-   * 生成邮件联系链接：全站所有「获取 / 下载」入口统一使用它，
-   * 不再提供任何直接的安装包下载地址。
-   */
-  function mailtoFor(p, asset) {
-    var email = DATA.site.author.email;
-    var subject = '【涟光集】咨询「' + p.name + '」' + (p.latestTag ? ' ' + p.latestTag : '');
-    var platform = String(p.badge || '').replace(/^私有\s*·\s*/, '').replace(/^旗舰\s*·\s*/, '');
-    var lines = [
-      '你好，ManYi：',
-      '',
-      '我在「涟光集」看到了「' + p.name + '」（' + (p.latestTag || '最新版本') + '），想' + (p.private ? '了解或获取' : '获取') + '：',
-      asset ? '- 文件：' + asset.name + '（' + fmtSize(asset.size) + '）' : '- 想了解的内容：',
-      '- 我的使用平台：' + platform,
-      '',
-      '（请补充你的使用场景或问题）'
-    ];
-    return 'mailto:' + email + '?subject=' + encodeURIComponent(subject) + '&body=' + encodeURIComponent(lines.join('\r\n'));
-  }
   function getPrimaryAsset(p) {
     var latest = p.releases && p.releases[0];
     if (!latest || !latest.assets || !latest.assets.length) return null;
@@ -186,7 +167,7 @@
             '<div class="card-statline"><span>更新于 ' + date + '</span><span><strong>' + esc(p.license) + '</strong> · ' + p.releaseCount + ' 个版本</span></div>' +
             '<div class="card-actions">' +
               (p.github ? '<a class="mini-btn mini-btn--ghost" href="' + esc(p.github) + '" target="_blank" rel="noopener" aria-label="' + esc(p.name) + ' 的 GitHub 仓库" title="GitHub 仓库">' + icon('github', 16) + '</a>' : '') +
-              '<a class="mini-btn mini-btn--soft" href="' + esc(mailtoFor(p, primary)) + '" title="邮件联系获取' + (primary ? ' ' + esc(primary.name) : '') + '">' + icon('mail', 15) + '<span>邮件获取</span></a>' +
+              (primary && primary.url ? '<a class="mini-btn mini-btn--soft" href="' + esc(primary.url) + '" target="_blank" rel="noopener" title="下载 ' + esc(primary.name) + '">' + icon('download', 15) + '<span>下载</span></a>' : '') +
               '<button class="mini-btn mini-btn--primary" type="button" data-detail="' + esc(p.id) + '">图文详情 ' + icon('arrow-up-right', 14) + '</button>' +
             '</div>' +
           '</div>' +
@@ -220,6 +201,7 @@
   /* ---------- 私有星藏 ---------- */
   function privateCardHTML(p, i) {
     var date = fmtDate(p.latestAt).dot;
+    var primary = getPrimaryAsset(p);
     return '' +
       '<article class="private-card" style="--accent:' + esc(p.accent) + ';--accent2:' + esc(p.accent2) + ';--i:' + i + '" aria-labelledby="priv-title-' + esc(p.id) + '">' +
         '<div class="private-card__media">' +
@@ -240,7 +222,7 @@
           '<div class="private-card__foot">' +
             '<div class="card-statline"><span>更新于 ' + date + '</span><span><strong>' + esc(p.latestTag) + '</strong> · ' + p.releaseCount + ' 个版本</span></div>' +
             '<div class="private-card__actions">' +
-              '<a class="mini-btn mini-btn--primary" href="' + esc(mailtoFor(p, null)) + '">' + icon('mail', 15) + ' 邮件联系获取</a>' +
+              (primary && primary.url ? '<a class="mini-btn mini-btn--primary" href="' + esc(primary.url) + '" target="_blank" rel="noopener">' + icon('download', 15) + ' 直链下载</a>' : '') +
               '<button class="mini-btn mini-btn--soft" type="button" data-detail="' + esc(p.id) + '">完整介绍 ' + icon('arrow-up-right', 14) + '</button>' +
             '</div>' +
           '</div>' +
@@ -463,7 +445,7 @@
       { label: '适用平台', value: p.badge },
       { label: '语言 / 许可', value: (p.language || '—') + ' · ' + (p.license || '—') },
       isPrivate
-        ? { label: '仓库状态', value: '私有仓库（不公开）' }
+        ? { label: '仓库状态', value: '私有仓库（源码不公开）' }
         : { label: '源码仓库', value: '<a href="' + esc(p.github) + '" target="_blank" rel="noopener">' + esc(p.repo) + ' ↗</a>' }
     ];
     var galleryHTML = (p.gallery || []).map(function (g, i) {
@@ -479,9 +461,9 @@
         '<span class="dl-item__icon">' + (small ? icon('file', 19) : icon('download', 19)) + '</span>' +
         '<span class="dl-item__info"><span class="dl-item__name">' + esc(a.name) + '</span><span class="dl-item__desc">' + esc(hintFor(p, a.name)) + '</span></span>' +
         '<span class="dl-item__size">' + fmtSize(a.size) + '</span>' +
-        '<a class="dl-item__btn" href="' + esc(mailtoFor(p, a)) + '" aria-label="邮件联系获取 ' + esc(a.name) + '">' + icon('mail', 13) + ' 邮件获取</a>' +
+        (a.url ? '<a class="dl-item__btn" href="' + esc(a.url) + '" target="_blank" rel="noopener" aria-label="下载 ' + esc(a.name) + '">' + icon('download', 13) + ' 下载</a>' : '<span class="dl-item__size">暂不可用</span>') +
       '</div>';
-    }).join('') : '<p>如需了解可提供的版本，请邮件联系。</p>';
+    }).join('') : '<p>这个版本暂时没有提供文件，欢迎来信了解后续安排。</p>';
     var historyHTML = p.releases.map(function (r) {
       return '<div class="pd-hist">' +
         '<span class="pd-hist__tag">' + esc(r.tag) + '</span>' +
@@ -490,16 +472,17 @@
         (r.htmlUrl ? '<a href="' + esc(r.htmlUrl) + '" target="_blank" rel="noopener">Release ' + icon('arrow-up-right', 13) + '</a>' : '') +
       '</div>';
     }).join('');
+    var primary = getPrimaryAsset(p);
     var actionsHTML =
-      '<a class="btn btn--primary btn--md" href="' + esc(mailtoFor(p, null)) + '">' + icon('mail', 16) + ' 邮箱联系获取</a>' +
+      (primary && primary.url ? '<a class="btn btn--primary btn--md" href="' + esc(primary.url) + '" target="_blank" rel="noopener">' + icon('download', 16) + ' 立即下载</a>' : '') +
       (isPrivate
-        ? '<button class="btn btn--glass btn--md" type="button" data-copy-email>' + icon('copy', 16) + ' 复制邮箱</button>'
+        ? ''
         : '<a class="btn btn--glass btn--md" href="' + esc(p.github) + '" target="_blank" rel="noopener">' + icon('github', 16) + ' GitHub 仓库</a>') +
       '<button class="btn btn--glass btn--md" type="button" data-copy-link>' + icon('copy', 16) + ' 复制项目链接</button>';
-    var contactTitle = isPrivate ? '获取方式' : '获取安装包';
-    var contactText = isPrivate
-      ? '「' + p.name + '」保存在私有仓库中，源码与安装包不公开展示。如需试用或交流，请邮件联系作者，并注明项目、版本与使用平台。'
-      : '本站不提供直接下载链接。如需获取安装包，请邮件联系作者，并注明项目、版本与所需文件；作者会按实际情况回复。';
+    var downloadTitle = '下载最新版';
+    var downloadText = isPrivate
+      ? '「' + p.name + '」的源代码保存在私有仓库中、不公开展示；最新安装包已由作者公开上传至本站 GitHub Release，可直接点击下方按钮下载。'
+      : '文件均直接来自作者本人的 GitHub Releases，不在本站转存；点击「下载」即可获取对应文件。';
     var repoFooter = isPrivate
       ? '<p class="pd-repo-note">' + esc(p.repoNote || '') + '</p>'
       : '<p class="pd-repo-note">' + esc(p.repoNote || '') + ' 项目主页：<a href="' + esc(p.github) + '" target="_blank" rel="noopener" style="color:var(--pink)">' + esc(String(p.github).replace('https://', '')) + ' ↗</a></p>';
@@ -520,10 +503,10 @@
         '<section class="pd-section"><h3>关于这个作品</h3><p>' + esc(p.summary) + '</p></section>' +
         '<section class="pd-section"><h3>亮点</h3><ul class="pd-highlights">' + p.highlights.map(function (h) { return '<li>' + esc(h) + '</li>'; }).join('') + '</ul></section>' +
         '<section class="pd-section"><h3>图文预览</h3><p class="pd-gallery-note">' + esc(p.galleryNote || '') + '</p><div class="pd-gallery">' + galleryHTML + '</div></section>' +
-        '<section class="pd-section" id="pd-downloads"><h3>' + contactTitle + '</h3>' +
-          '<p>当前版本 <strong>' + esc(p.latestTag) + '</strong> · 更新于 ' + d.dot + ' · ' + (latest ? latest.assets.length : 0) + ' 个文件。' + contactText + '</p>' +
+        '<section class="pd-section" id="pd-downloads"><h3>' + downloadTitle + '</h3>' +
+          '<p>当前版本 <strong>' + esc(p.latestTag) + '</strong> · 更新于 ' + d.dot + ' · ' + (latest ? latest.assets.length : 0) + ' 个文件。' + downloadText + '</p>' +
           '<div class="dl-list" style="margin-top:14px">' + downloadsHTML + '</div>' +
-          '<p class="pd-contact-note">' + icon('mail', 14) + ' 联系邮箱：<a href="mailto:' + esc(DATA.site.author.email) + '">' + esc(DATA.site.author.email) + '</a> · 作者：ManYi（LuLu）</p>' +
+          '<p class="pd-contact-note">' + icon('mail', 14) + ' 下载遇到问题或想交流？写信给作者：<a href="mailto:' + esc(DATA.site.author.email) + '">' + esc(DATA.site.author.email) + '</a></p>' +
           '<p class="pd-notice">' + icon('shield', 14) + ' ' + esc(p.notice) + '</p>' +
         '</section>' +
         '<section class="pd-section"><h3>版本记录 <span style="font-family:var(--font-mono);font-size:.72rem;color:var(--text-muted);letter-spacing:.04em">共 ' + p.releaseCount + ' 个版本</span></h3><div class="pd-history">' + historyHTML + '</div></section>' +
@@ -569,18 +552,6 @@
     });
     modal.addEventListener('click', function (e) {
       if (e.target.closest('[data-close-modal]')) { closeModal(); return; }
-      var scrollBtn = e.target.closest('[data-scroll-contact]');
-      if (scrollBtn) {
-        e.preventDefault();
-        var sec = $('#pd-downloads', modalContent);
-        if (sec) sec.scrollIntoView({ behavior: reduceMotion ? 'auto' : 'smooth', block: 'start' });
-        return;
-      }
-      var copyEmailBtn = e.target.closest('[data-copy-email]');
-      if (copyEmailBtn) {
-        copyText(DATA.site.author.email).then(function () { showToast('邮箱已复制：' + DATA.site.author.email); }, function () { showToast('复制失败，请手动复制邮箱'); });
-        return;
-      }
       var gal = e.target.closest('[data-lb-index]');
       if (gal) { openLightbox(Number(gal.dataset.lbIndex)); return; }
       var dup = e.target.closest('[data-copy-link]');

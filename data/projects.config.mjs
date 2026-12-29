@@ -9,9 +9,9 @@ export const site = {
   title: '涟光集 · Cyrene Home｜ManYi（LuLu）的个人作品集',
   tagline: '把散落的灵感，酿成可以握住的星光',
   description:
-    '涟光集是 ManYi（LuLu）的个人作品集：独立开发 Android、Windows 应用与 DeepSeek Harness 插件——Chatsuper（昔涟）、GithubUP、涟音 BiliDown、涟舟 FTP、SetupForge 等，另有私有仓库作品番茄书阁（Windows / Android）的介绍；获取安装包请邮件联系。',
+    '涟光集是 ManYi（LuLu）的个人作品集：独立开发 Android、Windows 应用与 DeepSeek Harness 插件——Chatsuper（昔涟）、GithubUP、涟音 BiliDown、涟舟 FTP、SetupForge 等，以及私有仓库作品番茄书阁（Windows / Android）；所有作品的安装包均可直接下载。',
   url: 'https://womanyi.github.io/',
-  version: 'v1.1.0',
+  version: 'v1.2.0',
   updated: '2026-12-30',
   keywords: 'ManYi, LuLu, Womanyi, 涟光集, Cyrene Home, 昔涟主题, 个人主页, 作品集, GithubUP, 涟音 BiliDown, 涟舟 FTP, SetupForge, Dsh-Retry, Chatsuper',
   author: {
@@ -375,7 +375,7 @@ export const privateProjects = [
       '系统集成：SMTC 系统媒体卡片与耳机媒体键控制、Windows SAPI 本地朗读回退、高 DPI 适配、托盘最小化；Cookie 仅保存在本机',
     ],
     notice:
-      '本仓库为私有仓库，源码与安装包不公开展示；以上介绍整理自项目 README，最新状态以项目实际为准。应用为第三方学习研究工具，与番茄小说官方无任何关联；请遵守当地法律法规与平台协议，请支持正版。',
+      '本仓库为私有仓库，源代码不公开展示；安装包已由作者公开上传至本站 GitHub Release，可直接下载。以上介绍整理自项目 README，最新状态以项目实际为准。应用为第三方学习研究工具，与番茄小说官方无任何关联；请遵守当地法律法规与平台协议，请支持正版。',
     assetHints: {
       'installer.exe': '安装包：Inno Setup，静默安装与干净卸载（约 26.5 MB，需本机具备 .NET Framework 4.7.2 与 WebView2）',
       'portable.7z': '绿色压缩包：解压即用，含程序、WebView2 托管组件与文档（约 24.6 MB）',
@@ -386,17 +386,17 @@ export const privateProjects = [
     gallery: [
       { src: 'assets/img/concepts/tomato-win.svg', caption: '主题概念插画 · 桌面书窗', kind: 'art' },
     ],
-    repoNote: '该仓库为私有仓库，不公开源代码、提交记录与安装包下载；介绍内容整理自项目 README。如需试用或交流，欢迎邮件联系。',
+    repoNote: '该仓库为私有仓库，不公开源代码、提交记录；安装包已由作者公开上传至本站 Releases，可直接下载。介绍内容整理自项目 README。',
     releases: [
       {
         tag: 'v2.97.0',
         name: '番茄书阁 v2.97.0 (Windows)',
         publishedAt: '2026-12-29T15:24:13Z',
         assets: [
-          { name: 'TomatoBook-WinForms-v2.97.0-installer.exe', size: 27788315 },
-          { name: 'TomatoBook-WinForms-v2.97.0-portable.7z', size: 25745229 },
-          { name: 'TomatoBook-WinForms-v2.97.0-runtime-check.exe', size: 27789836 },
-          { name: 'TomatoBook-WinForms-v2.97.0-full-bundled.exe', size: 650288320 },
+          { name: 'TomatoBook-WinForms-v2.97.0-installer.exe', size: 27788315, url: 'https://github.com/Womanyi/Womanyi.github.io/releases/download/v1.2.0/TomatoBook-WinForms-v2.97.0-installer.exe' },
+          { name: 'TomatoBook-WinForms-v2.97.0-portable.7z', size: 25745229, url: 'https://github.com/Womanyi/Womanyi.github.io/releases/download/v1.2.0/TomatoBook-WinForms-v2.97.0-portable.7z' },
+          { name: 'TomatoBook-WinForms-v2.97.0-runtime-check.exe', size: 27789836, url: 'https://github.com/Womanyi/Womanyi.github.io/releases/download/v1.2.0/TomatoBook-WinForms-v2.97.0-runtime-check.exe' },
+          { name: 'TomatoBook-WinForms-v2.97.0-full-bundled.exe', size: 650288320, url: 'https://github.com/Womanyi/Womanyi.github.io/releases/download/v1.2.0/TomatoBook-WinForms-v2.97.0-full-bundled.exe' },
         ],
       },
       { tag: 'v2.96.0', name: '番茄书阁 v2.96.0 (Windows)', publishedAt: '2026-12-28T22:18:54Z' },
@@ -438,7 +438,7 @@ export const privateProjects = [
       '界面与细节：多套主题色、毛玻璃效果、全应用按键独立描边、四柱光浪加载动画、应用内更新日志与诊断日志导出',
     ],
     notice:
-      '本仓库为私有仓库，源码与安装包不公开展示；以上介绍整理自项目 README，最新状态以项目实际为准。应用为第三方学习研究工具，与番茄小说官方无任何关联；请遵守当地法律法规与平台协议，请支持正版。',
+      '本仓库为私有仓库，源代码不公开展示；安装包已由作者公开上传至本站 GitHub Release，可直接下载。以上介绍整理自项目 README，最新状态以项目实际为准。应用为第三方学习研究工具，与番茄小说官方无任何关联；请遵守当地法律法规与平台协议，请支持正版。',
     assetHints: {
       '.apk': 'Android 通用 APK：支持 Android 7.1+，含 arm64-v8a / armeabi-v7a / x86_64 ABI',
     },
@@ -446,13 +446,13 @@ export const privateProjects = [
     gallery: [
       { src: 'assets/img/concepts/tomato-android.svg', caption: '主题概念插画 · 掌中书阁', kind: 'art' },
     ],
-    repoNote: '该仓库为私有仓库，不公开源代码、提交记录与安装包下载；介绍内容整理自项目 README。如需试用或交流，欢迎邮件联系。',
+    repoNote: '该仓库为私有仓库，不公开源代码、提交记录；安装包已由作者公开上传至本站 Releases，可直接下载。介绍内容整理自项目 README。',
     releases: [
       {
         tag: 'v3.38.0',
         name: 'v3.38.0 · AI 音色真正生效 / 纯听书 / 耳机控制 / 评论发图 / 搜索优化',
         publishedAt: '2026-12-29T15:46:28Z',
-        assets: [{ name: 'FanqieShelf-3.38.0-android-universal.apk', size: 38223982 }],
+        assets: [{ name: 'FanqieShelf-3.38.0-android-universal.apk', size: 38223982, url: 'https://github.com/Womanyi/Womanyi.github.io/releases/download/v1.2.0/FanqieShelf-3.38.0-android-universal.apk' }],
       },
       { tag: 'v3.37.0', name: 'v3.37.0 · 番茄书阁 Tomato book Android · AI 音色切换修复', publishedAt: '2026-12-28T22:03:58Z' },
       { tag: 'v3.36.0', name: 'v3.36.0 · 番茄书阁 Tomato book Android · UI 体验大修', publishedAt: '2026-12-28T16:45:26Z' },
@@ -593,6 +593,19 @@ export const releaseNotes = {
 
 /** 本站更新日志（与 CHANGELOG.md 保持同步） */
 export const siteChangelog = [
+  {
+    version: 'v1.2.0',
+    date: '2026-12-30',
+    title: '直链下载版 · 所有作品一键直达',
+    text: '公开项目恢复 GitHub Releases 直链下载；番茄书阁 Windows / Android 的安装包也公开上传到本站 Release，全部作品均可直接下载。',
+    items: [
+      '公开项目的卡片与详情弹层恢复「下载 / 立即下载」直链按钮，全部指向对应仓库 GitHub Releases 的原始附件',
+      '番茄书阁 Windows v2.97.0（安装包、绿色版、运行库检测版、全包含版）与 Android v3.38.0 APK 已公开上传到本站 GitHub Release v1.2.0，页面提供直接下载',
+      '私有仓库的源代码与提交记录仍不公开；介绍卡片保留锁标识与「私有仓库（源码不公开）」说明',
+      '全站移除邮件获取 / 邮箱联系获取的下载按钮，邮件仅用于联系与交流；数据中不再包含 mailto 下载链接',
+      '用户协议、免责声明、开源许可页同步更新为直链下载与私有源码说明',
+    ],
+  },
   {
     version: 'v1.1.0',
     date: '2026-12-30',
