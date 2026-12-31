@@ -167,29 +167,24 @@ async function main() {
       feedItems: document.querySelectorAll('#feedList .feed-item').length,
       feedCount: document.querySelector('#feedCount').textContent,
       siteLog: document.querySelectorAll('#siteLogList .sitelog__item').length,
-      showcase: document.querySelectorAll('#showcaseList .showcase').length,
       overflow: document.documentElement.scrollWidth - window.innerWidth,
-      fonts: { display: document.fonts.check('16px "ZCOOL XiaoWei"'), script: document.fonts.check('16px "Ma Shan Zheng"') },
-      heroImg: (()=>{ const i=document.querySelector('.hero-card img'); return i && i.complete && i.naturalWidth>0; })(),
+      fonts: { display: document.fonts.check('16px "ZCOOL XiaoWei"') },
+      fontsLoaded: Array.from(document.fonts).filter(f => f.status === 'loaded').map(f => f.family.replace(/"/g, '')),
+      heroImg: (()=>{ const i=document.querySelector('.portrait img'); return i && i.complete && i.naturalWidth>0; })(),
       hasData: !!window.CY_HOME_DATA,
       totals: window.CY_HOME_DATA.totals
     })`);
     check('标题与语言正确', d.title.includes('涟光集') && d.lang === 'zh-CN', d.title);
-    check('7 张项目卡片、3 组精选速览', d.cards === 7 && d.showcase === 3, `cards=${d.cards} showcase=${d.showcase}`);
+    check('7 张公开项目卡片', d.cards === 7, `cards=${d.cards}`);
     check('更新日志默认折叠显示 5 条 / 共 16 条', d.feedItems === 5 && d.feedCount === '16', `items=${d.feedItems} count=${d.feedCount}`);
     check('私有星藏 2 张卡片（番茄书阁 Windows / Android）', d.privateCards === 2 && d.privateTitles.some(t => t.includes('Windows')) && d.privateTitles.some(t => t.includes('Android')), d.privateTitles.join(' / '));
     check('全站卡片均有直链下载（7 公开 + 2 私有 = 9 个）、无邮件获取按钮', d.directDownloads === 9 && d.mailLinks > 0 && d.oldMailGet === false, `direct=${d.directDownloads} mailto=${d.mailLinks}`);
     check('页面不包含被排除的 wode-backup 仓库', d.leakedRepo === false);
-    check('本站日志 3 条（v1.2.0 / v1.1.0 / v1.0.0）', d.siteLog === 3, `log=${d.siteLog}`);
+    check('本站日志 4 条（最新 v1.3.0）', d.siteLog === 4, `log=${d.siteLog}`);
     check('桌面 1440px 无横向溢出', d.overflow <= 1, `overflow=${d.overflow}`);
-    check('字体加载成功（子集 woff2）', d.fonts.display && d.fonts.script, JSON.stringify(d.fonts));
+    check('标题字体加载成功（仅站酷小薇体子集，无手写体）', d.fonts.display && !d.fontsLoaded.includes('Ma Shan Zheng'), JSON.stringify(d.fonts));
     check('首屏主视觉图片加载成功', !!d.heroImg);
     check('数据统计与实际一致（公开 7 / 16 / 42，私有 2 个 9 个版本，合计 9 个作品）', d.totals.repos === 7 && d.totals.releases === 16 && d.totals.assets === 42 && d.totals.privateRepos === 2 && d.totals.privateReleases === 9 && d.totals.totalWorks === 9, JSON.stringify(d.totals));
-
-    // 等待数字动画结束
-    await sleep(1500);
-    const nums = await evalJS(`Array.from(document.querySelectorAll('.stat__num')).map(e=>e.textContent.trim())`);
-    check('统计数字滚动后为 7 / 16 / 42 / 3', JSON.stringify(nums) === JSON.stringify(['7', '16', '42', '3']), JSON.stringify(nums));
 
     // 滚动整页触发懒加载与显现
     const broken = await evalJS(`(async()=>{ const out=[]; const sleep=ms=>new Promise(r=>setTimeout(r,ms)); const prev=document.documentElement.style.scrollBehavior; document.documentElement.style.scrollBehavior='auto'; const h=document.documentElement.scrollHeight; for(let y=0;y<h;y+=420){ window.scrollTo(0,y); await sleep(110); } await sleep(500); window.scrollTo(0,0); await sleep(400); document.documentElement.style.scrollBehavior=prev; for(const i of Array.from(document.images)){ if(i.getAttribute('src') && (!i.complete || i.naturalWidth===0)) out.push(i.currentSrc||i.src); } return out; })()`);
@@ -204,9 +199,9 @@ async function main() {
 
     console.log('\n[2] 作品筛选');
     for (const [f, expect] of [['android', 3], ['windows', 3], ['dsh', 3], ['all', 7]]) {
-      await click(`.filter__btn[data-filter="${f}"]`);
+      await click(`.filter-btn[data-filter="${f}"]`);
       await sleep(350);
-      const r = await evalJS(`({ n: document.querySelectorAll('#projectGrid .project-card').length, active: document.querySelector('.filter__btn.is-active').dataset.filter, names: Array.from(document.querySelectorAll('#projectGrid .card-title')).map(e=>e.textContent) })`);
+      const r = await evalJS(`({ n: document.querySelectorAll('#projectGrid .project-card').length, active: document.querySelector('.filter-btn.is-active').dataset.filter, names: Array.from(document.querySelectorAll('#projectGrid .project-card__title')).map(e=>e.textContent) })`);
       check(`筛选 ${f} → ${expect} 个项目`, r.n === expect && r.active === f, `names=${r.names.join(' / ')}`);
     }
     await click('a[href="#works"]'); await sleep(600);
@@ -231,7 +226,7 @@ async function main() {
     check('涟音 BiliDown 弹层打开且锁定页面滚动', bili.open && bili.aria === 'false' && bili.bodyLocked && bili.hash === '#project/bili', `hash=${bili.hash}`);
     check('弹层标题正确', /涟音 BiliDown/.test(bili.title || ''), bili.title);
     check('最新 5 个文件全部列出，下载按钮均为 GitHub Releases 直链', bili.assets.length === 5 && bili.assets.every((a) => a.href.startsWith('https://github.com/Womanyi/BiliBilidownload-YIMAN/releases/download/') && a.href.endsWith('/' + a.name)), bili.assets.map((a) => a.name + ' ' + a.size).join(' | '));
-    check('弹层下载区标题为「下载最新版」且直链数量 ≥ 5', bili.downloadTitle === '下载最新版' && bili.direct >= 5, `title=${bili.downloadTitle} direct=${bili.direct}`);
+    check('弹层下载区标题为「下载最新版」且直链数量 ≥ 5', bili.downloadTitle.includes('下载最新版') && bili.direct >= 5, `title=${bili.downloadTitle} direct=${bili.direct}`);
     check('附件说明与大小已生成', bili.assets.every((a) => a.desc && a.size), bili.assets.map((a) => a.desc).join(' / '));
     check('画廊 8 张、亮点 5 条、信息条 5 项', bili.gallery === 8 && bili.highlights === 5 && bili.meta === 5, `gal=${bili.gallery} hl=${bili.highlights} meta=${bili.meta}`);
     await screenshot('screenshot-project.png');
@@ -260,7 +255,7 @@ async function main() {
 
     const privateProjects = await evalJS(`(async()=>{ const out=[]; const sleep=ms=>new Promise(r=>setTimeout(r,ms)); for(const p of window.CY_HOME_DATA.privateProjects){ const btn=document.querySelector('#privateGrid [data-detail="'+p.id+'"]'); if(!btn){ out.push({id:p.id,missing:true}); continue; } btn.click(); await sleep(100); const modal=document.querySelector('#projectModal'); const dls=Array.from(modal.querySelectorAll('.dl-item__btn')).map(a=>a.getAttribute('href')); const names=p.releases[0].assets.map(a=>a.name); out.push({ id:p.id, open:modal.classList.contains('is-open'), title:(document.querySelector('#modalTitle')||{}).textContent||'', assets:dls, expectedAssets:p.releases[0].assets.length, assetsOk:dls.length===names.length && dls.every((h,i)=>h.startsWith('https://github.com/Womanyi/Womanyi.github.io/releases/download/v1.2.0/') && h.endsWith('/'+names[i])), history:modal.querySelectorAll('.pd-hist').length, expectedHistory:p.releaseCount, historyLinks:modal.querySelectorAll('.pd-hist a').length, gallery:modal.querySelectorAll('.gal-item').length, expectedGallery:p.gallery.length, highlights:modal.querySelectorAll('.pd-highlights li').length, notice:((modal.querySelector('.pd-notice')||{}).textContent||'').length, downloadTitle:(modal.querySelector('#pd-downloads h3')||{}).textContent||'', metaText:Array.from(modal.querySelectorAll('.pd-meta__item')).map(e=>e.textContent).join('|'), privateRepoLinks:modal.querySelectorAll('a[href*="Tomato-book-Windows"], a[href*="Tomato-book-Android"]').length, direct:modal.querySelectorAll('a[href*="releases/download/"]').length }); document.dispatchEvent(new KeyboardEvent('keydown',{key:'Escape',bubbles:true})); await sleep(80); } return out; })()`);
     for (const p of privateProjects) {
-      const ok = !p.missing && p.open && /番茄书阁/.test(p.title) && p.assets.length === p.expectedAssets && p.assetsOk && p.direct >= p.expectedAssets && p.history === p.expectedHistory && p.historyLinks === 0 && p.privateRepoLinks === 0 && p.gallery === p.expectedGallery && p.highlights >= 5 && p.notice > 10 && p.downloadTitle === '下载最新版' && p.metaText.includes('仓库状态') && p.metaText.includes('私有仓库（源码不公开）');
+      const ok = !p.missing && p.open && /番茄书阁/.test(p.title) && p.assets.length === p.expectedAssets && p.assetsOk && p.direct >= p.expectedAssets && p.history === p.expectedHistory && p.historyLinks === 0 && p.privateRepoLinks === 0 && p.gallery === p.expectedGallery && p.highlights >= 5 && p.notice > 10 && p.downloadTitle.includes('下载最新版') && p.metaText.includes('仓库状态') && p.metaText.includes('私有仓库（源码不公开）');
       check(`私有项目 ${p.id}：弹层 / 本站 Release 直链 ${p.expectedAssets} / 版本 ${p.expectedHistory} / 无私有仓库链接`, ok, ok ? p.title : JSON.stringify(p));
     }
 
@@ -274,21 +269,23 @@ async function main() {
     await click('[data-feed-proj="all"]'); await sleep(400);
     await click('#tabSite'); await sleep(350);
     feed = await evalJS(`({ feedHidden: document.querySelector('#panelFeed').hidden, siteHidden: document.querySelector('#panelSite').hidden, log: document.querySelectorAll('#siteLogList .sitelog__item').length, ver: document.querySelector('.sitelog__ver').textContent })`);
-    check('切换到本站日志并显示 3 条（最新 v1.2.0）', feed.feedHidden && !feed.siteHidden && feed.log === 3 && feed.ver === 'v1.2.0', JSON.stringify(feed));
+    check('切换到本站更新并显示 4 条（最新 v1.3.0）', feed.feedHidden && !feed.siteHidden && feed.log === 4 && feed.ver === 'v1.3.0', JSON.stringify(feed));
     await click('#tabFeed'); await sleep(300);
 
     console.log('\n[5] 主题切换与持久化');
     await evalJS('window.scrollTo(0,0)'); await sleep(300);
+    let initialTheme = await evalJS(`({ theme: document.documentElement.getAttribute('data-theme'), stored: localStorage.getItem('cyrene-theme') })`);
+    check('默认日间主题（无 data-theme）', initialTheme.theme === null, JSON.stringify(initialTheme));
     await click('#themeToggle'); await sleep(450);
     let theme = await evalJS(`({ theme: document.documentElement.getAttribute('data-theme'), stored: localStorage.getItem('cyrene-theme'), bg: getComputedStyle(document.body).backgroundColor, label: document.querySelector('#themeToggle').getAttribute('aria-label') })`);
-    check('切换到晨光主题并写入 localStorage', theme.theme === 'light' && theme.stored === 'light' && /星夜/.test(theme.label), JSON.stringify(theme));
+    check('切换到夜间模式并写入 localStorage', theme.theme === 'dark' && theme.stored === 'dark' && /日间/.test(theme.label), JSON.stringify(theme));
     await goto(base + '/');
     await sleep(400);
     theme = await evalJS(`({ theme: document.documentElement.getAttribute('data-theme'), fc: getComputedStyle(document.body).color })`);
-    check('刷新后仍保持晨光主题', theme.theme === 'light', JSON.stringify(theme));
+    check('刷新后仍保持夜间模式', theme.theme === 'dark', JSON.stringify(theme));
     await click('#themeToggle'); await sleep(400);
     theme = await evalJS(`({ theme: document.documentElement.getAttribute('data-theme'), stored: localStorage.getItem('cyrene-theme') })`);
-    check('切回星夜主题', theme.theme === null && theme.stored === 'dark', JSON.stringify(theme));
+    check('切回日间模式', theme.theme === null && theme.stored === 'light', JSON.stringify(theme));
 
     console.log('\n[6] 移动端 390px / 平板 820px 响应式');
     await setViewport(390, 844, true);
@@ -323,8 +320,8 @@ async function main() {
     await cdp.send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-reduced-motion', value: 'reduce' }] });
     await goto(base + '/');
     await sleep(600);
-    const rm = await evalJS(`({ canvas: getComputedStyle(document.querySelector('#stars')).display, caret: getComputedStyle(document.querySelector('.caret')).display, heroOpacity: getComputedStyle(document.querySelector('.hero__title .line')).opacity, revealVisible: Array.from(document.querySelectorAll('.reveal')).every(el => el.classList.contains('is-visible') || getComputedStyle(el).opacity === '1'), cards: document.querySelectorAll('#projectGrid .project-card').length })`);
-    check('prefers-reduced-motion 下关闭粒子画布与光标闪烁、内容可见', rm.canvas === 'none' && rm.caret === 'none' && Number(rm.heroOpacity) > 0.9 && rm.revealVisible && rm.cards === 7, JSON.stringify(rm));
+    const rm = await evalJS(`({ heroAnim: getComputedStyle(document.querySelector('.hero'),'::before').animationName, petalAnim: getComputedStyle(document.querySelector('.hero__caption svg')).animationName, revealOpacity: getComputedStyle(document.querySelector('.reveal')).opacity, revealVisible: Array.from(document.querySelectorAll('.reveal')).every(el => el.classList.contains('is-visible') || getComputedStyle(el).opacity === '1'), cards: document.querySelectorAll('#projectGrid .project-card').length, privateCards: document.querySelectorAll('#privateGrid .private-card').length, oldFx: !!document.querySelector('#stars, .hero__canvas, .caret') })`);
+    check('prefers-reduced-motion 下关闭动画、内容可见；页面无粒子/打字机残留', rm.heroAnim === 'none' && rm.petalAnim === 'none' && Number(rm.revealOpacity) > 0.9 && rm.revealVisible && rm.cards === 7 && rm.privateCards === 2 && rm.oldFx === false, JSON.stringify(rm));
     await cdp.send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-reduced-motion', value: 'no-preference' }] });
 
     console.log('\n[8] 法务页面与 404');

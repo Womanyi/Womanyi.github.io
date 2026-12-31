@@ -6,13 +6,13 @@
 export const site = {
   name: '涟光集',
   nameEn: 'Cyrene Home',
-  title: '涟光集 · Cyrene Home｜ManYi（LuLu）的个人作品集',
-  tagline: '把散落的灵感，酿成可以握住的星光',
+  title: 'ManYi（LuLu）｜独立开发者 · 涟光集',
+  tagline: '自己用得上的小工具，和一点个人记录。',
   description:
-    '涟光集是 ManYi（LuLu）的个人作品集：独立开发 Android、Windows 应用与 DeepSeek Harness 插件——Chatsuper（昔涟）、GithubUP、涟音 BiliDown、涟舟 FTP、SetupForge 等，以及私有仓库作品番茄书阁（Windows / Android）；所有作品的安装包均可直接下载。',
+    'ManYi（LuLu）的个人站点。独立开发者，写 Android、Windows 应用和 DeepSeek Harness 插件。这里放了 7 个开源项目和 2 个私有项目，安装包都可以直接下载。',
   url: 'https://womanyi.github.io/',
-  version: 'v1.2.0',
-  updated: '2026-12-30',
+  version: 'v1.3.0',
+  updated: '2026-12-31',
   keywords: 'ManYi, LuLu, Womanyi, 涟光集, Cyrene Home, 昔涟主题, 个人主页, 作品集, GithubUP, 涟音 BiliDown, 涟舟 FTP, SetupForge, Dsh-Retry, Chatsuper',
   author: {
     name: 'ManYi（LuLu）',
@@ -24,26 +24,8 @@ export const site = {
   license: 'GPL-3.0',
   licenseUrl: 'https://www.gnu.org/licenses/gpl-3.0.html',
   role: '独立开发者',
-  roles: ['独立开发者', 'Android · Windows · DSH 插件', '昔涟主题爱好者', '把灵感收进记忆里'],
+  roles: ['独立开发者'],
 };
-
-export const about = {
-  lead: '你好呀，我是 ManYi（LuLu）。',
-  paragraphs: [
-    '一个喜欢把日常里的小愿望，慢慢做成顺手又好看的工具的独立开发者。写 Android 与 Windows 应用，也给 DeepSeek Harness 做插件——希望技术不只是「能用」，还能带着一点温度与呼吸感。',
-    '从 AI 对话客户端、视频下载器、FTP 文件管理器到安装包制作工具，这里的每一个作品都来自真实的使用场景。欢迎点开卡片看看它们长什么样，也欢迎直接去 GitHub 读源码、提建议。',
-  ],
-  quote: '把复杂的事理清楚，把小小的愿望慢慢变成现实。',
-  facts: [
-    { label: 'GitHub', value: '@Womanyi', sub: '2023 年 9 月加入' },
-    { label: '邮箱', value: 'womanyi2023@outlook.com', sub: '欢迎来信' },
-    { label: '方向', value: 'Android · Windows · DSH 插件', sub: '独立开发' },
-    { label: '开源许可', value: 'GPL-3.0 / MIT', sub: '源码开放' },
-  ],
-  chips: ['Android', 'Windows', 'DeepSeek Harness 插件', '微涟 M3 设计系统', '昔涟主题'],
-};
-
-export const heroLine = ['把灵感', '酿成握得住的星光'];
 
 /** 项目元信息 + 人工撰写的图文内容；顺序即页面展示顺序 */
 export const projects = [
@@ -52,10 +34,10 @@ export const projects = [
     repo: 'CyreneChatAndroid',
     name: 'Chatsuper（昔涟）',
     en: 'CyreneChatAndroid',
-    badge: '旗舰 · Android',
+    badge: 'Android',
     accent: '#ff9ecb',
     accent2: '#b79bff',
-    tagline: '把 AI 对话，收进一湾温柔的光里',
+    tagline: 'Android 上的 AI 对话客户端，支持多家模型、本地工具和语音。',
     summary:
       'Chatsuper（又名「昔涟」/ Cyrene）是一个功能完整的 Android 端 AI 聊天客户端，围绕「多供应商 + 多协议 + 本地工具能力」设计。采用微涟 M3 设计系统，支持亮暗双主题、壁纸与流式动画。',
     tags: ['Kotlin', 'Android 7.1+', '微涟 M3'],
@@ -93,7 +75,7 @@ export const projects = [
     badge: 'Windows · DSH 插件',
     accent: '#8fd4ff',
     accent2: '#8f96ff',
-    tagline: '把本机的灵感，稳稳送上云端',
+    tagline: '把本机文件、文件夹和 Release 附件传到 GitHub 的 Windows 桌面工具。',
     summary:
       'GithubUP 是一个图形化的 GitHub 上传工具：把本机文件、文件夹或二者混合交到 GitHub，内置「GitHub 工作台」覆盖仓库、分支、Tag、提交、Issue、PR、Actions 等常用能力，也能发布 Release 附件、同步已有 Git 仓库，并在 DeepSeek Harness 中通过 github_up 工具直接上传。',
     tags: ['C#', 'Windows 10+', 'DSH 插件'],
@@ -129,10 +111,10 @@ export const projects = [
     repo: 'BiliBilidownload-YIMAN',
     name: '涟音 BiliDown',
     en: 'Lianyin BiliDown',
-    badge: 'Windows · Android',
+    badge: 'Windows / Android',
     accent: '#ff8fc4',
     accent2: '#9298ff',
-    tagline: '把喜欢的画面与声音，轻轻收进记忆里♪',
+    tagline: '下载哔哩哔哩视频的 Windows / Android 工具，支持分 P、番剧和断点续传。',
     summary:
       '涟音 BiliDown 是独立开发的哔哩哔哩视频下载工具，包含 Windows 桌面版与 Android 手机版。支持普通视频、多 P、番剧 / 电影，4K / HDR / Hi-Res / 1080P 回退解析、网页登录与 Cookie 导入、直链导出、官方播放器预览、批量导入、封面 / 弹幕下载、稍后再看 / 收藏夹、分段断点续传与 FFmpeg 无损封装。',
     tags: ['C# / Kotlin', 'Windows 10 1809+', 'Android 7.1+'],
@@ -179,7 +161,7 @@ export const projects = [
     badge: 'Android',
     accent: '#8fd8ff',
     accent2: '#ffa9d6',
-    tagline: '把远方的文件，轻轻带到手边。',
+    tagline: 'Android 上的多账号 FTP / FTPS 文件管理器，能预览、上传和批量下载。',
     summary:
       '涟舟 FTP 是为 Android 打造的多账号 FTP / FTPS 文件管理器。一个账号可保存多个地址，支持应用内预览、删除、批量下载、上传与传输队列；界面遵循微涟 M3 设计系统，文件图标全部自绘。',
     tags: ['Kotlin', 'Android 7.1+', '通用 APK'],
@@ -218,7 +200,7 @@ export const projects = [
     badge: 'Windows',
     accent: '#c0a4ff',
     accent2: '#ffc0e4',
-    tagline: '把任意程序目录，装进一只精致的礼盒',
+    tagline: '基于 Inno Setup 的 Windows 安装包制作工具，WinUI 3 界面。',
     summary:
       'SetupForge 是一个 WinUI 3 版 Windows 安装包制作工具：选择程序目录，底层调用 Inno Setup 6 编译。支持版权信息、自定义背景图、用户协议模板、注册表导入、激活码 / 解压密码、证书签名与打包进度百分比，并支持中英双语实时切换。',
     tags: ['C#', 'WinUI 3', 'Inno Setup 6'],
@@ -263,7 +245,7 @@ export const projects = [
     badge: 'DSH 插件',
     accent: '#ffcf8f',
     accent2: '#ff9ec4',
-    tagline: '给每一次意外中断，一次温柔的重来',
+    tagline: '给 DSH 的模型请求和工具调用做自动重试的插件，可在设置页调整延迟。',
     summary:
       '给 DeepSeek Harness（DSH）会话加一层有耐心、可预期的自动重试：模型请求失败、工具执行异常与意外回合失败都可以按延迟表自动重来。v1.1.1 新增可视化设置页，所有开关与延迟都能在 DSH 设置里调整，不必再手改配置文件。',
     tags: ['JavaScript', 'DSH 插件', 'MIT'],
@@ -301,7 +283,7 @@ export const projects = [
     badge: 'DSH 插件',
     accent: '#ffb49a',
     accent2: '#9fc6ff',
-    tagline: '把对话的起点，轻轻握在自己手里',
+    tagline: '在 DSH 设置里直接编辑、追加或替换系统提示词的插件。',
     summary:
       '一个 DeepSeek Harness 插件：在「设置 → 系统提示词」里直接编辑、追加或替换系统提示词，保存后从下一轮对话起立即生效——不需要改配置文件，也不需要重启 Harness。',
     tags: ['JavaScript', 'DSH 插件', 'MIT'],
@@ -348,10 +330,10 @@ export const privateProjects = [
     repo: 'Tomato-book-Windows',
     name: '番茄书阁 · Windows 版',
     en: 'Tomato-book-Windows · 私有仓库',
-    badge: '私有 · Windows',
+    badge: 'Windows',
     accent: '#ff9f8a',
     accent2: '#ffd08a',
-    tagline: '把找书、看书、听书与收藏，装进一扇桌面书窗',
+    tagline: '番茄小说 / 听书的 Windows 客户端，支持书架、下载和听书。',
     summary:
       '「番茄书阁」Windows 版把「找书—看书—听书—离线保存—继续阅读 / 收听」的体验带到桌面：原生 WinForms 自绘微涟 M3 界面与 WebView2 前端界面，支持搜索、推荐、详情、阅读、听书、下载、缓存、历史与书架管理，是一个可直接使用的本地阅读、下载、听书与书架管理工具。',
     tags: ['C# / WinForms', 'WebView2', 'Windows 10 1809+', 'GPL-3.0'],
@@ -411,10 +393,10 @@ export const privateProjects = [
     repo: 'Tomato-book-Android',
     name: '番茄书阁 · Android 版',
     en: 'Tomato-book-Android · 私有仓库',
-    badge: '私有 · Android',
+    badge: 'Android',
     accent: '#ff8f9c',
     accent2: '#ffc48a',
-    tagline: '把整座书阁，轻轻放进口袋里',
+    tagline: '番茄小说 / 听书的 Android 客户端，支持搜索、下载、听书和书架。',
     summary:
       '「番茄书阁」Android 版（FanqieShelf / Tomato book Android）是一个能搜、能看、能听、能存的番茄小说客户端：微涟 M3 设计系统、多套主题色与毛玻璃效果，支持推荐、搜索、排行榜、详情、阅读、书架、下载缓存、在线听书与本地导入，带来完整的移动端阅读与听书体验。',
     tags: ['Kotlin', 'Android 7.1+', '微涟 M3', 'GPL-3.0'],
@@ -457,52 +439,6 @@ export const privateProjects = [
       { tag: 'v3.37.0', name: 'v3.37.0 · 番茄书阁 Tomato book Android · AI 音色切换修复', publishedAt: '2026-12-28T22:03:58Z' },
       { tag: 'v3.36.0', name: 'v3.36.0 · 番茄书阁 Tomato book Android · UI 体验大修', publishedAt: '2026-12-28T16:45:26Z' },
       { tag: 'v3.35.0', name: 'v3.35.0 · 番茄书阁 Tomato book Android', publishedAt: '2026-12-27T06:09:04Z' },
-    ],
-  },
-];
-
-/** 精选速览（3 个具有真实界面截图的代表项目） */
-export const showcases = [
-  {
-    project: 'bili',
-    index: '01',
-    eyebrow: 'DESKTOP · 桌面体验',
-    title: '涟音 BiliDown',
-    tagline: '把喜欢的画面与声音，轻轻收进记忆里♪',
-    text: 'Windows 桌面版与 Android 手机版双端同步更新。清晰的下载页、任务队列与番剧工作台，让每一次保存都井井有条；新版本还带来了集中管理全部文件的「已下载」页面。',
-    points: ['Windows v1.3.0 / Android v1.2.1', '分段断点续传 + FFmpeg 无损封装', '安装包自包含运行时，开箱即用'],
-    media: [
-      { src: 'assets/img/bili/main-download.webp', alt: '涟音 BiliDown 下载页', frame: 'desktop-main' },
-      { src: 'assets/img/bili/queue.webp', alt: '涟音 BiliDown 任务队列', frame: 'desktop-mini' },
-      { src: 'assets/img/bili/bangumi.webp', alt: '涟音 BiliDown 番剧页面', frame: 'desktop-mini2' },
-    ],
-  },
-  {
-    project: 'ftp',
-    index: '02',
-    eyebrow: 'ANDROID · 随身文件',
-    title: '涟舟 FTP',
-    tagline: '把远方的文件，轻轻带到手边。',
-    text: '微涟 M3 设计语言下的多账号 FTP / FTPS 文件管理器。柔和渐变、圆润卡片与自绘文件图标，让远程文件浏览、预览与传输也变得轻盈。',
-    points: ['多账号 · 多地址 · 断点续传', '图片 / 文本 / PDF / 音视频应用内预览', 'Android Keystore AES-256-GCM 加密凭据'],
-    media: [
-      { src: 'assets/img/ftp/home.webp', alt: '涟舟 FTP 首页', frame: 'phone-main' },
-      { src: 'assets/img/ftp/account-edit.webp', alt: '涟舟 FTP 账号与地址', frame: 'phone-mini' },
-      { src: 'assets/img/ftp/transfers.webp', alt: '涟舟 FTP 传输中心', frame: 'phone-mini2' },
-    ],
-  },
-  {
-    project: 'setupforge',
-    index: '03',
-    eyebrow: 'WINDOWS APP · 桌面工具',
-    title: 'SetupForge',
-    tagline: '把任意程序目录，装进一只精致的礼盒',
-    text: 'WinUI 3 打造的新一代安装包制作工具。七个功能页覆盖基本信息到构建输出，注册表、签名、激活码与许可证一应俱全，还带中英双语与可视化进度。',
-    points: ['WinUI 3 · 中英双语实时切换', 'Inno Setup 6 引擎 · 打包进度百分比', '精简版 / 标准版 / 单文件版 / 自包含版'],
-    media: [
-      { src: 'assets/img/setupforge/tab-basic.webp', alt: 'SetupForge 基本信息页', frame: 'desktop-main' },
-      { src: 'assets/img/setupforge/tab-build.webp', alt: 'SetupForge 生成安装包页', frame: 'desktop-mini' },
-      { src: 'assets/img/setupforge/tab-appearance.webp', alt: 'SetupForge 外观与背景页', frame: 'desktop-mini2' },
     ],
   },
 ];
@@ -593,6 +529,20 @@ export const releaseNotes = {
 
 /** 本站更新日志（与 CHANGELOG.md 保持同步） */
 export const siteChangelog = [
+  {
+    version: 'v1.3.0',
+    date: '2026-12-31',
+    title: '去掉模板味，重新做了一版',
+    text: '把整站从深色霓虹卡片风改成暖纸色的简洁排版，文案也重写成了平时说话的语气。功能没有减少。',
+    items: [
+      '改用暖纸色背景和深墨色文字，默认是日间模式，右上角可以切到夜间模式',
+      '去掉星尘粒子、极光光斑、渐变文字、发光按钮、打字机、数字滚动和卡片倾斜这些装饰',
+      '标题不再用英文小标签和编号，改成直接的中文栏目：关于、作品、私有项目、更新、联系',
+      '重写了首屏和关于我的介绍，以及每个项目的一句话说明，尽量说清楚它是什么、给谁用',
+      '移除重复的「精选速览」大图区，截图统一放进各项目的详情里',
+      '项目卡片和详情弹层继续保留，直链下载、版本记录、法务页面都没有变',
+    ],
+  },
   {
     version: 'v1.2.0',
     date: '2026-12-30',

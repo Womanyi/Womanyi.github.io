@@ -67,7 +67,7 @@ const all = [...DATA.projects, ...(DATA.privateProjects || [])];
 for (const p of all) {
   scan(p.cover); scan(p.icon); for (const g of p.gallery || []) scan(g.src);
 }
-for (const s of DATA.showcases) for (const m of s.media) scan(m.src);
+for (const s of DATA.showcases || []) for (const m of s.media) scan(m.src);
 for (const rel of localAssets) { stats.localFiles++; if (!exists(rel)) errors.push(`data.js: 图片不存在 ${rel}`); }
 
 // 5) 项目、附件直链与私有项目链接检查
@@ -131,7 +131,8 @@ if (!appSrc.includes('dl-item__btn') || !appSrc.includes('立即下载') || !app
 if (!fs.readFileSync(path.join(ROOT, 'index.html'), 'utf8').includes('id="privateGrid"')) errors.push('index.html 缺少私有星藏容器');
 const svgFiles = ['assets/img/concepts/tomato-win.svg', 'assets/img/concepts/tomato-android.svg', 'assets/img/concepts/icon-tomato.svg'];
 for (const s of svgFiles) { if (!exists(s)) errors.push(`缺少私有项目原创插画 ${s}`); else stats.localFiles++; }
-if (!exists('assets/fonts/ZCOOLXiaoWei-Subset.woff2') || !exists('assets/fonts/MaShanZheng-Subset.woff2')) errors.push('字体子集文件缺失');
+if (!exists('assets/fonts/ZCOOLXiaoWei-Subset.woff2')) errors.push('标题字体子集缺失');
+if (exists('assets/fonts/MaShanZheng-Subset.woff2')) errors.push('已停用的手写字体仍在 assets/fonts 中');
 
 // 7) 在线检查：线上页面 + 全部最新附件直链
 if (ONLINE) {

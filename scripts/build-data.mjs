@@ -131,22 +131,13 @@ const totals = {
 
 const data = {
   site: cfg.site,
-  about: cfg.about,
-  heroLine: cfg.heroLine,
   generatedAt: new Date().toISOString(),
   snapshotAt: snapshot.syncedAt,
   totals,
   projects,
   privateProjects,
-  showcases: cfg.showcases,
   feed,
   siteChangelog: cfg.siteChangelog,
-  filters: [
-    { id: 'all', label: '全部作品' },
-    { id: 'android', label: 'Android' },
-    { id: 'windows', label: 'Windows' },
-    { id: 'dsh', label: 'DSH 插件' },
-  ],
 };
 
 fs.mkdirSync(path.join(ROOT, 'assets', 'js'), { recursive: true });

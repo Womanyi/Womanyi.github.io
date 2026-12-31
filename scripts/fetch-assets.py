@@ -67,11 +67,9 @@ JOBS = [
     # —— 插件图标（SVG 原样保存）——
     (f"{RAW}/Dsh-Retry/main/icon.svg", "icons/dsh-retry.svg", "raw", 0),
     (f"{RAW}/dsh-prompts-fix/main/icon.svg", "icons/dsh-prompt.svg", "raw", 0),
-    # —— 开源字体（OFL）——
+    # —— 开源字体（OFL）—— 仅保留标题用的站酷小薇体；手写体 Ma Shan Zheng 已在 v1.3.0 停用
     ("https://raw.githubusercontent.com/google/fonts/main/ofl/zcoolxiaowei/ZCOOLXiaoWei-Regular.ttf", "../fonts/ZCOOLXiaoWei-Regular.ttf", "font", 0),
     ("https://raw.githubusercontent.com/google/fonts/main/ofl/zcoolxiaowei/OFL.txt", "../fonts/OFL-ZCOOLXiaoWei.txt", "raw", 0),
-    ("https://raw.githubusercontent.com/google/fonts/main/ofl/mashanzheng/MaShanZheng-Regular.ttf", "../fonts/MaShanZheng-Regular.ttf", "font", 0),
-    ("https://raw.githubusercontent.com/google/fonts/main/ofl/mashanzheng/OFL.txt", "../fonts/OFL-MaShanZheng.txt", "raw", 0),
 ]
 
 
