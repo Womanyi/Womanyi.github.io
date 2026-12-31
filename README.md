@@ -4,7 +4,7 @@
 
 - 在线访问：<https://womanyi.github.io/>
 - 作者：ManYi（LuLu） · <womanyi2023@outlook.com> · GitHub：[@Womanyi](https://github.com/Womanyi)
-- 当前版本：**v1.3.0**（2026-12-31）· 站点源码 GNU GPL-3.0-or-later
+- 当前版本：**v1.3.1**（2026-12-31）· 站点源码 GNU GPL-3.0-or-later
 
 ![首页截图](docs/screenshot-home.png)
 
@@ -30,7 +30,9 @@
 - 公开项目：`https://github.com/Womanyi/<仓库>/releases/download/<标签>/<文件名>`
 - 番茄书阁：`https://github.com/Womanyi/Womanyi.github.io/releases/download/v1.2.0/<文件名>`
 
-## 关于 v1.3.0 的改动
+## 关于 v1.3.x 的改动
+
+v1.3.1：把首屏、关于、项目和区域说明的文案改短，只留必要信息；视觉与功能不变。
 
 v1.3.0 把站点从深色霓虹卡片风改成了暖纸色的简洁排版，主要是去掉「模板味 / AI 味」：
 

@@ -180,7 +180,7 @@ async function main() {
     check('私有星藏 2 张卡片（番茄书阁 Windows / Android）', d.privateCards === 2 && d.privateTitles.some(t => t.includes('Windows')) && d.privateTitles.some(t => t.includes('Android')), d.privateTitles.join(' / '));
     check('全站卡片均有直链下载（7 公开 + 2 私有 = 9 个）、无邮件获取按钮', d.directDownloads === 9 && d.mailLinks > 0 && d.oldMailGet === false, `direct=${d.directDownloads} mailto=${d.mailLinks}`);
     check('页面不包含被排除的 wode-backup 仓库', d.leakedRepo === false);
-    check('本站日志 4 条（最新 v1.3.0）', d.siteLog === 4, `log=${d.siteLog}`);
+    check('本站日志 5 条（最新 v1.3.1）', d.siteLog === 5, `log=${d.siteLog}`);
     check('桌面 1440px 无横向溢出', d.overflow <= 1, `overflow=${d.overflow}`);
     check('标题字体加载成功（仅站酷小薇体子集，无手写体）', d.fonts.display && !d.fontsLoaded.includes('Ma Shan Zheng'), JSON.stringify(d.fonts));
     check('首屏主视觉图片加载成功', !!d.heroImg);
@@ -269,7 +269,7 @@ async function main() {
     await click('[data-feed-proj="all"]'); await sleep(400);
     await click('#tabSite'); await sleep(350);
     feed = await evalJS(`({ feedHidden: document.querySelector('#panelFeed').hidden, siteHidden: document.querySelector('#panelSite').hidden, log: document.querySelectorAll('#siteLogList .sitelog__item').length, ver: document.querySelector('.sitelog__ver').textContent })`);
-    check('切换到本站更新并显示 4 条（最新 v1.3.0）', feed.feedHidden && !feed.siteHidden && feed.log === 4 && feed.ver === 'v1.3.0', JSON.stringify(feed));
+    check('切换到本站更新并显示 5 条（最新 v1.3.1）', feed.feedHidden && !feed.siteHidden && feed.log === 5 && feed.ver === 'v1.3.1', JSON.stringify(feed));
     await click('#tabFeed'); await sleep(300);
 
     console.log('\n[5] 主题切换与持久化');
