@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-29T14:16:06.655Z",
+  "syncedAt": "2026-12-31T14:03:09.520Z",
   "owner": "Womanyi",
   "profile": {
     "login": "Womanyi",
@@ -25,8 +25,26 @@
       "sizeKB": 39089,
       "createdAt": "2026-12-27T06:13:22Z",
       "updatedAt": "2026-12-27T06:20:44Z",
-      "pushedAt": "2026-12-27T06:23:04Z",
+      "pushedAt": "2026-12-31T13:18:03Z",
       "releases": [
+        {
+          "tag": "v14.8",
+          "name": "Chatsuper 14.8（CyreneChatAndroid）",
+          "body": "## Chatsuper（昔涟）14.8\n\n- **versionName**：14.8 · **versionCode**：124\n- **包名**：`com.deepseek.cyrene`\n- **作者**：ManYi（LuLu） · womanyi2023@outlook.com\n- **安装包**：`DeepSeekxCyrene-14.8.apk`（约 41.6 MB，Android 7.1+ / API 26+）\n- **开源许可证**：GNU GPL v3.0（见仓库 LICENSE）\n\n### 本版更新\n\n- **TRAE 调用方式对齐 OFM 3.2.13**：客户端身份升级为 `TraeClient/TTNet`、版本 3.4.38 / 20261124、Windows/Intel 档案；新增 Package-Type、X-Bridge-Transport、X-Harness、X-Agent-Host-Type、X-Lgw-Req-Sdk-Type、X-Lscbd-*、Referer、Sec-Fetch-* 与链路追踪头；X-Request-ID 改为 `req_<uuid>`。\n- **raw chat 通道路由**：仅 `solo_*` 与 {chat_v3, builder_v3, git_ai, code_reviewer, multimodal, system_diagnosis} 走 `/api/ide/v2/llm_raw_chat`，其余通道走 SOLO 端点 `/api/agent/v3/llm_utils_chat`。\n- **模型目录更新（2026-12-31 实测 36 个）**：新增 `Kuka-T`（Coze-2.2-Turbo，solo_agent，视觉，3 档思考）；移除 Doubao-Seed-2.1-Pro / doubao-2.0-mini / deepseek-V3.1 / code-review-judge / glm-4.7 / multimodal_image_kimi-k2.5；多模型迁到 solo_agent / solo_agent_remote，上下文封顶 200K。\n- 保留 14.7.x 全部修复（TRAE raw chat、错误分类、换号冷却、MiniMax 国际版与 adaptive 思考协议等）。\n\n### 安装\n\n下载下方 APK，在 Android 设备上允许「安装未知来源应用」后安装。\n\n### 用户协议与免责声明\n\n本软件按「现状」提供，不附带任何明示或暗示的担保；请遵守当地法律法规及所接入服务商的用户协议。API Key 与渠道凭据仅保存在本机，由使用者自行保管。详见仓库 README。\n\n完整更新说明：https://github.com/Womanyi/CyreneChatAndroid/blob/main/docs/14.8-更新说明.md",
+          "publishedAt": "2026-12-31T13:18:03Z",
+          "prerelease": false,
+          "htmlUrl": "https://github.com/Womanyi/CyreneChatAndroid/releases/tag/v14.8",
+          "assets": [
+            {
+              "name": "DeepSeekxCyrene-14.8.apk",
+              "size": 41646337,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadCount": 2,
+              "updatedAt": "2026-12-31T13:18:20Z",
+              "url": "https://github.com/Womanyi/CyreneChatAndroid/releases/download/v14.8/DeepSeekxCyrene-14.8.apk"
+            }
+          ]
+        },
         {
           "tag": "v14.7.2",
           "name": "Chatsuper 14.7.2（CyreneChatAndroid）",
@@ -39,9 +57,83 @@
               "name": "DeepSeekxCyrene-14.7.2.apk",
               "size": 41644949,
               "contentType": "application/vnd.android.package-archive",
-              "downloadCount": 3,
+              "downloadCount": 11,
               "updatedAt": "2026-12-27T06:22:27Z",
               "url": "https://github.com/Womanyi/CyreneChatAndroid/releases/download/v14.7.2/DeepSeekxCyrene-14.7.2.apk"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "PinkNote-Pro",
+      "fullName": "Womanyi/PinkNote-Pro",
+      "description": "Created by GithubUP",
+      "htmlUrl": "https://github.com/Womanyi/PinkNote-Pro",
+      "homepage": "",
+      "language": "Kotlin",
+      "license": "GPL-3.0",
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "defaultBranch": "main",
+      "topics": [],
+      "archived": false,
+      "fork": false,
+      "sizeKB": 14377,
+      "createdAt": "2026-12-31T12:20:04Z",
+      "updatedAt": "2026-12-31T12:24:48Z",
+      "pushedAt": "2026-12-31T12:41:51Z",
+      "releases": [
+        {
+          "tag": "v1.0.1",
+          "name": "PinkNote Pro v1.0.1 · 界面统一与交互优化",
+          "body": "## PinkNote Pro v1.0.1（2026-12-31）\n\n界面与交互统一打磨版 · 微涟 M3 · 完全离线 · GPL-3.0 · 作者 ManYi（LuLu）\n\n### 本版更新\n\n**界面统一**\n- 全部按钮统一尺寸并加上 1dp 边框：主/描边按钮 44dp 高、文字按钮 40dp、图标按钮 44×44dp、工具按钮 40dp、chip 38dp、分段切换 38dp、多选操作条按钮 40dp，圆角统一 12dp；FAB 补主色边框\n- 弹层内容区改为可滚动容器，内容超高自动滚动，**绝不超出画面**；快速表格格子重排防贴边；首页/编辑页/弹层/预览 uiautomator 全节点边界校验通过\n- 统一一级/二级页面顶栏样式；协议页两按钮等宽；回收站操作按钮等宽\n- 编辑工具栏固定六组顺序并加分隔线：标题 → 字形 → 段落 → 块级插入 → 媒体 → 历史\n\n**编辑体验**\n- 工具栏可一键「隐藏工具 ▾ / 展开工具 ▸」，收起让出书写空间；进入预览自动隐藏，返回恢复\n- 自动保存与保存提示优化：状态显示「未保存 · N 字」→「已保存 HH:mm」；自动保存顶部滑出「已自动保存 HH:mm」轻量胶囊，手动保存显示主色「已保存 HH:mm」并回弹按钮，不再用 Toast 遮挡内容\n- 编辑选区提示条、预览选区格式条淡入滑出动画\n\n**动画**\n- 底部弹层统一 260ms 上滑 + 淡入；保存徽标滑入淡出；工具栏收起展开；多选条滑入滑出 + FAB 缩放回弹\n\n**修复**\n- chip `minHeight` 编译问题、快速格子背景二次覆盖贴边、设置预设重复写入、二级顶栏内边距不一致\n\n### 附件\n\n- `PinkNotePro-v1.0.1.apk`（6,120,478 字节，versionCode 2 / versionName 1.0.1，minSdk 25 / targetSdk 34，RSA 4096 签名，证书与 v1.0.0 相同可直接覆盖安装）\n- `SHA256.txt`：`225d056ed9398ddf1ade9ea113a83d8626ea66940531ad8235c0d6ad32614aa2`\n\n### 测试\n\nMuMu 模拟器（Android 12 / API 32）飞行模式离线实测通过：按钮高度 38/40/44dp 一致且全屏无越界、工具栏收起/展开、自动保存徽标出现并自动淡出、手动保存徽标、表格弹层无越界、预览模式布局与选区格式条、release 包冒烟；logcat 无错误。详见仓库 [docs/测试报告.md](https://github.com/Womanyi/PinkNote-Pro/blob/main/docs/测试报告.md)。\n\n**仓库**：https://github.com/Womanyi/PinkNote-Pro · **作者**：ManYi（LuLu）· womanyi2023@outlook.com",
+          "publishedAt": "2026-12-31T12:41:52Z",
+          "prerelease": false,
+          "htmlUrl": "https://github.com/Womanyi/PinkNote-Pro/releases/tag/v1.0.1",
+          "assets": [
+            {
+              "name": "PinkNotePro-v1.0.1.apk",
+              "size": 6120478,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadCount": 1,
+              "updatedAt": "2026-12-31T12:41:56Z",
+              "url": "https://github.com/Womanyi/PinkNote-Pro/releases/download/v1.0.1/PinkNotePro-v1.0.1.apk"
+            },
+            {
+              "name": "SHA256.txt",
+              "size": 90,
+              "contentType": "application/octet-stream",
+              "downloadCount": 1,
+              "updatedAt": "2026-12-31T12:41:57Z",
+              "url": "https://github.com/Womanyi/PinkNote-Pro/releases/download/v1.0.1/SHA256.txt"
+            }
+          ]
+        },
+        {
+          "tag": "v1.0.0",
+          "name": "PinkNote Pro v1.0.0",
+          "body": "## PinkNote Pro v1.0.0（2026-12-31）\n\n微涟 M3 设计 · 完全离线 · GPL-3.0 · 作者 ManYi（LuLu）\n\n### 本版亮点\n\n- **Markdown 编辑 + 实时语法高亮 + 离线预览**：markdown-it + KaTeX + highlight.js 全部打包在本地，无网络也能完整渲染标题、表格、公式、代码块。\n- **不懂 Markdown 也能用**：选中文字点「H1/H2/H3 标题、加粗、斜体、删除线」即可套用；查看模式选中文字自动出现格式条并实时回写源码。\n- **表格更好用**：弹层顶部 6×8 快速格子点一下即插入；支持自定义行列/对齐/逐格填写、光标在表格内自动回填编辑。\n- **查看模式直接编辑表格**：点单元格改字、＋行/＋列/－行/－列/删表，实时同步 Markdown；预览底部可直接「＋ 添加表格 / ＋ 公式 / ＋ 代码块」。\n- **导出**：`.md` 原文；**PDF 直接生成**（A4 分页、浅色微涟打印样式、不依赖系统打印面板）；全部 Markdown 打包 zip、全部纯文本。\n- **附件**：任意类型多选、单文件上限 100MB、卡片列表、随备份携带、局域网下载。\n- 12 枚原创微涟风贴纸 + 80 表情 + 10 类颜文字；回收站（30 天）、多选批处理、文件夹颜色/图标、置顶搜索排序；`.pinknote` ZIP 完整备份 + 兼容旧版导入；局域网只读分享（端口 8765）。\n\n### 附件\n\n- `PinkNotePro-v1.0.0.apk`（6,115,521 字节，通用 APK，minSdk 25 / targetSdk 34，RSA 4096 签名）\n- `SHA256.txt`：`e01fc312b39aff6abda2940539cf9ad0236abe770030a50bbdde5312789f42b5`\n\n### 测试\n\n- JVM 单测 36 个用例通过；预览脚本 Node 自测 17 项通过\n- MuMu 模拟器（Android 12 / API 32）**飞行模式离线**实测通过：首次流程、编辑/自动保存、离线预览全能力、查看模式单元格编辑/加行加列、选区加粗、预览添加表格、导出 `.md` 与 PDF、release 冒烟\n- 详细记录见仓库 [docs/测试报告.md](https://github.com/Womanyi/PinkNote-Pro/blob/main/docs/测试报告.md)\n\n### 许可与致谢\n\n- GPL-3.0 · Markwon 4.6.2（Apache-2.0）· markdown-it 15.3.0（MIT）· KaTeX 0.19.6（MIT）· highlight.js 11.11.1（BSD-3-Clause）\n- 作者：ManYi（LuLu）· womanyi2023@outlook.com · 仓库：https://github.com/Womanyi/PinkNote-Pro",
+          "publishedAt": "2026-12-31T12:25:01Z",
+          "prerelease": false,
+          "htmlUrl": "https://github.com/Womanyi/PinkNote-Pro/releases/tag/v1.0.0",
+          "assets": [
+            {
+              "name": "PinkNotePro-v1.0.0.apk",
+              "size": 6115521,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadCount": 1,
+              "updatedAt": "2026-12-31T12:25:05Z",
+              "url": "https://github.com/Womanyi/PinkNote-Pro/releases/download/v1.0.0/PinkNotePro-v1.0.0.apk"
+            },
+            {
+              "name": "SHA256.txt",
+              "size": 90,
+              "contentType": "application/octet-stream",
+              "downloadCount": 1,
+              "updatedAt": "2026-12-31T12:25:06Z",
+              "url": "https://github.com/Womanyi/PinkNote-Pro/releases/download/v1.0.0/SHA256.txt"
             }
           ]
         }
@@ -79,7 +171,7 @@
               "name": "Dsh-GitHub-UP-0.8.0-standalone-plugin.zip",
               "size": 190527036,
               "contentType": "application/octet-stream",
-              "downloadCount": 0,
+              "downloadCount": 2,
               "updatedAt": "2026-12-28T15:42:03Z",
               "url": "https://github.com/Womanyi/GithubUP/releases/download/v0.8.0/Dsh-GitHub-UP-0.8.0-standalone-plugin.zip"
             },
@@ -87,7 +179,7 @@
               "name": "GithubUP-0.8.0-win-x64-fdd-portable.7z",
               "size": 97214180,
               "contentType": "application/octet-stream",
-              "downloadCount": 0,
+              "downloadCount": 2,
               "updatedAt": "2026-12-27T22:47:27Z",
               "url": "https://github.com/Womanyi/GithubUP/releases/download/v0.8.0/GithubUP-0.8.0-win-x64-fdd-portable.7z"
             },
@@ -95,7 +187,7 @@
               "name": "GithubUP-0.8.0-win-x64-fdd-setup.exe",
               "size": 100851789,
               "contentType": "application/octet-stream",
-              "downloadCount": 0,
+              "downloadCount": 2,
               "updatedAt": "2026-12-27T22:46:09Z",
               "url": "https://github.com/Womanyi/GithubUP/releases/download/v0.8.0/GithubUP-0.8.0-win-x64-fdd-setup.exe"
             }
@@ -286,6 +378,386 @@
       ]
     },
     {
+      "name": "DesktopUPsetting",
+      "fullName": "Womanyi/DesktopUPsetting",
+      "description": "Created by GithubUP",
+      "htmlUrl": "https://github.com/Womanyi/DesktopUPsetting",
+      "homepage": "",
+      "language": "C#",
+      "license": "GPL-3.0",
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "defaultBranch": "main",
+      "topics": [],
+      "archived": false,
+      "fork": false,
+      "sizeKB": 731,
+      "createdAt": "2026-12-31T12:25:58Z",
+      "updatedAt": "2026-12-31T12:27:05Z",
+      "pushedAt": "2026-12-31T13:05:17Z",
+      "releases": [
+        {
+          "tag": "v1.1.0",
+          "name": "DesktopUPsetting v1.1.0 · 任务管理器隐藏",
+          "body": "## DesktopUPsetting v1.1.0（星启 · 开机自启动管家）—— 任务管理器隐藏\n\n在 v1.0.0 的「浏览 · 添加 · 编辑 · 隐藏/恢复 · 禁用/启用 · 删除 · 撤销」基础上，新增 **任务管理器隐藏**：\n\n### 本次新增\n\n- **把已注册的启动项转换为「任务管理器隐藏」**：选中已启用的注册表 Run 项（当前用户 / 所有用户 / 32 位）或启动文件夹快捷方式（用户 / 公共），点击工具栏 **「任务管理器隐藏」** 并确认。\n  - 程序会创建一个当前用户的登录计划任务 `\\DesktopUPsetting\\Hidden\\<名称>`（普通权限、登录触发，保留目标程序、参数；快捷方式还保留工作目录），然后移除原 Run 值或 `.lnk`。\n  - 效果：**程序仍会在登录后自动启动**，但不再出现在任务管理器「启动应用」页与设置「启动应用」列表中（任务计划程序中可见）；`Win32_StartupCommand` 同样不再枚举它。\n  - 列表里该项显示青色「任务管理器隐藏」徽标，仍保留原类型显示；状态栏统计对应数量。\n- **一键取消隐藏**：选中带徽标的项后按钮变为 **「取消任务管理器隐藏」**，确认即删除隐藏用的登录任务，并把原注册表值 / 快捷方式原样写回、还原原有启用状态。\n- **可撤销**：转换前完整备份原始入口，「撤销上一步」或「操作记录」页可撤销本次转换。\n- **操作保护**：转换期间该条目的隐藏 / 禁用 / 启用 / 编辑 / 删除按钮自动禁用，取消隐藏后恢复；已禁用项、计划任务与服务不可转换（核心与界面均有保护）。\n- **卸载安全**：完整包 / 精简包卸载时会先调用 `DesktopUPsetting.exe --uninstall-restore`，自动把所有转换项还原回原启动位置并删除隐藏用的登录任务，再清理程序与数据，避免留下孤儿任务。\n\n### 下载文件\n\n| 文件 | 说明 |\n|---|---|\n| `DesktopUPsetting-Setup-1.1.0.exe` | 完整安装包：主程序、文档、开始菜单 / 可选桌面快捷方式、卸载器 |\n| `DesktopUPsetting-Setup-Lite-1.1.0.exe` | 精简安装包：仅主程序、开始菜单快捷方式与卸载器 |\n| `DesktopUPsetting-Portable-1.1.0.7z` | 绿色压缩包：解压即用（请先手动取消隐藏再删除程序） |\n| `SHA256SUMS.txt` | SHA-256 校验清单 |\n\n### 注意与限制\n\n- 「任务管理器隐藏」只改变任务管理器 / 设置启动应用列表中的可见性，**不是停止自启**，也不隐藏程序运行后的进程、托盘图标或服务；转换后的登录任务使用当前用户普通令牌。\n- 所有用户的 Run 项与公共启动文件夹项转换后以当前用户登录任务运行（单用户桌面不受影响）。\n- 若手动删除 / 禁用 `\\DesktopUPsetting\\Hidden\\` 下的登录任务，或系统策略禁止登录任务运行，对应程序将不会自启；此时仍可点击「取消任务管理器隐藏」从备份恢复原入口。\n- 与「隐藏」的区别：左侧「已隐藏」页的「隐藏」会把程序移出启动入口并**停止自启**；「任务管理器隐藏」让它**继续自启但不出现在任务管理器**。\n- 需要 Windows 10（1809 及以上）～ Windows 11（26H2），系统自带 .NET Framework 4.7.2 及以上；默认管理员运行；GPL-3.0。\n- 作者：ManYi（LuLu）· womanyi2023@outlook.com · 完整更新日志见 [CHANGELOG.md](https://github.com/Womanyi/DesktopUPsetting/blob/main/CHANGELOG.md)。\n\n### 测试\n\n- 核心真机回归 **265 项断言全部通过**（新增任务管理器隐藏转换 / 恢复 / 撤销 / 卸载前批量还原等 88 项相关断言）。\n- GUI 自动化验证：转换 → 徽标与按钮切换 → 原 Run 值移除、WMI 启动列表移除、隐藏登录任务生成（LogonTrigger、Interactive、目标与参数正确）→ 取消隐藏 → 原值写回、任务删除、恢复「已启用」。\n- 安装 / 卸载实测：完整包与精简包静默安装、`--uninstall-restore` 无界面入口、静默卸载后目录 / 快捷方式 / 卸载项 / 数据目录全部清空。",
+          "publishedAt": "2026-12-31T13:03:51Z",
+          "prerelease": false,
+          "htmlUrl": "https://github.com/Womanyi/DesktopUPsetting/releases/tag/v1.1.0",
+          "assets": [
+            {
+              "name": "DesktopUPsetting-Portable-1.1.0.7z",
+              "size": 314318,
+              "contentType": "application/octet-stream",
+              "downloadCount": 1,
+              "updatedAt": "2026-12-31T13:04:05Z",
+              "url": "https://github.com/Womanyi/DesktopUPsetting/releases/download/v1.1.0/DesktopUPsetting-Portable-1.1.0.7z"
+            },
+            {
+              "name": "DesktopUPsetting-Setup-1.1.0.exe",
+              "size": 2474378,
+              "contentType": "application/octet-stream",
+              "downloadCount": 1,
+              "updatedAt": "2026-12-31T13:04:01Z",
+              "url": "https://github.com/Womanyi/DesktopUPsetting/releases/download/v1.1.0/DesktopUPsetting-Setup-1.1.0.exe"
+            },
+            {
+              "name": "DesktopUPsetting-Setup-Lite-1.1.0.exe",
+              "size": 2260987,
+              "contentType": "application/octet-stream",
+              "downloadCount": 1,
+              "updatedAt": "2026-12-31T13:04:04Z",
+              "url": "https://github.com/Womanyi/DesktopUPsetting/releases/download/v1.1.0/DesktopUPsetting-Setup-Lite-1.1.0.exe"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 307,
+              "contentType": "application/octet-stream",
+              "downloadCount": 1,
+              "updatedAt": "2026-12-31T13:04:06Z",
+              "url": "https://github.com/Womanyi/DesktopUPsetting/releases/download/v1.1.0/SHA256SUMS.txt"
+            }
+          ]
+        },
+        {
+          "tag": "v1.0.0",
+          "name": "DesktopUPsetting v1.0.0 · 星启",
+          "body": "## DesktopUPsetting v1.0.0（星启 · 开机自启动管家）首次发布\n\nWindows 开机自启动项一站式管理工具：**浏览 · 添加 · 编辑 · 隐藏 / 恢复 · 禁用 / 启用 · 删除 · 撤销**。\n\n- 覆盖：HKCU / HKLM Run、HKLM 32 位 Run（WOW6432Node）、用户与公共启动文件夹、登录 / 开机触发的计划任务、Windows 服务。\n- 隐藏 = 先完整备份再移出系统启动入口（Run 值 / 快捷方式 / 任务 XML / 服务启动类型），在「已隐藏」页一键原样恢复。\n- 禁用 / 启用：Run 项写入 Windows 原生 StartupApproved 标记，与任务管理器同步；计划任务与服务按原生状态切换。\n- 添加：4 种注册表 / 启动文件夹方式、3 种计划任务方式（普通登录、管理员提权登录、SYSTEM 静默开机）与 Windows 服务。\n- 账号账本、操作前自动备份、运行日志，添加 / 隐藏 / 禁用 / 启用 / 编辑 / 删除均可撤销。\n- 原创深色星光自绘界面、高 DPI 自适应、触屏模式、键盘与无障碍支持。\n\n### 下载文件\n\n| 文件 | 说明 |\n|---|---|\n| `DesktopUPsetting-Setup-1.0.0.exe` | 完整安装包：主程序、文档、开始菜单 / 可选桌面快捷方式、卸载器（卸载清理安装目录、快捷方式、卸载项与数据目录） |\n| `DesktopUPsetting-Setup-Lite-1.0.0.exe` | 精简安装包：仅主程序、开始菜单快捷方式与卸载器 |\n| `DesktopUPsetting-Portable-1.0.0.7z` | 绿色压缩包：解压即用 |\n| `SHA256SUMS.txt` | SHA-256 校验清单 |\n\n### 运行要求\n\n- Windows 10（1809 及以上）～ Windows 11（26H2），32 / 64 位\n- 系统自带 .NET Framework 4.7.2 及以上（Win10 1809 自带 4.7.2，1903+ / Win11 自带 4.8 / 4.8.1），无需安装 .NET 8 或任何运行库\n- 默认以管理员权限运行（UAC）\n\n### 作者与许可\n\n- 作者：ManYi（LuLu）· womanyi2023@outlook.com\n- 许可：GNU GPL-3.0\n- 源码：https://github.com/Womanyi/DesktopUPsetting\n- 更新日志：https://github.com/Womanyi/DesktopUPsetting/blob/main/CHANGELOG.md\n\n> 提示：服务删除的撤销会依据备份重新创建服务；若原服务使用带密码的登录账户，可能需要手动重新配置密码。请谨慎操作系统关键项。",
+          "publishedAt": "2026-12-31T12:28:02Z",
+          "prerelease": false,
+          "htmlUrl": "https://github.com/Womanyi/DesktopUPsetting/releases/tag/v1.0.0",
+          "assets": [
+            {
+              "name": "DesktopUPsetting-Portable-1.0.0.7z",
+              "size": 318691,
+              "contentType": "application/octet-stream",
+              "downloadCount": 1,
+              "updatedAt": "2026-12-31T12:28:11Z",
+              "url": "https://github.com/Womanyi/DesktopUPsetting/releases/download/v1.0.0/DesktopUPsetting-Portable-1.0.0.7z"
+            },
+            {
+              "name": "DesktopUPsetting-Setup-1.0.0.exe",
+              "size": 2478774,
+              "contentType": "application/octet-stream",
+              "downloadCount": 1,
+              "updatedAt": "2026-12-31T12:28:09Z",
+              "url": "https://github.com/Womanyi/DesktopUPsetting/releases/download/v1.0.0/DesktopUPsetting-Setup-1.0.0.exe"
+            },
+            {
+              "name": "DesktopUPsetting-Setup-Lite-1.0.0.exe",
+              "size": 2257648,
+              "contentType": "application/octet-stream",
+              "downloadCount": 1,
+              "updatedAt": "2026-12-31T12:28:10Z",
+              "url": "https://github.com/Womanyi/DesktopUPsetting/releases/download/v1.0.0/DesktopUPsetting-Setup-Lite-1.0.0.exe"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 307,
+              "contentType": "application/octet-stream",
+              "downloadCount": 1,
+              "updatedAt": "2026-12-31T12:28:12Z",
+              "url": "https://github.com/Womanyi/DesktopUPsetting/releases/download/v1.0.0/SHA256SUMS.txt"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "name": "AppCertBlocker",
+      "fullName": "Womanyi/AppCertBlocker",
+      "description": "Created by GithubUP",
+      "htmlUrl": "https://github.com/Womanyi/AppCertBlocker",
+      "homepage": "",
+      "language": "C#",
+      "license": "GPL-3.0",
+      "stars": 0,
+      "forks": 0,
+      "openIssues": 0,
+      "defaultBranch": "main",
+      "topics": [],
+      "archived": false,
+      "fork": false,
+      "sizeKB": 2751,
+      "createdAt": "2026-12-31T10:25:34Z",
+      "updatedAt": "2026-12-31T10:27:16Z",
+      "pushedAt": "2026-12-31T12:01:36Z",
+      "releases": [
+        {
+          "tag": "v1.0.5",
+          "name": "AppCertBlocker v1.0.5",
+          "body": "## AppCertBlocker v1.0.5\n\n**CPU 占用优化** —— 空闲时几乎不工作，只在新进程出现或规则变化时才干活。\n\n### 本版本优化\n- **无规则时完全休眠**：`ProcessGuard` 不再每 0.6 秒枚举全部进程，没有启用规则时**不调用任何进程枚举 / OpenProcess**，仅 2.5 秒心跳一次；规则变化通过 `Poke()` 立即唤醒。\n- **有规则时只处理新 PID**：每轮只调用一次 `psapi!EnumProcesses` 取 PID 列表；维护 `PID → 创建时间` 表，**已见 PID 直接跳过**，只有新 PID 才打开进程读取映像路径；无法读取的 PID 也记入表内，避免每轮反复尝试。\n- **防 PID 复用漏检**：每约 1 分钟对已见 PID 做一次创建时间轻量校验。\n- **无规则 → 有规则不误杀**：宿主调用 `MarkCurrentProcessesSeen()` 先把当前进程记为已见基线，再开始匹配；「添加规则后立即结束运行中的匹配进程」仍由 `rescan.trigger` → `RescanAll()` 触发。\n- **SHA256 / 签名者证书按需计算并缓存**：只有存在对应类型规则且出现新进程时才计算，结果按 路径 + 修改时间 缓存。\n- **看门狗省 CPU**：`settings.json` 只在修改时间变化时重新解析（不再每 2 秒解析一次）；宿主配置轮询 400ms → 800ms。\n- **日志页**：每 2 秒只检查日志文件的「写入时间 + 大小」指纹，**只有日志变化时才读取文件**；主窗口状态刷新 2s → 3s。\n\n### 实测（Windows 11 Build 26300，8 逻辑核心）\n- 空闲（无规则）10 秒采样：守护服务 **0.02% CPU**（15.6 ms / 10 s），看门狗 **0%**\n- 有 1 条路径规则、无新进程 10 秒采样：守护 **0%**（0 ms / 10 s），看门狗 **0%**\n- 行为回归：无规则启动 ping 存活 → 加规则不触发重扫仍存活 → 触发 `rescan.trigger` 后结束 → 新启动 ping 立即被拦截 ✅\n- 单元测试 14 项 + 真实集成测试 6 项 = **20 / 20 通过**；界面自检 8 / 8；安装包端到端（安装 → 双服务 RUNNING/AUTO_START/LocalSystem → 自检 → 卸载全清）通过\n\n### 说明\n- 大量 SHA256 / 证书规则且频繁启动新程序时，首次计算哈希 / 签名会有短暂开销（已按路径缓存）。\n- 其他功能沿用 v1.0.4：双 LocalSystem 服务（守护 + 看门狗互为看门狗、SCM 故障恢复 2 秒重启、受控停止不复活）；密码保护（默认不带密码；自定义密码与超级密码均可解锁；超级密码 = `superpassword` + 当前本地日期次日，格式 `yyyy.M.d` 不补零、区分大小写、每天变化；例 2026.12.31 → `superpassword2027.1.1`，2026.12.29 → `superpassword2026.12.30`；提示：想「明天的日期」）。\n- 证书导入支持可执行文件；各页面支持导入 / 导出规则，日志可导出。\n\n### 下载文件\n| 文件 | 大小 | 说明 |\n| --- | --- | --- |\n| `AppCertBlocker-Setup-1.0.5.exe` | 约 1.9 MB | Inno Setup 安装包；自动安装守护服务 + 看门狗服务；卸载干净 |\n| `AppCertBlocker-1.0.5-single-win-x64.exe` | 约 246 KB | **单文件版**：只需这一个 exe |\n| `AppCertBlocker-1.0.5-win-x64-portable.7z` | 约 105 KB | 绿色压缩包（单 exe + 文档） |\n| `SHA256SUMS.txt` | 310 B | SHA256 校验和 |\n\n### 校验和（SHA256）\n```\nEBE577AD7EEC72EE4605AA73FA7F483544F734E362D1327959FE874409EB7E79  AppCertBlocker-1.0.5-single-win-x64.exe\nE222D0228BA1AA046830748BEFF863C4D44596B4FE4BD974973BE56D059CA86F  AppCertBlocker-1.0.5-win-x64-portable.7z\n6C62A824CD97286919986B16520B497F6CD20DC1DA0CBD85D3E5A713D2DC2001  AppCertBlocker-Setup-1.0.5.exe\n```\n\n### 运行环境\nWindows 10 1809 ～ Windows 11 26H2，x64；**.NET Framework 4.7.2+**（Windows 自带，不依赖 .NET 8）；管理员权限；双服务 LocalSystem，开机自启；默认不显示托盘图标。\n\n### 作者\nManYi（LuLu） · womanyi2023@outlook.com　|　许可证：GNU GPL-3.0\n\n首次运行请阅读并同意软件内的《用户协议与免责声明》。",
+          "publishedAt": "2026-12-31T12:01:37Z",
+          "prerelease": false,
+          "htmlUrl": "https://github.com/Womanyi/AppCertBlocker/releases/tag/v1.0.5",
+          "assets": [
+            {
+              "name": "AppCertBlocker-1.0.5-single-win-x64.exe",
+              "size": 251904,
+              "contentType": "application/octet-stream",
+              "downloadCount": 1,
+              "updatedAt": "2026-12-31T12:01:41Z",
+              "url": "https://github.com/Womanyi/AppCertBlocker/releases/download/v1.0.5/AppCertBlocker-1.0.5-single-win-x64.exe"
+            },
+            {
+              "name": "AppCertBlocker-1.0.5-win-x64-portable.7z",
+              "size": 107816,
+              "contentType": "application/octet-stream",
+              "downloadCount": 1,
+              "updatedAt": "2026-12-31T12:01:42Z",
+              "url": "https://github.com/Womanyi/AppCertBlocker/releases/download/v1.0.5/AppCertBlocker-1.0.5-win-x64-portable.7z"
+            },
+            {
+              "name": "AppCertBlocker-Setup-1.0.5.exe",
+              "size": 1952448,
+              "contentType": "application/octet-stream",
+              "downloadCount": 1,
+              "updatedAt": "2026-12-31T12:01:40Z",
+              "url": "https://github.com/Womanyi/AppCertBlocker/releases/download/v1.0.5/AppCertBlocker-Setup-1.0.5.exe"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 310,
+              "contentType": "application/octet-stream",
+              "downloadCount": 1,
+              "updatedAt": "2026-12-31T12:01:43Z",
+              "url": "https://github.com/Womanyi/AppCertBlocker/releases/download/v1.0.5/SHA256SUMS.txt"
+            }
+          ]
+        },
+        {
+          "tag": "v1.0.4",
+          "name": "AppCertBlocker v1.0.4",
+          "body": "## AppCertBlocker v1.0.4\n\n**高权限双服务 + 自动复活（互为看门狗）+ SCM 故障恢复。**\n\n### 本版本变更\n- **高权限运行**：守护服务 `AppCertBlockerSvc` 以 **LocalSystem**（Windows 用户态最高权限）运行、开机自启（启动类型「自动」，Session 0，无界面、无托盘）；标准用户的普通任务管理器无法列出或结束它。\n- **看门狗服务 `AppCertBlockerWatchdog`（同为 LocalSystem、开机自启）**：每约 2 秒检查守护服务，发现被结束 / 被停止（非受控停止）立即重新启动；守护服务也每约 5 秒检查并重新拉起看门狗——**两个服务互为看门狗**。\n- **SCM 故障恢复**：两个服务都配置了 `sc failure ... actions= restart/2000/...` 与 `failureflag 1`——即使进程被管理员在任务管理器强制结束（非零退出），服务控制管理器也会在 2 秒后自动重启。\n- **受控停止不复活**：界面「停止服务 / 卸载服务」与安装包卸载会先写入 `watchdog.hold` 标记再停止两个服务，不会触发自动复活；再次「启动服务」或重启系统（开机自启）会清除标记、恢复保护。\n- **开关**：设置 → 后台守护服务 → 「自动复活（互为看门狗）」（默认开启）；新增看门狗服务状态显示。\n- 安装包：安装时同时安装并启动两个服务；升级前同时停止两个旧服务；卸载时同时停止并删除两个服务。\n\n### 实测结果（Windows 11 Build 26300）\n- 两服务安装后均 `RUNNING / AUTO_START / LocalSystem`，`FAILURE_ACTIONS_ON_NONCRASH_FAILURES: TRUE`、`RESTART 2000ms`\n- **强制结束守护进程 → 1.5 秒后自动复活**（安装版实测 1.4 秒）\n- **`sc stop AppCertBlockerSvc`（相当于任务管理器服务页停止）→ 0.4 秒后自动复活**\n- **强制结束看门狗进程 → 2.2 秒后自动复活**\n- `--stop-service` 受控停止后等待 5 秒仍保持停止（不复活）；`--start-service` 后两服务恢复运行\n- 关闭「自动复活」后 `sc stop` 守护 → 保持停止；重新开启后 → 自动恢复运行\n- `--remove-service` / 安装包卸载 → 两服务、目录、数据、卸载项、Run 项、快捷方式全部清理\n- 单元测试 14 项 + 真实集成测试 6 项 = **20 / 20 通过**；界面自检 8 / 8\n\n### 诚实的边界（务必阅读）\n- 任何**用户态**程序都无法做到让「已提权的管理员 / 内核级工具」绝对杀不掉进程。本软件没有内核驱动，也没有微软 PPL 签名，因此**不能承诺 100% 不可结束**。\n- 标准用户无法结束；管理员强行结束后由看门狗 + SCM 在数秒内复活。若管理员**同时持续结束两个服务、删除服务（sc delete）或卸载本软件**，保护会中断。\n- 关闭「自动复活」开关后看门狗不再主动复活服务；SCM 故障恢复仍按系统默认动作（2 秒重启）执行。\n\n### 密码保护（沿用 v1.0.2；程序界面不显示超级密码信息）\n- 默认不带密码；`设置 → 安全（密码保护）` 中可启用并设置自定义密码（PBKDF2-SHA256 加盐哈希保存）；**自定义密码与超级密码均可解锁**。\n- 超级密码 = `superpassword` + 当前本地日期的次日，格式 `yyyy.M.d`（月、日不补零，区分大小写），每天变化。\n- 示例：2026.12.31 → `superpassword2027.1.1`；2026.12.29 → `superpassword2026.12.30`；2026.2.28 → `superpassword2026.3.1`；2024.2.28（闰年）→ `superpassword2024.2.29`。\n- 提示：输入时想的是「明天的日期」；月 / 日不补零；`superpassword` 全小写。\n- 每次打开 / 恢复界面都要密码才能查看；删除、停用规则、关闭守护引擎、解除系统策略层、停止 / 卸载服务、关闭密码保护、修改 / 清除自定义密码、导入规则等敏感操作需再次验证密码。\n\n### 下载文件\n| 文件 | 大小 | 说明 |\n| --- | --- | --- |\n| `AppCertBlocker-Setup-1.0.4.exe` | 约 1.9 MB | Inno Setup 安装包；自动安装并启动守护服务 + 看门狗服务；卸载干净 |\n| `AppCertBlocker-1.0.4-single-win-x64.exe` | 约 243 KB | **单文件版**：只需这一个 exe，首次启动引导安装双服务 |\n| `AppCertBlocker-1.0.4-win-x64-portable.7z` | 约 103 KB | 绿色压缩包（单 exe + 文档） |\n| `SHA256SUMS.txt` | 310 B | SHA256 校验和 |\n\n### 校验和（SHA256）\n```\n4A42AAF53B61D3D42898D95663BDE017043FC44A29E2B452D9EE95792900B707  AppCertBlocker-1.0.4-single-win-x64.exe\nEC1BABCC89B55EEF4279DDF6FFF7CD4460AE4CE47CF44F1F3D4180A91A0C8984  AppCertBlocker-1.0.4-win-x64-portable.7z\nD3E27F7C01A08845433795F618FD0E10DCBDA9DFE577DF9629483A2168D9A4EC  AppCertBlocker-Setup-1.0.4.exe\n```\n\n### 运行环境\nWindows 10 1809 ～ Windows 11 26H2，x64；**.NET Framework 4.7.2+**（Windows 自带，不依赖 .NET 8）；管理员权限；后台双服务为 LocalSystem，开机自启；默认不显示托盘图标。\n\n### 作者\nManYi（LuLu） · womanyi2023@outlook.com　|　许可证：GNU GPL-3.0\n\n首次运行请阅读并同意软件内的《用户协议与免责声明》。",
+          "publishedAt": "2026-12-31T11:47:00Z",
+          "prerelease": false,
+          "htmlUrl": "https://github.com/Womanyi/AppCertBlocker/releases/tag/v1.0.4",
+          "assets": [
+            {
+              "name": "AppCertBlocker-1.0.4-single-win-x64.exe",
+              "size": 249344,
+              "contentType": "application/octet-stream",
+              "downloadCount": 1,
+              "updatedAt": "2026-12-31T11:47:04Z",
+              "url": "https://github.com/Womanyi/AppCertBlocker/releases/download/v1.0.4/AppCertBlocker-1.0.4-single-win-x64.exe"
+            },
+            {
+              "name": "AppCertBlocker-1.0.4-win-x64-portable.7z",
+              "size": 105578,
+              "contentType": "application/octet-stream",
+              "downloadCount": 1,
+              "updatedAt": "2026-12-31T11:47:05Z",
+              "url": "https://github.com/Womanyi/AppCertBlocker/releases/download/v1.0.4/AppCertBlocker-1.0.4-win-x64-portable.7z"
+            },
+            {
+              "name": "AppCertBlocker-Setup-1.0.4.exe",
+              "size": 1950254,
+              "contentType": "application/octet-stream",
+              "downloadCount": 1,
+              "updatedAt": "2026-12-31T11:47:03Z",
+              "url": "https://github.com/Womanyi/AppCertBlocker/releases/download/v1.0.4/AppCertBlocker-Setup-1.0.4.exe"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 310,
+              "contentType": "application/octet-stream",
+              "downloadCount": 1,
+              "updatedAt": "2026-12-31T11:47:06Z",
+              "url": "https://github.com/Womanyi/AppCertBlocker/releases/download/v1.0.4/SHA256SUMS.txt"
+            }
+          ]
+        },
+        {
+          "tag": "v1.0.3",
+          "name": "AppCertBlocker v1.0.3",
+          "body": "## AppCertBlocker v1.0.3\n\n**文件选择支持可执行文件 + 各页面支持导入 / 导出。**\n\n### 本版本变更\n- **「导入证书」对话框现在也能直接选择可执行文件**：`*.exe / *.dll / *.msi / *.sys / *.scr` 等可执行文件会走签名者证书自动提取流程（未签名 / 目录签名会给出提示）；「从程序中提取证书」筛选补全 `.scr / .com / .ps1 / .cab`；「添加程序」筛选补全 `.ps1 / .vbs`（并保留「所有文件」）。\n- **导入 / 导出更顺手**：\n  - 「应用黑名单」与「证书黑名单」页工具栏新增「导入规则… / 导出规则…」，与「设置 → 数据与规则」共用同一逻辑；导出的一个 JSON 同时包含**应用规则与证书规则**（可备份 / 跨机迁移），文件名带日期；\n  - 日志页新增「导出日志…」（当前最近 500 条导出为 UTF-8 文本）；\n  - 导入规则继续受密码保护的「敏感操作二次验证」约束；导入会自动跳过重复 / 无效 / 受保护条目，并按需触发后台服务重扫或系统策略同步。\n- 升级时已关闭正在运行的 v1.0.2 单文件实例并由新的 1.0.3 服务替换。\n\n### 密码保护（沿用 v1.0.2；程序界面不显示超级密码信息）\n- 默认不带密码；`设置 → 安全（密码保护）` 中可启用并设置自定义密码（PBKDF2-SHA256 加盐哈希保存，不存明文）；自定义密码与超级密码均可解锁。\n- 超级密码 = `superpassword` + 当前本地日期的次日，格式 `yyyy.M.d`（月、日不补零，区分大小写），每天变化。\n- 示例：2026.12.31 → `superpassword2027.1.1`；2026.12.29 → `superpassword2026.12.30`；2026.2.28 → `superpassword2026.3.1`；2024.2.28（闰年）→ `superpassword2024.2.29`。\n- 提示：输入时想的是「明天的日期」，不是今天；月 / 日不补零；`superpassword` 全小写。\n- 每次打开 / 恢复界面都要密码才能查看；删除、停用规则、关闭守护引擎、解除系统策略层、停止 / 卸载服务、关闭密码保护、修改 / 清除自定义密码、导入规则等敏感操作需再次验证密码。\n\n### 下载文件\n| 文件 | 大小 | 说明 |\n| --- | --- | --- |\n| `AppCertBlocker-Setup-1.0.3.exe` | 约 1.9 MB | Inno Setup 安装包；自动安装并启动后台守护服务；卸载干净 |\n| `AppCertBlocker-1.0.3-single-win-x64.exe` | 约 238 KB | **单文件版**：只需这一个 exe，首次启动引导安装后台服务 |\n| `AppCertBlocker-1.0.3-win-x64-portable.7z` | 约 100 KB | 绿色压缩包（单 exe + 文档） |\n| `SHA256SUMS.txt` | 310 B | SHA256 校验和 |\n\n### 校验和（SHA256）\n```\nD017BCF7FEC12FDEEEC8A4D4CAF82A09C47ACDE869E456AAA99B673731383890  AppCertBlocker-1.0.3-single-win-x64.exe\n0A2F4AAE57AB706412DA68953A241D469EA845D39538D2385EFBB3FA57DB8B65  AppCertBlocker-1.0.3-win-x64-portable.7z\nA4DCA3411AB217F458DEAF888FB9CAA79DCF5C0806985D0C7A03D985C1AF5B7B  AppCertBlocker-Setup-1.0.3.exe\n```\n\n### 运行环境\n- Windows 10 1809 ～ Windows 11 26H2，x64；**.NET Framework 4.7.2+**（Windows 自带，不依赖 .NET 8）\n- 管理员权限；后台守护服务 `AppCertBlockerSvc`（LocalSystem，开机自启），默认不显示托盘图标\n\n### 测试（Windows 11 Build 26300）\n- 单元测试 14 项 + 真实集成测试 6 项 = **20 / 20 通过**；界面自检 8 / 8\n- 安装包端到端：静默安装 → 服务注册并运行（指向 Program Files）→ 已安装程序自检 8 项通过 → 卸载后服务、目录、数据、卸载项、Run 项、快捷方式全部清理\n\n### 作者\nManYi（LuLu） · womanyi2023@outlook.com　|　许可证：GNU GPL-3.0\n\n首次运行请阅读并同意软件内的《用户协议与免责声明》。",
+          "publishedAt": "2026-12-31T11:19:08Z",
+          "prerelease": false,
+          "htmlUrl": "https://github.com/Womanyi/AppCertBlocker/releases/tag/v1.0.3",
+          "assets": [
+            {
+              "name": "AppCertBlocker-1.0.3-single-win-x64.exe",
+              "size": 243712,
+              "contentType": "application/octet-stream",
+              "downloadCount": 1,
+              "updatedAt": "2026-12-31T11:19:11Z",
+              "url": "https://github.com/Womanyi/AppCertBlocker/releases/download/v1.0.3/AppCertBlocker-1.0.3-single-win-x64.exe"
+            },
+            {
+              "name": "AppCertBlocker-1.0.3-win-x64-portable.7z",
+              "size": 102725,
+              "contentType": "application/octet-stream",
+              "downloadCount": 1,
+              "updatedAt": "2026-12-31T11:19:13Z",
+              "url": "https://github.com/Womanyi/AppCertBlocker/releases/download/v1.0.3/AppCertBlocker-1.0.3-win-x64-portable.7z"
+            },
+            {
+              "name": "AppCertBlocker-Setup-1.0.3.exe",
+              "size": 1947484,
+              "contentType": "application/octet-stream",
+              "downloadCount": 1,
+              "updatedAt": "2026-12-31T11:19:11Z",
+              "url": "https://github.com/Womanyi/AppCertBlocker/releases/download/v1.0.3/AppCertBlocker-Setup-1.0.3.exe"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 310,
+              "contentType": "application/octet-stream",
+              "downloadCount": 1,
+              "updatedAt": "2026-12-31T11:19:13Z",
+              "url": "https://github.com/Womanyi/AppCertBlocker/releases/download/v1.0.3/SHA256SUMS.txt"
+            }
+          ]
+        },
+        {
+          "tag": "v1.0.2",
+          "name": "AppCertBlocker v1.0.2",
+          "body": "## AppCertBlocker v1.0.2\n\n**密码保护**：默认不带密码；启用后可设置自定义密码，自定义密码与超级密码均可解锁；每次打开/恢复界面都要验证，敏感操作再次验证。程序界面不显示任何超级密码信息。\n\n### 🔑 密码组成与提示（只写在 GitHub 文档里）\n\n- **默认状态**：默认不带密码，密码保护默认关闭；在 `设置 → 安全（密码保护）` 中开启并设置**自定义密码**。\n- **自定义密码与超级密码均可解锁**：设置自定义密码后，打开界面与敏感操作二次验证都可以用**自定义密码**或**超级密码**（超级密码可用于忘记自定义密码时）。\n- **超级密码公式**：`superpassword` + **当前本地日期的次日**，日期格式 `yyyy.M.d`（月、日不补零，区分大小写），**每天变化**。\n- **示例**：\n  - 今天是 2026.12.31 → 明天 2027.1.1 → 密码 `superpassword2027.1.1`\n  - 今天是 2026.12.29 → 明天 2026.12.30 → 密码 `superpassword2026.12.30`\n  - 今天是 2026.2.28 → 明天 2026.3.1 → 密码 `superpassword2026.3.1`\n  - 今天是 2024.2.28（闰年）→ 明天 2024.2.29 → 密码 `superpassword2024.2.29`\n- **提示**：输入时想的是「**明天的日期**」，不是今天；月/日不补零（`2027.1.1` 而不是 `2027.01.01`）；`superpassword` 全小写。\n\n### 本版本变更\n- **打开即锁**：启动软件、从托盘或最小化恢复、关闭到托盘后重新打开、再次运行本程序唤醒界面时，都需要重新输入密码才能查看和操作。\n- **敏感操作再次验证**：删除 / 停用规则、关闭守护引擎、解除系统策略层、停止 / 卸载守护服务、关闭密码保护、修改 / 清除自定义密码、导入规则，执行前弹出密码验证窗口，可取消放弃。\n- **自定义密码**：PBKDF2-SHA256 加盐哈希保存于 `settings.json`（不保存明文），可修改 / 清除；清除后仅超级密码可用。\n- **程序界面不显示超级密码信息**：锁屏只显示“输入密码以解锁配置界面”，错误只提示“密码不正确，请重试”；密码组成、示例与提示只写在 README 与本说明中。\n- 密码保护只锁定配置界面，不暂停后台守护服务，也不加密数据文件。\n\n### 下载文件\n| 文件 | 大小 | 说明 |\n| --- | --- | --- |\n| `AppCertBlocker-Setup-1.0.2.exe` | 约 1.9 MB | Inno Setup 安装包；自动安装并启动后台守护服务；卸载干净 |\n| `AppCertBlocker-1.0.2-single-win-x64.exe` | 约 235 KB | **单文件版**：只需这一个 exe（含服务宿主与界面），首次启动引导安装服务 |\n| `AppCertBlocker-1.0.2-win-x64-portable.7z` | 约 100 KB | 绿色压缩包（单 exe + 文档） |\n| `SHA256SUMS.txt` | 310 B | SHA256 校验和 |\n\n### 校验和（SHA256）\n```\nD73C8719FCCAABF94A2417681BF6F2DE8FC0EEF088C3641242B2D6E729A54C5F  AppCertBlocker-1.0.2-single-win-x64.exe\nD67675B52535D52E54ABB25AA14168F317A66CC1F13D897BFE55FAD199272504  AppCertBlocker-1.0.2-win-x64-portable.7z\nE87C4AC70520738BD373F7D9E588AE3E2BC5515D3526374CF65BAA8379169A48  AppCertBlocker-Setup-1.0.2.exe\n```\n\n### 运行环境\n- Windows 10 1809 ～ Windows 11 26H2，x64；**.NET Framework 4.7.2+**（Windows 自带，不依赖 .NET 8）\n- 管理员权限；后台服务 `AppCertBlockerSvc`（LocalSystem，开机自启），默认不显示托盘图标\n\n### 测试（Windows 11 Build 26300）\n- 单元测试 13 项 + 真实集成测试 6 项 = **19 / 19 通过**；界面自检 8 / 8\n- 安装包端到端：静默安装 → 服务注册并运行 → 已安装程序自检通过 → 卸载后服务、目录、数据、卸载项、Run 项、快捷方式全部清理\n\n### 已知限制\n- 密码保护是配置界面的锁（规则公开且每天变化），不是数据加密或强安全边界；服务本体与卸载程序不受界面锁限制\n- 守护层是用户态轮询（约 0.6 秒窗口），不是内核级阻断；SRP 已被微软标记弃用\n- 服务指向安装/首次启动时的 exe 位置；移动单文件版/绿色版后请在设置中重新「安装并启动服务」\n\n### 作者\nManYi（LuLu） · womanyi2023@outlook.com　|　许可证：GNU GPL-3.0\n\n首次运行请阅读并同意软件内的《用户协议与免责声明》。",
+          "publishedAt": "2026-12-31T11:05:46Z",
+          "prerelease": false,
+          "htmlUrl": "https://github.com/Womanyi/AppCertBlocker/releases/tag/v1.0.2",
+          "assets": [
+            {
+              "name": "AppCertBlocker-1.0.2-single-win-x64.exe",
+              "size": 240128,
+              "contentType": "application/octet-stream",
+              "downloadCount": 1,
+              "updatedAt": "2026-12-31T11:05:50Z",
+              "url": "https://github.com/Womanyi/AppCertBlocker/releases/download/v1.0.2/AppCertBlocker-1.0.2-single-win-x64.exe"
+            },
+            {
+              "name": "AppCertBlocker-1.0.2-win-x64-portable.7z",
+              "size": 101912,
+              "contentType": "application/octet-stream",
+              "downloadCount": 1,
+              "updatedAt": "2026-12-31T11:05:51Z",
+              "url": "https://github.com/Womanyi/AppCertBlocker/releases/download/v1.0.2/AppCertBlocker-1.0.2-win-x64-portable.7z"
+            },
+            {
+              "name": "AppCertBlocker-Setup-1.0.2.exe",
+              "size": 1946621,
+              "contentType": "application/octet-stream",
+              "downloadCount": 1,
+              "updatedAt": "2026-12-31T11:05:48Z",
+              "url": "https://github.com/Womanyi/AppCertBlocker/releases/download/v1.0.2/AppCertBlocker-Setup-1.0.2.exe"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 310,
+              "contentType": "application/octet-stream",
+              "downloadCount": 1,
+              "updatedAt": "2026-12-31T11:05:52Z",
+              "url": "https://github.com/Womanyi/AppCertBlocker/releases/download/v1.0.2/SHA256SUMS.txt"
+            }
+          ]
+        },
+        {
+          "tag": "v1.0.1",
+          "name": "AppCertBlocker v1.0.1",
+          "body": "## AppCertBlocker v1.0.1\n\n**后台守护服务（开机自启）+ 默认隐藏托盘** —— 按用户要求调整运行架构。\n\n### 本版本变更\n- **后台守护服务（开机自启）**：守护引擎改为真正的 Windows 服务 `AppCertBlockerSvc`（LocalSystem，启动类型「自动」），不需要托盘图标、登录界面或打开主窗口；关闭配置界面后服务继续工作。\n  - 服务对 `rules.json` / `settings.json` 热加载（原地 Reload，不重建引擎，不误杀已运行进程）\n  - 界面通过 `rescan.trigger` 让服务立即重扫，对应「添加规则后立即结束正在运行的匹配进程」开关（关闭时新规则只影响之后启动的进程）\n  - 新增 CLI：`--service`、`--install-service`、`--remove-service`、`--start-service`、`--stop-service`\n  - 设置页新增「后台守护服务（开机自启）」卡片：状态 + 安装/启动/停止/卸载按钮；单文件版/绿色版首次启动会引导安装服务\n- **托盘默认隐藏**：`ShowTrayIcon` 默认 `false`；关闭主窗口只退出配置界面，服务继续守护。仍可在设置中手动开启托盘图标。\n- 日志页改为从磁盘读取最近 500 条（含后台服务的拦截日志），每 1.5 秒刷新。\n- 单实例检测增强：互斥体之外再探测命名管道，避免残留互斥体阻止界面启动。\n- 安装包：安装时自动注册并启动服务，升级前停止旧服务；卸载时自动停止并删除服务、清理数据目录与旧版 Run 项。\n- 自动迁移：启动/卸载时移除 v1.0.0 写入的 HKLM Run 自启项。\n\n### 下载文件\n| 文件 | 大小 | 说明 |\n| --- | --- | --- |\n| `AppCertBlocker-Setup-1.0.1.exe` | 约 1.9 MB | Inno Setup 安装包；自动安装并启动守护服务；卸载干净 |\n| `AppCertBlocker-1.0.1-single-win-x64.exe` | 约 223 KB | **单文件版**：只需这一个 exe（含服务宿主），首次启动引导安装服务 |\n| `AppCertBlocker-1.0.1-win-x64-portable.7z` | 约 95 KB | 绿色压缩包（单 exe + 文档） |\n| `SHA256SUMS.txt` | 310 B | SHA256 校验和 |\n\n### 校验和（SHA256）\n```\n94120E1589C0222BA8E185326CFC9C535C87E9DE0213F374ECA0A4256138AAAF  AppCertBlocker-1.0.1-single-win-x64.exe\n679ACC4E4B6AA2FC34D4E2468505D557525B3B07D3A3D1E4B1DD2D7D6440009F  AppCertBlocker-1.0.1-win-x64-portable.7z\nB03EB718D9C6996C1505316D002AC712C9CD6E4C1040A6E5617CF9584A0BCD41  AppCertBlocker-Setup-1.0.1.exe\n```\n\n### 运行环境\n- Windows 10 1809 ～ Windows 11 26H2，x64；**.NET Framework 4.7.2+**（Windows 自带，不依赖 .NET 8）\n- 管理员权限；后台服务为 LocalSystem、开机自启\n\n### 测试（Windows 11 Build 26300）\n- 单元测试 11 项 + 真实集成测试 6 项 = **17 / 17 通过**；界面自检 7 / 7\n- 真实服务测试：`RUNNING / AUTO_START / LocalSystem`；验证「无规则存活 → 写规则不误杀已运行进程 → 触发重扫结束 → 新启动进程被拦截」；关闭界面后服务仍在运行\n- 安装包端到端：静默安装 → 服务注册并运行 → 卸载后服务、目录、数据、卸载项、Run 项全部清理\n\n### 已知限制\n- 守护层是用户态轮询（约 0.6 秒窗口），不是内核级阻断；SRP 已被微软标记弃用，可能被组策略/安全软件覆盖或在未来版本失效\n- 系统按进程缓存 SRP 判定：之前放行过目标程序的进程（如资源管理器）需注销/重启后才生效\n- 服务指向安装/首次启动时的 exe 位置；移动单文件版/绿色版后请在设置中重新「安装并启动服务」\n- 不匹配目录签名文件；带密码的 PFX 暂不支持\n\n### 作者\nManYi（LuLu） · womanyi2023@outlook.com　|　许可证：GNU GPL-3.0\n\n首次运行请阅读并同意软件内的《用户协议与免责声明》。",
+          "publishedAt": "2026-12-31T10:52:36Z",
+          "prerelease": false,
+          "htmlUrl": "https://github.com/Womanyi/AppCertBlocker/releases/tag/v1.0.1",
+          "assets": [
+            {
+              "name": "AppCertBlocker-1.0.1-single-win-x64.exe",
+              "size": 227840,
+              "contentType": "application/octet-stream",
+              "downloadCount": 1,
+              "updatedAt": "2026-12-31T10:52:40Z",
+              "url": "https://github.com/Womanyi/AppCertBlocker/releases/download/v1.0.1/AppCertBlocker-1.0.1-single-win-x64.exe"
+            },
+            {
+              "name": "AppCertBlocker-1.0.1-win-x64-portable.7z",
+              "size": 97479,
+              "contentType": "application/octet-stream",
+              "downloadCount": 1,
+              "updatedAt": "2026-12-31T10:52:41Z",
+              "url": "https://github.com/Womanyi/AppCertBlocker/releases/download/v1.0.1/AppCertBlocker-1.0.1-win-x64-portable.7z"
+            },
+            {
+              "name": "AppCertBlocker-Setup-1.0.1.exe",
+              "size": 1942282,
+              "contentType": "application/octet-stream",
+              "downloadCount": 1,
+              "updatedAt": "2026-12-31T10:52:39Z",
+              "url": "https://github.com/Womanyi/AppCertBlocker/releases/download/v1.0.1/AppCertBlocker-Setup-1.0.1.exe"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 310,
+              "contentType": "application/octet-stream",
+              "downloadCount": 1,
+              "updatedAt": "2026-12-31T10:52:42Z",
+              "url": "https://github.com/Womanyi/AppCertBlocker/releases/download/v1.0.1/SHA256SUMS.txt"
+            }
+          ]
+        },
+        {
+          "tag": "v1.0.0",
+          "name": "AppCertBlocker v1.0.0",
+          "body": "## AppCertBlocker v1.0.0\n\n应用与证书黑名单管理器 —— 把指定的应用程序或代码签名证书加入黑名单，阻止其运行。\n\n### 本版本包含\n- 应用黑名单：路径 / 文件名 / SHA256 哈希规则，可从文件或运行中进程添加\n- 证书黑名单：导入 .cer/.crt/.pem/.der/.pfx 或从签名程序提取证书；写入「本地计算机\\不受信任的证书」存储\n- 守护层（默认）：约 0.6s 轮询新进程，命中即结束并写日志；可切换为仅记录\n- 系统策略层（可选）：写入 Windows 软件限制策略（SRP）的路径 / 证书规则，启用前备份原状态、关闭时还原\n- 防锁死保护：拒绝拉黑系统关键进程、Windows 目录、本软件自身\n- 深色 / 浅色主题、托盘图标可隐藏、开机自启、规则导入导出、用户协议与免责声明\n- 文档与更新日志：README.md / CHANGELOG.md / LICENSE (GPL-3.0)\n\n### 运行环境\n- Windows 10 1809 ～ Windows 11 26H2，x64\n- .NET Framework 4.7.2+（Windows 自带；**不依赖 .NET 8**）\n- 需要管理员权限\n\n### 下载文件\n| 文件 | 说明 |\n| --- | --- |\n| `AppCertBlocker-Setup-1.0.0.exe` | Inno Setup 安装包（约 1.9 MB）；卸载时自动解除策略并清理数据与自启项 |\n| `AppCertBlocker-1.0.0-single-win-x64.exe` | **单文件版**（约 208 KB）：只有这一个 exe，资源全部内嵌，无需安装或附带文件 |\n| `AppCertBlocker-1.0.0-win-x64-portable.7z` | 绿色压缩包（解压即用） |\n| `SHA256SUMS.txt` | 以上文件的 SHA256 校验和 |\n\n### 校验和（SHA256）\n```\n999AC45445CC2B95C2557ED1C3ECF7186302B20BD3572BF96837C45AA6CC2E0B  AppCertBlocker-1.0.0-single-win-x64.exe\n5667628206AF2E00C05190AB9B00B24D630D4A5A68DB558F736A741B5F010364  AppCertBlocker-1.0.0-win-x64-portable.7z\nD569F8E97040026809F536E759175357472F74FAF4B0481FA0DCB5D47885E0F7  AppCertBlocker-Setup-1.0.0.exe\n```\n\n### 测试与已知限制\n- 单元测试 11 项 + 真实集成测试 6 项 = **17 / 17 通过**（Windows 11 Build 26300）\n- 守护层是用户态轮询，不是内核级阻断；SRP 已被微软标记弃用，可能被组策略/安全软件覆盖或在未来版本失效\n- 系统按进程缓存 SRP 判定：之前放行过目标程序的进程（如资源管理器）需注销/重启后才生效\n- 不匹配目录签名文件；带密码的 PFX 暂不支持\n\n### 作者\nManYi（LuLu） · womanyi2023@outlook.com　|　许可证：GNU GPL-3.0\n\n首次运行请阅读并同意软件内的《用户协议与免责声明》。",
+          "publishedAt": "2026-12-31T10:27:32Z",
+          "prerelease": false,
+          "htmlUrl": "https://github.com/Womanyi/AppCertBlocker/releases/tag/v1.0.0",
+          "assets": [
+            {
+              "name": "AppCertBlocker-1.0.0-single-win-x64.exe",
+              "size": 212992,
+              "contentType": "application/octet-stream",
+              "downloadCount": 1,
+              "updatedAt": "2026-12-31T10:27:37Z",
+              "url": "https://github.com/Womanyi/AppCertBlocker/releases/download/v1.0.0/AppCertBlocker-1.0.0-single-win-x64.exe"
+            },
+            {
+              "name": "AppCertBlocker-1.0.0-win-x64-portable.7z",
+              "size": 91784,
+              "contentType": "application/octet-stream",
+              "downloadCount": 1,
+              "updatedAt": "2026-12-31T10:27:38Z",
+              "url": "https://github.com/Womanyi/AppCertBlocker/releases/download/v1.0.0/AppCertBlocker-1.0.0-win-x64-portable.7z"
+            },
+            {
+              "name": "AppCertBlocker-Setup-1.0.0.exe",
+              "size": 1936498,
+              "contentType": "application/octet-stream",
+              "downloadCount": 1,
+              "updatedAt": "2026-12-31T10:27:35Z",
+              "url": "https://github.com/Womanyi/AppCertBlocker/releases/download/v1.0.0/AppCertBlocker-Setup-1.0.0.exe"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 310,
+              "contentType": "application/octet-stream",
+              "downloadCount": 1,
+              "updatedAt": "2026-12-31T10:27:39Z",
+              "url": "https://github.com/Womanyi/AppCertBlocker/releases/download/v1.0.0/SHA256SUMS.txt"
+            }
+          ]
+        }
+      ]
+    },
+    {
       "name": "BiliBilidownload-YIMAN",
       "fullName": "Womanyi/BiliBilidownload-YIMAN",
       "description": "Created by GithubUP",
@@ -317,7 +789,7 @@
               "name": "LianyinBiliDown-1.2.1-android-universal.apk",
               "size": 45504513,
               "contentType": "application/vnd.android.package-archive",
-              "downloadCount": 1,
+              "downloadCount": 3,
               "updatedAt": "2026-12-27T09:57:01Z",
               "url": "https://github.com/Womanyi/BiliBilidownload-YIMAN/releases/download/v1.3.0-1.2.1/LianyinBiliDown-1.2.1-android-universal.apk"
             },
@@ -325,7 +797,7 @@
               "name": "LianyinBiliDown-1.3.0-Setup-x64.exe",
               "size": 53070164,
               "contentType": "application/octet-stream",
-              "downloadCount": 1,
+              "downloadCount": 6,
               "updatedAt": "2026-12-27T09:56:48Z",
               "url": "https://github.com/Womanyi/BiliBilidownload-YIMAN/releases/download/v1.3.0-1.2.1/LianyinBiliDown-1.3.0-Setup-x64.exe"
             },
@@ -333,7 +805,7 @@
               "name": "LianyinBiliDown-1.3.0-win-x64.7z",
               "size": 49770249,
               "contentType": "application/octet-stream",
-              "downloadCount": 1,
+              "downloadCount": 3,
               "updatedAt": "2026-12-27T09:56:53Z",
               "url": "https://github.com/Womanyi/BiliBilidownload-YIMAN/releases/download/v1.3.0-1.2.1/LianyinBiliDown-1.3.0-win-x64.7z"
             },
@@ -341,7 +813,7 @@
               "name": "LianyinBiliDown-Docs-1.3.0-1.2.1.7z",
               "size": 35811,
               "contentType": "application/octet-stream",
-              "downloadCount": 1,
+              "downloadCount": 4,
               "updatedAt": "2026-12-27T09:57:02Z",
               "url": "https://github.com/Womanyi/BiliBilidownload-YIMAN/releases/download/v1.3.0-1.2.1/LianyinBiliDown-Docs-1.3.0-1.2.1.7z"
             },
@@ -349,7 +821,7 @@
               "name": "SHA256SUMS.txt",
               "size": 314,
               "contentType": "application/octet-stream",
-              "downloadCount": 1,
+              "downloadCount": 3,
               "updatedAt": "2026-12-27T09:57:03Z",
               "url": "https://github.com/Womanyi/BiliBilidownload-YIMAN/releases/download/v1.3.0-1.2.1/SHA256SUMS.txt"
             }
@@ -389,7 +861,7 @@
               "name": "LianzhouFTP-v1.0.3.apk",
               "size": 5068769,
               "contentType": "application/vnd.android.package-archive",
-              "downloadCount": 2,
+              "downloadCount": 8,
               "updatedAt": "2026-12-27T09:42:52Z",
               "url": "https://github.com/Womanyi/FPTBrowser/releases/download/v1.0.3/LianzhouFTP-v1.0.3.apk"
             }
@@ -429,7 +901,7 @@
               "name": "SetupForge_2.0.0_SelfContained.exe",
               "size": 121017970,
               "contentType": "application/octet-stream",
-              "downloadCount": 1,
+              "downloadCount": 3,
               "updatedAt": "2026-12-27T22:13:55Z",
               "url": "https://github.com/Womanyi/SetUPForge/releases/download/v2.0.0/SetupForge_2.0.0_SelfContained.exe"
             },
@@ -437,7 +909,7 @@
               "name": "SetupForge_2.0.0_Setup.exe",
               "size": 8677851,
               "contentType": "application/octet-stream",
-              "downloadCount": 1,
+              "downloadCount": 3,
               "updatedAt": "2026-12-27T22:11:54Z",
               "url": "https://github.com/Womanyi/SetUPForge/releases/download/v2.0.0/SetupForge_2.0.0_Setup.exe"
             },
@@ -445,7 +917,7 @@
               "name": "SetupForge_2.0.0_SingleFile.exe",
               "size": 46129778,
               "contentType": "application/octet-stream",
-              "downloadCount": 1,
+              "downloadCount": 4,
               "updatedAt": "2026-12-27T22:12:06Z",
               "url": "https://github.com/Womanyi/SetUPForge/releases/download/v2.0.0/SetupForge_2.0.0_SingleFile.exe"
             },
@@ -453,7 +925,7 @@
               "name": "SetupForge_2.0.0_Standard.exe",
               "size": 46137970,
               "contentType": "application/octet-stream",
-              "downloadCount": 1,
+              "downloadCount": 3,
               "updatedAt": "2026-12-27T22:12:00Z",
               "url": "https://github.com/Womanyi/SetUPForge/releases/download/v2.0.0/SetupForge_2.0.0_Standard.exe"
             }
@@ -493,7 +965,7 @@
               "name": "Dsh-Retry-1.1.1.7z",
               "size": 64186,
               "contentType": "application/octet-stream",
-              "downloadCount": 1,
+              "downloadCount": 4,
               "updatedAt": "2026-12-28T22:12:37Z",
               "url": "https://github.com/Womanyi/Dsh-Retry/releases/download/v1.1.1/Dsh-Retry-1.1.1.7z"
             },
@@ -501,7 +973,7 @@
               "name": "dsh-retry-1.1.1.tgz",
               "size": 33021,
               "contentType": "application/octet-stream",
-              "downloadCount": 1,
+              "downloadCount": 3,
               "updatedAt": "2026-12-28T22:12:38Z",
               "url": "https://github.com/Womanyi/Dsh-Retry/releases/download/v1.1.1/dsh-retry-1.1.1.tgz"
             },
@@ -509,7 +981,7 @@
               "name": "SHA256SUMS.txt",
               "size": 173,
               "contentType": "application/octet-stream",
-              "downloadCount": 1,
+              "downloadCount": 3,
               "updatedAt": "2026-12-28T22:12:39Z",
               "url": "https://github.com/Womanyi/Dsh-Retry/releases/download/v1.1.1/SHA256SUMS.txt"
             }
@@ -621,7 +1093,7 @@
               "name": "dsh-prompt-editor-1.0.1.7z",
               "size": 13238,
               "contentType": "application/octet-stream",
-              "downloadCount": 2,
+              "downloadCount": 4,
               "updatedAt": "2026-12-27T14:45:30Z",
               "url": "https://github.com/Womanyi/dsh-prompts-fix/releases/download/v1.0.1/dsh-prompt-editor-1.0.1.7z"
             },
@@ -629,7 +1101,7 @@
               "name": "dsh-prompt-editor-1.0.1.tgz",
               "size": 15174,
               "contentType": "application/octet-stream",
-              "downloadCount": 2,
+              "downloadCount": 4,
               "updatedAt": "2026-12-27T14:45:28Z",
               "url": "https://github.com/Womanyi/dsh-prompts-fix/releases/download/v1.0.1/dsh-prompt-editor-1.0.1.tgz"
             },
@@ -637,7 +1109,7 @@
               "name": "dsh-prompt-editor-1.0.1.zip",
               "size": 19966,
               "contentType": "application/octet-stream",
-              "downloadCount": 2,
+              "downloadCount": 6,
               "updatedAt": "2026-12-27T14:45:29Z",
               "url": "https://github.com/Womanyi/dsh-prompts-fix/releases/download/v1.0.1/dsh-prompt-editor-1.0.1.zip"
             },
@@ -645,7 +1117,7 @@
               "name": "INSTALL.md",
               "size": 2462,
               "contentType": "application/octet-stream",
-              "downloadCount": 1,
+              "downloadCount": 3,
               "updatedAt": "2026-12-27T14:45:32Z",
               "url": "https://github.com/Womanyi/dsh-prompts-fix/releases/download/v1.0.1/INSTALL.md"
             },
@@ -653,7 +1125,7 @@
               "name": "SHA256SUMS.txt",
               "size": 329,
               "contentType": "application/octet-stream",
-              "downloadCount": 2,
+              "downloadCount": 4,
               "updatedAt": "2026-12-27T14:45:31Z",
               "url": "https://github.com/Womanyi/dsh-prompts-fix/releases/download/v1.0.1/SHA256SUMS.txt"
             }
@@ -663,9 +1135,9 @@
     }
   ],
   "totals": {
-    "repos": 7,
-    "releases": 16,
-    "assets": 42,
+    "repos": 10,
+    "releases": 27,
+    "assets": 79,
     "languages": [
       "Kotlin",
       "C#",

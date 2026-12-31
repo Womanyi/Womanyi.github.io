@@ -2,9 +2,9 @@
 
 > Android AI 对话客户端 · 微涟 M3 设计系统
 > 作者：**ManYi（LuLu）** · 邮箱：womanyi2023@outlook.com
-> 当前版本：**14.7.2**（versionCode 123） · 包名：`com.deepseek.cyrene` · 最低 Android 7.1（API 26）
+> 当前版本：**14.8**（versionCode 124） · 包名：`com.deepseek.cyrene` · 最低 Android 7.1（API 26）
 
-📦 **下载安装包**：[Releases · v14.7.2](https://github.com/Womanyi/CyreneChatAndroid/releases/latest)（`DeepSeekxCyrene-14.7.2.apk`，约 41.6 MB）
+📦 **下载安装包**：[Releases · v14.8](https://github.com/Womanyi/CyreneChatAndroid/releases/latest)（`DeepSeekxCyrene-14.8.apk`，约 41.6 MB）
 
 ---
 
@@ -87,6 +87,7 @@ keyPassword=你的口令
 
 | 版本 | 日期 | 要点 |
 |---|---|---|
+| **14.8** | 2026-12-31 | 对齐 OFM 3.2.13：TRAE 客户端身份升级（TTNet / 3.4.38 / 20261124 / Windows）、新增请求头与链路追踪、raw chat 通道白名单、模型目录更新（新增 Kuka-T，36 个模型） |
 | **14.7.2** | 2026-12-24 | TRAE 切换到 OFM 3.2.6 的 raw chat 端点（修复 403 4011），41 个模型 raw 路由表与逐模型输出上限 |
 | 14.7.1 | 2026-12-24 | TRAE 错误按业务码分类，4011 正确归类；修复 `ChannelClient.streamChat` 吞异常导致换号 / 冷却失效 |
 | 14.7 | 2026-12-23 | 对齐 OFM 3.2.6：新增 MiniMax Code 国际版，MiniMax adaptive 思考协议，TRAE 请求头与模型列表更新 |

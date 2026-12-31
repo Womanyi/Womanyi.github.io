@@ -175,16 +175,16 @@ async function main() {
       totals: window.CY_HOME_DATA.totals
     })`);
     check('标题与语言正确', d.title.includes('涟光集') && d.lang === 'zh-CN', d.title);
-    check('7 张公开项目卡片', d.cards === 7, `cards=${d.cards}`);
-    check('更新日志默认折叠显示 5 条 / 共 16 条', d.feedItems === 5 && d.feedCount === '16', `items=${d.feedItems} count=${d.feedCount}`);
+    check('10 张公开项目卡片', d.cards === 10, `cards=${d.cards}`);
+    check('更新日志默认折叠显示 5 条 / 共 27 条', d.feedItems === 5 && d.feedCount === '27', `items=${d.feedItems} count=${d.feedCount}`);
     check('私有星藏 2 张卡片（番茄书阁 Windows / Android）', d.privateCards === 2 && d.privateTitles.some(t => t.includes('Windows')) && d.privateTitles.some(t => t.includes('Android')), d.privateTitles.join(' / '));
-    check('全站卡片均有直链下载（7 公开 + 2 私有 = 9 个）、无邮件获取按钮', d.directDownloads === 9 && d.mailLinks > 0 && d.oldMailGet === false, `direct=${d.directDownloads} mailto=${d.mailLinks}`);
+    check('全站卡片均有直链下载（10 公开 + 2 私有 = 12 个）、无邮件获取按钮', d.directDownloads === 12 && d.mailLinks > 0 && d.oldMailGet === false, `direct=${d.directDownloads} mailto=${d.mailLinks}`);
     check('页面不包含被排除的 wode-backup 仓库', d.leakedRepo === false);
-    check('本站日志 5 条（最新 v1.3.1）', d.siteLog === 5, `log=${d.siteLog}`);
+    check('本站日志 6 条（最新 v1.4.0）', d.siteLog === 6, `log=${d.siteLog}`);
     check('桌面 1440px 无横向溢出', d.overflow <= 1, `overflow=${d.overflow}`);
     check('标题字体加载成功（仅站酷小薇体子集，无手写体）', d.fonts.display && !d.fontsLoaded.includes('Ma Shan Zheng'), JSON.stringify(d.fonts));
     check('首屏主视觉图片加载成功', !!d.heroImg);
-    check('数据统计与实际一致（公开 7 / 16 / 42，私有 2 个 9 个版本，合计 9 个作品）', d.totals.repos === 7 && d.totals.releases === 16 && d.totals.assets === 42 && d.totals.privateRepos === 2 && d.totals.privateReleases === 9 && d.totals.totalWorks === 9, JSON.stringify(d.totals));
+    check('数据统计与实际一致（公开 10 / 27 / 79，私有 2 个 9 个版本，合计 12 个作品）', d.totals.repos === 10 && d.totals.releases === 27 && d.totals.assets === 79 && d.totals.privateRepos === 2 && d.totals.privateReleases === 9 && d.totals.totalWorks === 12, JSON.stringify(d.totals));
 
     // 滚动整页触发懒加载与显现
     const broken = await evalJS(`(async()=>{ const out=[]; const sleep=ms=>new Promise(r=>setTimeout(r,ms)); const prev=document.documentElement.style.scrollBehavior; document.documentElement.style.scrollBehavior='auto'; const h=document.documentElement.scrollHeight; for(let y=0;y<h;y+=420){ window.scrollTo(0,y); await sleep(110); } await sleep(500); window.scrollTo(0,0); await sleep(400); document.documentElement.style.scrollBehavior=prev; for(const i of Array.from(document.images)){ if(i.getAttribute('src') && (!i.complete || i.naturalWidth===0)) out.push(i.currentSrc||i.src); } return out; })()`);
@@ -198,7 +198,7 @@ async function main() {
     await evalJS('window.scrollTo(0,0)'); await sleep(400);
 
     console.log('\n[2] 作品筛选');
-    for (const [f, expect] of [['android', 3], ['windows', 3], ['dsh', 3], ['all', 7]]) {
+    for (const [f, expect] of [['android', 4], ['windows', 5], ['dsh', 3], ['all', 10]]) {
       await click(`.filter-btn[data-filter="${f}"]`);
       await sleep(350);
       const r = await evalJS(`({ n: document.querySelectorAll('#projectGrid .project-card').length, active: document.querySelector('.filter-btn.is-active').dataset.filter, names: Array.from(document.querySelectorAll('#projectGrid .project-card__title')).map(e=>e.textContent) })`);
@@ -262,14 +262,14 @@ async function main() {
     console.log('\n[4] 更新日志与本站日志');
     await click('#feedMore'); await sleep(400);
     let feed = await evalJS(`({ n: document.querySelectorAll('#feedList .feed-item').length, expanded: document.querySelector('#feedMore').getAttribute('aria-expanded'), hidden: document.querySelector('#feedMore').hidden })`);
-    check('展开全部 16 条', feed.n === 16 && feed.expanded === 'true', JSON.stringify(feed));
+    check('展开全部 27 条', feed.n === 27 && feed.expanded === 'true', JSON.stringify(feed));
     await click('[data-feed-proj="githubup"]'); await sleep(400);
     feed = await evalJS(`({ n: document.querySelectorAll('#feedList .feed-item').length, hidden: document.querySelector('#feedMore').hidden, tags: Array.from(document.querySelectorAll('#feedList .feed-ver')).map(e=>e.textContent) })`);
     check('按 GithubUP 筛选显示 8 条且隐藏展开按钮', feed.n === 8 && feed.hidden === true, feed.tags.join(' '));
     await click('[data-feed-proj="all"]'); await sleep(400);
     await click('#tabSite'); await sleep(350);
     feed = await evalJS(`({ feedHidden: document.querySelector('#panelFeed').hidden, siteHidden: document.querySelector('#panelSite').hidden, log: document.querySelectorAll('#siteLogList .sitelog__item').length, ver: document.querySelector('.sitelog__ver').textContent })`);
-    check('切换到本站更新并显示 5 条（最新 v1.3.1）', feed.feedHidden && !feed.siteHidden && feed.log === 5 && feed.ver === 'v1.3.1', JSON.stringify(feed));
+    check('切换到本站更新并显示 6 条（最新 v1.4.0）', feed.feedHidden && !feed.siteHidden && feed.log === 6 && feed.ver === 'v1.4.0', JSON.stringify(feed));
     await click('#tabFeed'); await sleep(300);
 
     console.log('\n[5] 主题切换与持久化');
@@ -292,7 +292,7 @@ async function main() {
     await goto(base + '/');
     await sleep(700);
     let mob = await evalJS(`({ overflow: document.documentElement.scrollWidth - window.innerWidth, cards: document.querySelectorAll('#projectGrid .project-card').length, privateCards: document.querySelectorAll('#privateGrid .private-card').length, heroTitle: getComputedStyle(document.querySelector('.hero__title')).fontSize, ghHidden: getComputedStyle(document.querySelector('.header__github')).display === 'none' })`);
-    check('手机 390px 无横向溢出、公开 7 张 + 私有 2 张卡片齐全', mob.overflow <= 1 && mob.cards === 7 && mob.privateCards === 2, JSON.stringify(mob));
+    check('手机 390px 无横向溢出、公开 10 张 + 私有 2 张卡片齐全', mob.overflow <= 1 && mob.cards === 10 && mob.privateCards === 2, JSON.stringify(mob));
     await click('#navToggle'); await sleep(350);
     let nav = await evalJS(`({ open: document.querySelector('#siteNav').classList.contains('is-open'), exp: document.querySelector('#navToggle').getAttribute('aria-expanded'), vis: getComputedStyle(document.querySelector('#siteNav')).display })`);
     check('手机端汉堡菜单可展开', nav.open && nav.exp === 'true' && nav.vis !== 'none', JSON.stringify(nav));
@@ -306,7 +306,7 @@ async function main() {
     await goto(base + '/');
     await sleep(500);
     const tab = await evalJS(`({ overflow: document.documentElement.scrollWidth - window.innerWidth, cards: document.querySelectorAll('#projectGrid .project-card').length })`);
-    check('平板 820px 无横向溢出', tab.overflow <= 1 && tab.cards === 7, JSON.stringify(tab));
+    check('平板 820px 无横向溢出', tab.overflow <= 1 && tab.cards === 10, JSON.stringify(tab));
 
     await setViewport(1440, 900, false);
 
@@ -321,7 +321,7 @@ async function main() {
     await goto(base + '/');
     await sleep(600);
     const rm = await evalJS(`({ heroAnim: getComputedStyle(document.querySelector('.hero'),'::before').animationName, petalAnim: getComputedStyle(document.querySelector('.hero__caption svg')).animationName, revealOpacity: getComputedStyle(document.querySelector('.reveal')).opacity, revealVisible: Array.from(document.querySelectorAll('.reveal')).every(el => el.classList.contains('is-visible') || getComputedStyle(el).opacity === '1'), cards: document.querySelectorAll('#projectGrid .project-card').length, privateCards: document.querySelectorAll('#privateGrid .private-card').length, oldFx: !!document.querySelector('#stars, .hero__canvas, .caret') })`);
-    check('prefers-reduced-motion 下关闭动画、内容可见；页面无粒子/打字机残留', rm.heroAnim === 'none' && rm.petalAnim === 'none' && Number(rm.revealOpacity) > 0.9 && rm.revealVisible && rm.cards === 7 && rm.privateCards === 2 && rm.oldFx === false, JSON.stringify(rm));
+    check('prefers-reduced-motion 下关闭动画、内容可见；页面无粒子/打字机残留', rm.heroAnim === 'none' && rm.petalAnim === 'none' && Number(rm.revealOpacity) > 0.9 && rm.revealVisible && rm.cards === 10 && rm.privateCards === 2 && rm.oldFx === false, JSON.stringify(rm));
     await cdp.send('Emulation.setEmulatedMedia', { features: [{ name: 'prefers-reduced-motion', value: 'no-preference' }] });
 
     console.log('\n[8] 法务页面与 404');

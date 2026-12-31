@@ -12,6 +12,8 @@ import { fileURLToPath } from 'node:url';
 
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const USER = 'Womanyi';
+// 不当作作品展示的仓库：站点自身、私人备份仓库
+const EXCLUDE = new Set(['Womanyi.github.io', 'wode-backup']);
 const HEADERS = {
   'User-Agent': 'ManYi-CyreneHome-Sync',
   Accept: 'application/vnd.github+json',
@@ -56,8 +58,9 @@ async function getText(url, tries = 4) {
 async function main() {
   fs.mkdirSync(path.join(ROOT, 'data', 'readmes'), { recursive: true });
   console.log('→ 读取仓库列表…');
-  const repos = await getJSON(`https://api.github.com/users/${USER}/repos?per_page=100&sort=updated&type=owner`);
-  if (!Array.isArray(repos)) throw new Error('仓库列表获取失败');
+  const allRepos = await getJSON(`https://api.github.com/users/${USER}/repos?per_page=100&sort=updated&type=owner`);
+  if (!Array.isArray(allRepos)) throw new Error('仓库列表获取失败');
+  const repos = allRepos.filter((r) => !EXCLUDE.has(r.name));
 
   const snapshot = {
     syncedAt: new Date().toISOString(),
@@ -71,7 +74,10 @@ async function main() {
   };
 
   // 页面展示顺序（旗舰优先），未列出的仓库排在后面
-  const order = ['CyreneChatAndroid', 'GithubUP', 'BiliBilidownload-YIMAN', 'FPTBrowser', 'SetUPForge', 'Dsh-Retry', 'dsh-prompts-fix'];
+  const order = [
+    'CyreneChatAndroid', 'PinkNote-Pro', 'GithubUP', 'DesktopUPsetting', 'AppCertBlocker',
+    'BiliBilidownload-YIMAN', 'FPTBrowser', 'SetUPForge', 'Dsh-Retry', 'dsh-prompts-fix',
+  ];
 
   for (const r of repos) {
     console.log('  ·', r.name);

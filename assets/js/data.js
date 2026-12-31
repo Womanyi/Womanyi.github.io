@@ -1,13 +1,13 @@
-/* 涟光集 Cyrene Home · 数据由 scripts/build-data.mjs 生成（GitHub 快照 2026-12-29T14:16:06.655Z），请勿手改 */
+/* 涟光集 Cyrene Home · 数据由 scripts/build-data.mjs 生成（GitHub 快照 2026-12-31T14:03:09.520Z），请勿手改 */
 window.CY_HOME_DATA = {
   "site": {
     "name": "涟光集",
     "nameEn": "Cyrene Home",
     "title": "ManYi（LuLu）｜独立开发者 · 涟光集",
     "tagline": "自己用得上的小工具。",
-    "description": "ManYi（LuLu）的个人站点，记录自己写的 Android、Windows 应用和 DSH 插件。",
+    "description": "ManYi（LuLu）的个人站点：Android、Windows 应用和 DSH 插件，包含 10 个开源项目和 2 个私有项目。",
     "url": "https://womanyi.github.io/",
-    "version": "v1.3.1",
+    "version": "v1.4.0",
     "updated": "2026-12-31",
     "keywords": "ManYi, LuLu, Womanyi, 涟光集, Cyrene Home, 昔涟主题, 个人主页, 作品集, GithubUP, 涟音 BiliDown, 涟舟 FTP, SetupForge, Dsh-Retry, Chatsuper",
     "author": {
@@ -24,17 +24,17 @@ window.CY_HOME_DATA = {
       "独立开发者"
     ]
   },
-  "generatedAt": "2026-12-31T10:22:36.595Z",
-  "snapshotAt": "2026-12-29T14:16:06.655Z",
+  "generatedAt": "2026-12-31T14:08:54.679Z",
+  "snapshotAt": "2026-12-31T14:03:09.520Z",
   "totals": {
-    "repos": 7,
-    "releases": 16,
-    "assets": 42,
+    "repos": 10,
+    "releases": 27,
+    "assets": 79,
     "platforms": 3,
     "stars": 1,
     "privateRepos": 2,
     "privateReleases": 9,
-    "totalWorks": 9
+    "totalWorks": 12
   },
   "projects": [
     {
@@ -105,13 +105,34 @@ window.CY_HOME_DATA = {
       "stars": 0,
       "forks": 0,
       "createdAt": "2026-12-27T06:13:22Z",
-      "pushedAt": "2026-12-27T06:23:04Z",
+      "pushedAt": "2026-12-31T13:18:03Z",
       "repoDesc": "Chatsuper (Cyrene) — Android AI chat client with multi-provider channels, tools, LaTeX rendering and TTS. Author: ManYi (LuLu) <womanyi2023@outlook.com>",
-      "latestTag": "v14.7.2",
-      "latestAt": "2026-12-27T06:21:14Z",
-      "latestName": "Chatsuper 14.7.2（CyreneChatAndroid）",
-      "releaseCount": 1,
+      "latestTag": "v14.8",
+      "latestAt": "2026-12-31T13:18:03Z",
+      "latestName": "Chatsuper 14.8（CyreneChatAndroid）",
+      "releaseCount": 2,
       "releases": [
+        {
+          "tag": "v14.8",
+          "name": "Chatsuper 14.8（CyreneChatAndroid）",
+          "publishedAt": "2026-12-31T13:18:03Z",
+          "htmlUrl": "https://github.com/Womanyi/CyreneChatAndroid/releases/tag/v14.8",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "DeepSeekxCyrene-14.8.apk",
+              "size": 41646337,
+              "url": "https://github.com/Womanyi/CyreneChatAndroid/releases/download/v14.8/DeepSeekxCyrene-14.8.apk"
+            }
+          ],
+          "note": {
+            "title": "Chatsuper 14.8",
+            "text": "TRAE 调用对齐 OFM 3.2.13：客户端身份与请求头升级，raw chat 通道路由调整；模型目录更新为 36 个模型（新增 Kuka-T）。",
+            "tags": [
+              "更新"
+            ]
+          }
+        },
         {
           "tag": "v14.7.2",
           "name": "Chatsuper 14.7.2（CyreneChatAndroid）",
@@ -130,6 +151,139 @@ window.CY_HOME_DATA = {
             "text": "TRAE 渠道适配 3.2.6 并修复 403 拒绝：切换至 raw chat 端点与 raw 请求头，内置 41 个模型的 raw 路由表；保留渠道错误分类、自动换号 / 冷却与断流修复。",
             "tags": [
               "修复"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "pinknote",
+      "repo": "PinkNote-Pro",
+      "name": "PinkNote Pro",
+      "en": "离线 Markdown 笔记",
+      "badge": "Android",
+      "accent": "#f08ab5",
+      "accent2": "#b79cff",
+      "tagline": "离线优先的 Markdown 笔记应用。",
+      "summary": "微涟 M3 设计的 Android 笔记应用：支持 Markdown 编辑与实时高亮、离线预览（表格、公式、代码高亮）、PDF / Markdown 导出、附件与局域网分享。所有渲染资源内置，全程离线可用。",
+      "tags": [
+        "Kotlin",
+        "Android 7.1+",
+        "微涟 M3",
+        "GPL-3.0"
+      ],
+      "filters": [
+        "android"
+      ],
+      "layout": "normal",
+      "primaryAsset": "\\.apk$",
+      "cover": "assets/img/pinknote/home-v101.webp",
+      "coverAlt": "PinkNote Pro 首页：粉紫渐变标题与笔记列表",
+      "coverMode": "phone",
+      "highlights": [
+        "Markdown 编辑与实时语法高亮，离线预览支持表格、KaTeX 公式与代码高亮",
+        "选中文字即可套用标题、加粗等格式，预览中也能直接改表格",
+        "支持导出单篇 Markdown / A4 PDF，以及全部笔记打包 zip / txt",
+        "附件、贴纸、回收站、文件夹与本地完整备份",
+        "微涟 M3 界面，浅色 / 暮色双主题，完全离线、零收集"
+      ],
+      "notice": "约 5.84 MB，Android 7.1+，通用 APK，不含 native so。完全离线，无统计或广告 SDK。",
+      "assetHints": {
+        ".apk": "Android 通用 APK（约 5.84 MB，Android 7.1+）",
+        "SHA256": "APK 的 SHA-256 校验值"
+      },
+      "galleryNote": "以下为 Android 真实界面截图，来自仓库 main 分支。",
+      "gallery": [
+        {
+          "src": "assets/img/pinknote/home-v101.webp",
+          "caption": "首页",
+          "kind": "phone"
+        },
+        {
+          "src": "assets/img/pinknote/editor-v101.webp",
+          "caption": "Markdown 编辑器",
+          "kind": "phone"
+        },
+        {
+          "src": "assets/img/pinknote/editor-toolbar-collapsed.webp",
+          "caption": "折叠工具栏",
+          "kind": "phone"
+        },
+        {
+          "src": "assets/img/pinknote/table-sheet-v101.webp",
+          "caption": "添加表格",
+          "kind": "phone"
+        },
+        {
+          "src": "assets/img/pinknote/preview-selection.webp",
+          "caption": "预览与选区格式条",
+          "kind": "phone"
+        }
+      ],
+      "repoNote": "源码采用 GPL-3.0 许可。",
+      "github": "https://github.com/Womanyi/PinkNote-Pro",
+      "archiveUrl": "https://github.com/Womanyi/PinkNote-Pro/archive/refs/heads/main.zip",
+      "language": "Kotlin",
+      "license": "GPL-3.0",
+      "stars": 0,
+      "forks": 0,
+      "createdAt": "2026-12-31T12:20:04Z",
+      "pushedAt": "2026-12-31T12:41:51Z",
+      "repoDesc": "Created by GithubUP",
+      "latestTag": "v1.0.1",
+      "latestAt": "2026-12-31T12:41:52Z",
+      "latestName": "PinkNote Pro v1.0.1 · 界面统一与交互优化",
+      "releaseCount": 2,
+      "releases": [
+        {
+          "tag": "v1.0.1",
+          "name": "PinkNote Pro v1.0.1 · 界面统一与交互优化",
+          "publishedAt": "2026-12-31T12:41:52Z",
+          "htmlUrl": "https://github.com/Womanyi/PinkNote-Pro/releases/tag/v1.0.1",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "PinkNotePro-v1.0.1.apk",
+              "size": 6120478,
+              "url": "https://github.com/Womanyi/PinkNote-Pro/releases/download/v1.0.1/PinkNotePro-v1.0.1.apk"
+            },
+            {
+              "name": "SHA256.txt",
+              "size": 90,
+              "url": "https://github.com/Womanyi/PinkNote-Pro/releases/download/v1.0.1/SHA256.txt"
+            }
+          ],
+          "note": {
+            "title": "PinkNote Pro 1.0.1 · 界面统一与交互打磨",
+            "text": "统一按钮尺寸与边框，弹层内容可滚动不超出屏幕；编辑工具栏可折叠，保存徽标与选区格式条优化，自动保存更顺手。",
+            "tags": [
+              "界面"
+            ]
+          }
+        },
+        {
+          "tag": "v1.0.0",
+          "name": "PinkNote Pro v1.0.0",
+          "publishedAt": "2026-12-31T12:25:01Z",
+          "htmlUrl": "https://github.com/Womanyi/PinkNote-Pro/releases/tag/v1.0.0",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "PinkNotePro-v1.0.0.apk",
+              "size": 6115521,
+              "url": "https://github.com/Womanyi/PinkNote-Pro/releases/download/v1.0.0/PinkNotePro-v1.0.0.apk"
+            },
+            {
+              "name": "SHA256.txt",
+              "size": 90,
+              "url": "https://github.com/Womanyi/PinkNote-Pro/releases/download/v1.0.0/SHA256.txt"
+            }
+          ],
+          "note": {
+            "title": "PinkNote Pro 1.0.0 · 首版",
+            "text": "微涟 M3 设计的离线 Markdown 笔记：实时语法高亮、本地离线预览（表格 / 公式 / 代码高亮）、PDF / Markdown 导出、附件备份与局域网分享。",
+            "tags": [
+              "首发"
             ]
           }
         }
@@ -410,6 +564,442 @@ window.CY_HOME_DATA = {
           "note": {
             "title": "GithubUP 0.1.0 · 首个版本",
             "text": "首次发布：快速上传、仓库同步、发布 Release 附件三种模式，支持经典与 fine-grained 令牌，附可选 Dsh-GitHub-UP 扩展。",
+            "tags": [
+              "首发"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "desktopup",
+      "repo": "DesktopUPsetting",
+      "name": "DesktopUPsetting · 星启",
+      "en": "开机自启动管家",
+      "badge": "Windows",
+      "accent": "#8fc7da",
+      "accent2": "#b7a6ff",
+      "tagline": "Windows 开机自启动项管理工具。",
+      "summary": "把注册表 Run、启动文件夹、计划任务和 Windows 服务集中到一个界面：浏览、添加、编辑、隐藏 / 恢复、禁用 / 启用、删除与撤销，还支持任务管理器隐藏（v1.1.0 新增）。",
+      "tags": [
+        "C#",
+        "Windows 10 1809+",
+        ".NET Framework 4.7.2",
+        "GPL-3.0"
+      ],
+      "filters": [
+        "windows"
+      ],
+      "layout": "normal",
+      "primaryAsset": "Setup-1\\.",
+      "cover": "assets/img/desktopup/main.webp",
+      "coverAlt": "DesktopUPsetting 主界面截图：启动项列表与任务管理器隐藏状态",
+      "coverMode": "desktop",
+      "icon": "assets/img/icons/desktopup.webp",
+      "highlights": [
+        "汇总 HKCU / HKLM Run、启动文件夹、计划任务与 Windows 服务",
+        "支持添加、编辑、隐藏 / 恢复、禁用 / 启用、删除与逐步撤销",
+        "v1.1.0 新增「任务管理器隐藏」：转为登录计划任务，照常自启但不出现在任务管理器启动列表",
+        "操作前自动备份，可审计日志与操作账本",
+        "Windows 10（1809）～ 11（26H2），32 / 64 位，无需额外运行时"
+      ],
+      "notice": "需管理员权限运行。仅依赖系统自带的 .NET Framework 4.7.2；完整包、精简包与绿色版均可在上方下载。",
+      "assetHints": {
+        "Setup-Lite": "精简安装包：仅主程序、开始菜单快捷方式与卸载器",
+        "Setup-1": "完整安装包：主程序、文档、快捷方式与卸载器",
+        "Portable": "绿色压缩包：解压即用，含程序与文档",
+        "SHA256SUMS": "三个产物的 SHA-256 校验值"
+      },
+      "galleryNote": "真实界面截图，来自仓库 main 分支。",
+      "gallery": [
+        {
+          "src": "assets/img/desktopup/main.webp",
+          "caption": "主界面",
+          "kind": "desktop"
+        }
+      ],
+      "repoNote": "源码采用 GPL-3.0 许可。",
+      "github": "https://github.com/Womanyi/DesktopUPsetting",
+      "archiveUrl": "https://github.com/Womanyi/DesktopUPsetting/archive/refs/heads/main.zip",
+      "language": "C#",
+      "license": "GPL-3.0",
+      "stars": 0,
+      "forks": 0,
+      "createdAt": "2026-12-31T12:25:58Z",
+      "pushedAt": "2026-12-31T13:05:17Z",
+      "repoDesc": "Created by GithubUP",
+      "latestTag": "v1.1.0",
+      "latestAt": "2026-12-31T13:03:51Z",
+      "latestName": "DesktopUPsetting v1.1.0 · 任务管理器隐藏",
+      "releaseCount": 2,
+      "releases": [
+        {
+          "tag": "v1.1.0",
+          "name": "DesktopUPsetting v1.1.0 · 任务管理器隐藏",
+          "publishedAt": "2026-12-31T13:03:51Z",
+          "htmlUrl": "https://github.com/Womanyi/DesktopUPsetting/releases/tag/v1.1.0",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "DesktopUPsetting-Portable-1.1.0.7z",
+              "size": 314318,
+              "url": "https://github.com/Womanyi/DesktopUPsetting/releases/download/v1.1.0/DesktopUPsetting-Portable-1.1.0.7z"
+            },
+            {
+              "name": "DesktopUPsetting-Setup-1.1.0.exe",
+              "size": 2474378,
+              "url": "https://github.com/Womanyi/DesktopUPsetting/releases/download/v1.1.0/DesktopUPsetting-Setup-1.1.0.exe"
+            },
+            {
+              "name": "DesktopUPsetting-Setup-Lite-1.1.0.exe",
+              "size": 2260987,
+              "url": "https://github.com/Womanyi/DesktopUPsetting/releases/download/v1.1.0/DesktopUPsetting-Setup-Lite-1.1.0.exe"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 307,
+              "url": "https://github.com/Womanyi/DesktopUPsetting/releases/download/v1.1.0/SHA256SUMS.txt"
+            }
+          ],
+          "note": {
+            "title": "DesktopUPsetting 1.1.0 · 任务管理器隐藏",
+            "text": "新增「任务管理器隐藏」：把已启用的 Run 项或启动文件夹快捷方式转为登录计划任务，照常自启但不出现在任务管理器启动列表，可一键还原。",
+            "tags": [
+              "功能"
+            ]
+          }
+        },
+        {
+          "tag": "v1.0.0",
+          "name": "DesktopUPsetting v1.0.0 · 星启",
+          "publishedAt": "2026-12-31T12:28:02Z",
+          "htmlUrl": "https://github.com/Womanyi/DesktopUPsetting/releases/tag/v1.0.0",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "DesktopUPsetting-Portable-1.0.0.7z",
+              "size": 318691,
+              "url": "https://github.com/Womanyi/DesktopUPsetting/releases/download/v1.0.0/DesktopUPsetting-Portable-1.0.0.7z"
+            },
+            {
+              "name": "DesktopUPsetting-Setup-1.0.0.exe",
+              "size": 2478774,
+              "url": "https://github.com/Womanyi/DesktopUPsetting/releases/download/v1.0.0/DesktopUPsetting-Setup-1.0.0.exe"
+            },
+            {
+              "name": "DesktopUPsetting-Setup-Lite-1.0.0.exe",
+              "size": 2257648,
+              "url": "https://github.com/Womanyi/DesktopUPsetting/releases/download/v1.0.0/DesktopUPsetting-Setup-Lite-1.0.0.exe"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 307,
+              "url": "https://github.com/Womanyi/DesktopUPsetting/releases/download/v1.0.0/SHA256SUMS.txt"
+            }
+          ],
+          "note": {
+            "title": "DesktopUPsetting 1.0.0 · 星启",
+            "text": "首个版本：集中管理注册表 Run、启动文件夹、计划任务与 Windows 服务，支持隐藏 / 恢复、禁用 / 启用、添加、编辑、删除与撤销。",
+            "tags": [
+              "首发"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "id": "appcert",
+      "repo": "AppCertBlocker",
+      "name": "AppCertBlocker",
+      "en": "应用与证书黑名单管理",
+      "badge": "Windows",
+      "accent": "#9a90ef",
+      "accent2": "#8fd4ff",
+      "tagline": "把指定应用或签名证书加入黑名单的 Windows 工具。",
+      "summary": "应用与证书黑名单管理器：按路径、文件名或 SHA256 拉黑应用，或导入签名证书加入不受信任存储；后台守护服务按规则结束匹配进程，支持仅记录、系统策略层、密码保护与导入导出。",
+      "tags": [
+        "C#",
+        "Windows 10 1809+",
+        ".NET Framework 4.7.2",
+        "GPL-3.0"
+      ],
+      "filters": [
+        "windows"
+      ],
+      "layout": "normal",
+      "primaryAsset": "Setup-\\d",
+      "cover": "assets/img/appcert/apps-dark.webp",
+      "coverAlt": "AppCertBlocker 应用黑名单界面截图（深色主题）",
+      "coverMode": "desktop",
+      "icon": "assets/img/icons/appcert.webp",
+      "highlights": [
+        "应用黑名单：按路径、文件名或 SHA256 添加规则，可从运行中的进程选择",
+        "证书黑名单：导入或从已签名程序提取证书，同步维护系统不受信任存储",
+        "后台守护服务（LocalSystem）按规则拦截新进程，可切换为仅记录",
+        "可选系统策略层（SRP）、密码保护、规则与日志导入导出",
+        "Windows 10（1809）～ 11（26H2），仅依赖系统自带 .NET Framework 4.7.2"
+      ],
+      "notice": "需要管理员权限。后台服务与系统证书存储会被修改，请先阅读项目文档与用户协议，仅用于合法用途。",
+      "assetHints": {
+        "Setup-": "完整安装包：自动安装并启动守护服务，卸载时清理",
+        "single": "单文件版：单个 exe，无需安装（约 0.24 MB）",
+        "portable": "绿色压缩包：解压即用（约 0.1 MB）",
+        "SHA256SUMS": "以上文件的 SHA-256 校验值"
+      },
+      "galleryNote": "真实界面截图，来自仓库 main 分支。",
+      "gallery": [
+        {
+          "src": "assets/img/appcert/apps-dark.webp",
+          "caption": "应用黑名单（深色）",
+          "kind": "desktop"
+        },
+        {
+          "src": "assets/img/appcert/apps-light.webp",
+          "caption": "应用黑名单（浅色）",
+          "kind": "desktop"
+        },
+        {
+          "src": "assets/img/appcert/certs-dark.webp",
+          "caption": "证书黑名单",
+          "kind": "desktop"
+        },
+        {
+          "src": "assets/img/appcert/settings-dark.webp",
+          "caption": "设置",
+          "kind": "desktop"
+        },
+        {
+          "src": "assets/img/appcert/logs-dark.webp",
+          "caption": "运行日志",
+          "kind": "desktop"
+        }
+      ],
+      "repoNote": "源码采用 GPL-3.0 许可。",
+      "github": "https://github.com/Womanyi/AppCertBlocker",
+      "archiveUrl": "https://github.com/Womanyi/AppCertBlocker/archive/refs/heads/main.zip",
+      "language": "C#",
+      "license": "GPL-3.0",
+      "stars": 0,
+      "forks": 0,
+      "createdAt": "2026-12-31T10:25:34Z",
+      "pushedAt": "2026-12-31T12:01:36Z",
+      "repoDesc": "Created by GithubUP",
+      "latestTag": "v1.0.5",
+      "latestAt": "2026-12-31T12:01:37Z",
+      "latestName": "AppCertBlocker v1.0.5",
+      "releaseCount": 6,
+      "releases": [
+        {
+          "tag": "v1.0.5",
+          "name": "AppCertBlocker v1.0.5",
+          "publishedAt": "2026-12-31T12:01:37Z",
+          "htmlUrl": "https://github.com/Womanyi/AppCertBlocker/releases/tag/v1.0.5",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "AppCertBlocker-1.0.5-single-win-x64.exe",
+              "size": 251904,
+              "url": "https://github.com/Womanyi/AppCertBlocker/releases/download/v1.0.5/AppCertBlocker-1.0.5-single-win-x64.exe"
+            },
+            {
+              "name": "AppCertBlocker-1.0.5-win-x64-portable.7z",
+              "size": 107816,
+              "url": "https://github.com/Womanyi/AppCertBlocker/releases/download/v1.0.5/AppCertBlocker-1.0.5-win-x64-portable.7z"
+            },
+            {
+              "name": "AppCertBlocker-Setup-1.0.5.exe",
+              "size": 1952448,
+              "url": "https://github.com/Womanyi/AppCertBlocker/releases/download/v1.0.5/AppCertBlocker-Setup-1.0.5.exe"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 310,
+              "url": "https://github.com/Womanyi/AppCertBlocker/releases/download/v1.0.5/SHA256SUMS.txt"
+            }
+          ],
+          "note": {
+            "title": "AppCertBlocker 1.0.5 · CPU 占用优化",
+            "text": "无启用规则时守护服务几乎休眠；有规则时只检查新进程 PID，按需计算并缓存 SHA256 / 证书，日志只在变化时读取。",
+            "tags": [
+              "优化"
+            ]
+          }
+        },
+        {
+          "tag": "v1.0.4",
+          "name": "AppCertBlocker v1.0.4",
+          "publishedAt": "2026-12-31T11:47:00Z",
+          "htmlUrl": "https://github.com/Womanyi/AppCertBlocker/releases/tag/v1.0.4",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "AppCertBlocker-1.0.4-single-win-x64.exe",
+              "size": 249344,
+              "url": "https://github.com/Womanyi/AppCertBlocker/releases/download/v1.0.4/AppCertBlocker-1.0.4-single-win-x64.exe"
+            },
+            {
+              "name": "AppCertBlocker-1.0.4-win-x64-portable.7z",
+              "size": 105578,
+              "url": "https://github.com/Womanyi/AppCertBlocker/releases/download/v1.0.4/AppCertBlocker-1.0.4-win-x64-portable.7z"
+            },
+            {
+              "name": "AppCertBlocker-Setup-1.0.4.exe",
+              "size": 1950254,
+              "url": "https://github.com/Womanyi/AppCertBlocker/releases/download/v1.0.4/AppCertBlocker-Setup-1.0.4.exe"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 310,
+              "url": "https://github.com/Womanyi/AppCertBlocker/releases/download/v1.0.4/SHA256SUMS.txt"
+            }
+          ],
+          "note": {
+            "title": "AppCertBlocker 1.0.4 · 双服务互为看门狗",
+            "text": "守护服务与看门狗均以 LocalSystem 开机自启，互为看门狗并配置 SCM 故障恢复；支持界面开关，受控停止不复活。",
+            "tags": [
+              "功能"
+            ]
+          }
+        },
+        {
+          "tag": "v1.0.3",
+          "name": "AppCertBlocker v1.0.3",
+          "publishedAt": "2026-12-31T11:19:08Z",
+          "htmlUrl": "https://github.com/Womanyi/AppCertBlocker/releases/tag/v1.0.3",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "AppCertBlocker-1.0.3-single-win-x64.exe",
+              "size": 243712,
+              "url": "https://github.com/Womanyi/AppCertBlocker/releases/download/v1.0.3/AppCertBlocker-1.0.3-single-win-x64.exe"
+            },
+            {
+              "name": "AppCertBlocker-1.0.3-win-x64-portable.7z",
+              "size": 102725,
+              "url": "https://github.com/Womanyi/AppCertBlocker/releases/download/v1.0.3/AppCertBlocker-1.0.3-win-x64-portable.7z"
+            },
+            {
+              "name": "AppCertBlocker-Setup-1.0.3.exe",
+              "size": 1947484,
+              "url": "https://github.com/Womanyi/AppCertBlocker/releases/download/v1.0.3/AppCertBlocker-Setup-1.0.3.exe"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 310,
+              "url": "https://github.com/Womanyi/AppCertBlocker/releases/download/v1.0.3/SHA256SUMS.txt"
+            }
+          ],
+          "note": {
+            "title": "AppCertBlocker 1.0.3 · 导入导出与证书选择",
+            "text": "证书导入可直接选择可执行文件并自动提取签名者证书；黑名单页面新增规则导入 / 导出，日志页支持导出文本。",
+            "tags": [
+              "功能"
+            ]
+          }
+        },
+        {
+          "tag": "v1.0.2",
+          "name": "AppCertBlocker v1.0.2",
+          "publishedAt": "2026-12-31T11:05:46Z",
+          "htmlUrl": "https://github.com/Womanyi/AppCertBlocker/releases/tag/v1.0.2",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "AppCertBlocker-1.0.2-single-win-x64.exe",
+              "size": 240128,
+              "url": "https://github.com/Womanyi/AppCertBlocker/releases/download/v1.0.2/AppCertBlocker-1.0.2-single-win-x64.exe"
+            },
+            {
+              "name": "AppCertBlocker-1.0.2-win-x64-portable.7z",
+              "size": 101912,
+              "url": "https://github.com/Womanyi/AppCertBlocker/releases/download/v1.0.2/AppCertBlocker-1.0.2-win-x64-portable.7z"
+            },
+            {
+              "name": "AppCertBlocker-Setup-1.0.2.exe",
+              "size": 1946621,
+              "url": "https://github.com/Womanyi/AppCertBlocker/releases/download/v1.0.2/AppCertBlocker-Setup-1.0.2.exe"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 310,
+              "url": "https://github.com/Womanyi/AppCertBlocker/releases/download/v1.0.2/SHA256SUMS.txt"
+            }
+          ],
+          "note": {
+            "title": "AppCertBlocker 1.0.2 · 密码保护",
+            "text": "新增可选密码保护：默认关闭，开启后打开界面与敏感操作需验证；自定义密码与每日超级密码均可解锁。",
+            "tags": [
+              "功能"
+            ]
+          }
+        },
+        {
+          "tag": "v1.0.1",
+          "name": "AppCertBlocker v1.0.1",
+          "publishedAt": "2026-12-31T10:52:36Z",
+          "htmlUrl": "https://github.com/Womanyi/AppCertBlocker/releases/tag/v1.0.1",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "AppCertBlocker-1.0.1-single-win-x64.exe",
+              "size": 227840,
+              "url": "https://github.com/Womanyi/AppCertBlocker/releases/download/v1.0.1/AppCertBlocker-1.0.1-single-win-x64.exe"
+            },
+            {
+              "name": "AppCertBlocker-1.0.1-win-x64-portable.7z",
+              "size": 97479,
+              "url": "https://github.com/Womanyi/AppCertBlocker/releases/download/v1.0.1/AppCertBlocker-1.0.1-win-x64-portable.7z"
+            },
+            {
+              "name": "AppCertBlocker-Setup-1.0.1.exe",
+              "size": 1942282,
+              "url": "https://github.com/Womanyi/AppCertBlocker/releases/download/v1.0.1/AppCertBlocker-Setup-1.0.1.exe"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 310,
+              "url": "https://github.com/Womanyi/AppCertBlocker/releases/download/v1.0.1/SHA256SUMS.txt"
+            }
+          ],
+          "note": {
+            "title": "AppCertBlocker 1.0.1 · 后台守护服务",
+            "text": "守护引擎改为开机自启的 Windows 服务，关闭界面后继续工作；托盘图标默认隐藏，日志页读取最近 500 条记录。",
+            "tags": [
+              "功能"
+            ]
+          }
+        },
+        {
+          "tag": "v1.0.0",
+          "name": "AppCertBlocker v1.0.0",
+          "publishedAt": "2026-12-31T10:27:32Z",
+          "htmlUrl": "https://github.com/Womanyi/AppCertBlocker/releases/tag/v1.0.0",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "AppCertBlocker-1.0.0-single-win-x64.exe",
+              "size": 212992,
+              "url": "https://github.com/Womanyi/AppCertBlocker/releases/download/v1.0.0/AppCertBlocker-1.0.0-single-win-x64.exe"
+            },
+            {
+              "name": "AppCertBlocker-1.0.0-win-x64-portable.7z",
+              "size": 91784,
+              "url": "https://github.com/Womanyi/AppCertBlocker/releases/download/v1.0.0/AppCertBlocker-1.0.0-win-x64-portable.7z"
+            },
+            {
+              "name": "AppCertBlocker-Setup-1.0.0.exe",
+              "size": 1936498,
+              "url": "https://github.com/Womanyi/AppCertBlocker/releases/download/v1.0.0/AppCertBlocker-Setup-1.0.0.exe"
+            },
+            {
+              "name": "SHA256SUMS.txt",
+              "size": 310,
+              "url": "https://github.com/Womanyi/AppCertBlocker/releases/download/v1.0.0/SHA256SUMS.txt"
+            }
+          ],
+          "note": {
+            "title": "AppCertBlocker 1.0.0 · 首发",
+            "text": "应用与证书黑名单管理器：支持路径 / 文件名 / SHA256 规则、证书导入与不受信任存储、进程守护、可选系统策略层与深浅色主题。",
             "tags": [
               "首发"
             ]
@@ -1334,6 +1924,171 @@ window.CY_HOME_DATA = {
   ],
   "feed": [
     {
+      "projectId": "cyrenechat",
+      "projectName": "Chatsuper（昔涟）",
+      "accent": "#ff9ecb",
+      "accent2": "#b79bff",
+      "tag": "v14.8",
+      "title": "Chatsuper 14.8",
+      "text": "TRAE 调用对齐 OFM 3.2.13：客户端身份与请求头升级，raw chat 通道路由调整；模型目录更新为 36 个模型（新增 Kuka-T）。",
+      "tags": [
+        "更新"
+      ],
+      "publishedAt": "2026-12-31T13:18:03Z",
+      "htmlUrl": "https://github.com/Womanyi/CyreneChatAndroid/releases/tag/v14.8",
+      "assetCount": 1
+    },
+    {
+      "projectId": "desktopup",
+      "projectName": "DesktopUPsetting · 星启",
+      "accent": "#8fc7da",
+      "accent2": "#b7a6ff",
+      "tag": "v1.1.0",
+      "title": "DesktopUPsetting 1.1.0 · 任务管理器隐藏",
+      "text": "新增「任务管理器隐藏」：把已启用的 Run 项或启动文件夹快捷方式转为登录计划任务，照常自启但不出现在任务管理器启动列表，可一键还原。",
+      "tags": [
+        "功能"
+      ],
+      "publishedAt": "2026-12-31T13:03:51Z",
+      "htmlUrl": "https://github.com/Womanyi/DesktopUPsetting/releases/tag/v1.1.0",
+      "assetCount": 4
+    },
+    {
+      "projectId": "pinknote",
+      "projectName": "PinkNote Pro",
+      "accent": "#f08ab5",
+      "accent2": "#b79cff",
+      "tag": "v1.0.1",
+      "title": "PinkNote Pro 1.0.1 · 界面统一与交互打磨",
+      "text": "统一按钮尺寸与边框，弹层内容可滚动不超出屏幕；编辑工具栏可折叠，保存徽标与选区格式条优化，自动保存更顺手。",
+      "tags": [
+        "界面"
+      ],
+      "publishedAt": "2026-12-31T12:41:52Z",
+      "htmlUrl": "https://github.com/Womanyi/PinkNote-Pro/releases/tag/v1.0.1",
+      "assetCount": 2
+    },
+    {
+      "projectId": "desktopup",
+      "projectName": "DesktopUPsetting · 星启",
+      "accent": "#8fc7da",
+      "accent2": "#b7a6ff",
+      "tag": "v1.0.0",
+      "title": "DesktopUPsetting 1.0.0 · 星启",
+      "text": "首个版本：集中管理注册表 Run、启动文件夹、计划任务与 Windows 服务，支持隐藏 / 恢复、禁用 / 启用、添加、编辑、删除与撤销。",
+      "tags": [
+        "首发"
+      ],
+      "publishedAt": "2026-12-31T12:28:02Z",
+      "htmlUrl": "https://github.com/Womanyi/DesktopUPsetting/releases/tag/v1.0.0",
+      "assetCount": 4
+    },
+    {
+      "projectId": "pinknote",
+      "projectName": "PinkNote Pro",
+      "accent": "#f08ab5",
+      "accent2": "#b79cff",
+      "tag": "v1.0.0",
+      "title": "PinkNote Pro 1.0.0 · 首版",
+      "text": "微涟 M3 设计的离线 Markdown 笔记：实时语法高亮、本地离线预览（表格 / 公式 / 代码高亮）、PDF / Markdown 导出、附件备份与局域网分享。",
+      "tags": [
+        "首发"
+      ],
+      "publishedAt": "2026-12-31T12:25:01Z",
+      "htmlUrl": "https://github.com/Womanyi/PinkNote-Pro/releases/tag/v1.0.0",
+      "assetCount": 2
+    },
+    {
+      "projectId": "appcert",
+      "projectName": "AppCertBlocker",
+      "accent": "#9a90ef",
+      "accent2": "#8fd4ff",
+      "tag": "v1.0.5",
+      "title": "AppCertBlocker 1.0.5 · CPU 占用优化",
+      "text": "无启用规则时守护服务几乎休眠；有规则时只检查新进程 PID，按需计算并缓存 SHA256 / 证书，日志只在变化时读取。",
+      "tags": [
+        "优化"
+      ],
+      "publishedAt": "2026-12-31T12:01:37Z",
+      "htmlUrl": "https://github.com/Womanyi/AppCertBlocker/releases/tag/v1.0.5",
+      "assetCount": 4
+    },
+    {
+      "projectId": "appcert",
+      "projectName": "AppCertBlocker",
+      "accent": "#9a90ef",
+      "accent2": "#8fd4ff",
+      "tag": "v1.0.4",
+      "title": "AppCertBlocker 1.0.4 · 双服务互为看门狗",
+      "text": "守护服务与看门狗均以 LocalSystem 开机自启，互为看门狗并配置 SCM 故障恢复；支持界面开关，受控停止不复活。",
+      "tags": [
+        "功能"
+      ],
+      "publishedAt": "2026-12-31T11:47:00Z",
+      "htmlUrl": "https://github.com/Womanyi/AppCertBlocker/releases/tag/v1.0.4",
+      "assetCount": 4
+    },
+    {
+      "projectId": "appcert",
+      "projectName": "AppCertBlocker",
+      "accent": "#9a90ef",
+      "accent2": "#8fd4ff",
+      "tag": "v1.0.3",
+      "title": "AppCertBlocker 1.0.3 · 导入导出与证书选择",
+      "text": "证书导入可直接选择可执行文件并自动提取签名者证书；黑名单页面新增规则导入 / 导出，日志页支持导出文本。",
+      "tags": [
+        "功能"
+      ],
+      "publishedAt": "2026-12-31T11:19:08Z",
+      "htmlUrl": "https://github.com/Womanyi/AppCertBlocker/releases/tag/v1.0.3",
+      "assetCount": 4
+    },
+    {
+      "projectId": "appcert",
+      "projectName": "AppCertBlocker",
+      "accent": "#9a90ef",
+      "accent2": "#8fd4ff",
+      "tag": "v1.0.2",
+      "title": "AppCertBlocker 1.0.2 · 密码保护",
+      "text": "新增可选密码保护：默认关闭，开启后打开界面与敏感操作需验证；自定义密码与每日超级密码均可解锁。",
+      "tags": [
+        "功能"
+      ],
+      "publishedAt": "2026-12-31T11:05:46Z",
+      "htmlUrl": "https://github.com/Womanyi/AppCertBlocker/releases/tag/v1.0.2",
+      "assetCount": 4
+    },
+    {
+      "projectId": "appcert",
+      "projectName": "AppCertBlocker",
+      "accent": "#9a90ef",
+      "accent2": "#8fd4ff",
+      "tag": "v1.0.1",
+      "title": "AppCertBlocker 1.0.1 · 后台守护服务",
+      "text": "守护引擎改为开机自启的 Windows 服务，关闭界面后继续工作；托盘图标默认隐藏，日志页读取最近 500 条记录。",
+      "tags": [
+        "功能"
+      ],
+      "publishedAt": "2026-12-31T10:52:36Z",
+      "htmlUrl": "https://github.com/Womanyi/AppCertBlocker/releases/tag/v1.0.1",
+      "assetCount": 4
+    },
+    {
+      "projectId": "appcert",
+      "projectName": "AppCertBlocker",
+      "accent": "#9a90ef",
+      "accent2": "#8fd4ff",
+      "tag": "v1.0.0",
+      "title": "AppCertBlocker 1.0.0 · 首发",
+      "text": "应用与证书黑名单管理器：支持路径 / 文件名 / SHA256 规则、证书导入与不受信任存储、进程守护、可选系统策略层与深浅色主题。",
+      "tags": [
+        "首发"
+      ],
+      "publishedAt": "2026-12-31T10:27:32Z",
+      "htmlUrl": "https://github.com/Womanyi/AppCertBlocker/releases/tag/v1.0.0",
+      "assetCount": 4
+    },
+    {
       "projectId": "dshretry",
       "projectName": "Dsh-Retry 自动重试",
       "accent": "#ffcf8f",
@@ -1576,6 +2331,19 @@ window.CY_HOME_DATA = {
     }
   ],
   "siteChangelog": [
+    {
+      "version": "v1.4.0",
+      "date": "2026-12-31",
+      "title": "新增三个项目，同步最新版本",
+      "text": "公开项目增加到 10 个：新增 PinkNote Pro、DesktopUPsetting · 星启、AppCertBlocker；Chatsuper（昔涟）更新到 14.8。",
+      "items": [
+        "新增 Android 离线 Markdown 笔记应用 PinkNote Pro（v1.0.1）",
+        "新增 Windows 开机自启动管家 DesktopUPsetting · 星启（v1.1.0）",
+        "新增 Windows 应用与证书黑名单管理器 AppCertBlocker（v1.0.5）",
+        "Chatsuper（昔涟）同步最新版 14.8，公开项目共 10 个、Release 27 条、附件 79 个",
+        "首页数量、筛选计数与开源许可表格同步更新"
+      ]
+    },
     {
       "version": "v1.3.1",
       "date": "2026-12-31",

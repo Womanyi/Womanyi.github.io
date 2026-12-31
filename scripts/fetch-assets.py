@@ -67,6 +67,23 @@ JOBS = [
     # —— 插件图标（SVG 原样保存）——
     (f"{RAW}/Dsh-Retry/main/icon.svg", "icons/dsh-retry.svg", "raw", 0),
     (f"{RAW}/dsh-prompts-fix/main/icon.svg", "icons/dsh-prompt.svg", "raw", 0),
+    # —— PinkNote Pro（v1.4.0 新增）——
+    (f"{RAW}/PinkNote-Pro/main/docs/screenshots/20-preview-v101.png", "pinknote/preview-v101.webp", "webp", 820),
+    (f"{RAW}/PinkNote-Pro/main/docs/screenshots/15-home-v101.png", "pinknote/home-v101.webp", "webp", 820),
+    (f"{RAW}/PinkNote-Pro/main/docs/screenshots/21-release-v101-editor.png", "pinknote/editor-v101.webp", "webp", 820),
+    (f"{RAW}/PinkNote-Pro/main/docs/screenshots/17-editor-toolbar-collapsed.png", "pinknote/editor-toolbar-collapsed.webp", "webp", 820),
+    (f"{RAW}/PinkNote-Pro/main/docs/screenshots/19-table-sheet-v101.png", "pinknote/table-sheet-v101.webp", "webp", 820),
+    (f"{RAW}/PinkNote-Pro/main/docs/screenshots/07-preview-selection-bar.png", "pinknote/preview-selection.webp", "webp", 820),
+    # —— DesktopUPsetting（v1.4.0 新增）——
+    (f"{RAW}/DesktopUPsetting/main/docs/screenshots/main.png", "desktopup/main.webp", "webp", 1500),
+    (f"{RAW}/DesktopUPsetting/main/assets/icon-256.png", "icons/desktopup.webp", "webp", 256),
+    # —— AppCertBlocker（v1.4.0 新增）——
+    (f"{RAW}/AppCertBlocker/main/docs/screenshots/apps-dark.png", "appcert/apps-dark.webp", "webp", 1500),
+    (f"{RAW}/AppCertBlocker/main/docs/screenshots/apps-light.png", "appcert/apps-light.webp", "webp", 1500),
+    (f"{RAW}/AppCertBlocker/main/docs/screenshots/certs-dark.png", "appcert/certs-dark.webp", "webp", 1500),
+    (f"{RAW}/AppCertBlocker/main/docs/screenshots/settings-dark.png", "appcert/settings-dark.webp", "webp", 1500),
+    (f"{RAW}/AppCertBlocker/main/docs/screenshots/logs-dark.png", "appcert/logs-dark.webp", "webp", 1500),
+    (f"{RAW}/AppCertBlocker/main/src/AppCertBlocker/Resources/app.png", "icons/appcert.webp", "webp", 256),
     # —— 开源字体（OFL）—— 仅保留标题用的站酷小薇体；手写体 Ma Shan Zheng 已在 v1.3.0 停用
     ("https://raw.githubusercontent.com/google/fonts/main/ofl/zcoolxiaowei/ZCOOLXiaoWei-Regular.ttf", "../fonts/ZCOOLXiaoWei-Regular.ttf", "font", 0),
     ("https://raw.githubusercontent.com/google/fonts/main/ofl/zcoolxiaowei/OFL.txt", "../fonts/OFL-ZCOOLXiaoWei.txt", "raw", 0),

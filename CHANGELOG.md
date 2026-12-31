@@ -4,6 +4,20 @@
 
 ---
 
+## v1.4.0 — 2026-12-31 · 新增三个项目，同步最新版本
+
+- **新增公开项目 PinkNote Pro**（`PinkNote-Pro`，Kotlin，GPL-3.0，v1.0.1）：微涟 M3 的离线 Markdown 笔记应用，支持实时语法高亮、离线预览（表格 / 公式 / 代码高亮）、PDF / Markdown 导出、附件与局域网分享。5 张真实界面截图，通用 APK 约 5.84 MB
+- **新增公开项目 DesktopUPsetting · 星启**（`DesktopUPsetting`，C#，GPL-3.0，v1.1.0）：Windows 开机自启动项管理工具，集中管理 Run、启动文件夹、计划任务与 Windows 服务；v1.1.0 新增「任务管理器隐藏」。真实界面截图 + 图标，提供完整安装包、精简安装包、绿色版与校验文件
+- **新增公开项目 AppCertBlocker**（`AppCertBlocker`，C#，GPL-3.0，v1.0.5）：应用与签名证书黑名单管理器，支持路径 / 文件名 / SHA256 规则、后台守护服务、密码保护与规则导入导出。5 张真实界面截图 + 图标，提供安装包、单文件版、绿色版与校验文件
+- **Chatsuper（昔涟）更新至 v14.8**：TRAE 调用对齐 OFM 3.2.13，raw chat 通道路由调整，模型目录更新为 36 个（新增 Kuka-T）；下载主文件更新为 `DeepSeekxCyrene-14.8.apk`
+- 公开数据刷新：**10 个公开项目 / 27 条 Release / 79 个附件**（原为 7 / 16 / 42）；首页数量、筛选计数改为自动从数据填充（全部 10、Android 4、Windows 5、DSH 插件 3）
+- 更新记录新增 11 条中文摘要（CyreneChat v14.8、PinkNote Pro 2 条、DesktopUPsetting 2 条、AppCertBlocker 6 条）；本站日志新增 v1.4.0
+- 无 JavaScript 静态作品列表、Open Graph 封面数字、用户协议 / 免责声明 / 开源许可表格与日期同步更新
+- 素材新增：PinkNote Pro、DesktopUPsetting、AppCertBlocker 的真实截图（WebP 压缩）与应用图标；标题字体子集补入新项目用字（约 102 KB，323 字形）
+- 私有仓库（番茄书阁 Windows v2.97.0 / Android v3.38.0）没有新版本，直链与介绍保持不变
+
+---
+
 ## v1.3.1 — 2026-12-31 · 文案精简
 
 把话说短，视觉与功能不变。

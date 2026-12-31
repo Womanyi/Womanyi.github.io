@@ -86,7 +86,7 @@ def main():
     d.text((96, 292), "也给 DeepSeek Harness 做插件。", font=f_tag, fill=INK2)
     d.text((96, 336), "自己用得上的小工具，和一点个人记录。", font=f_tag, fill=INK2)
     d.line([(98, 408), (600, 408)], fill=LINE, width=2)
-    d.text((98, 430), "7 个公开项目 · 2 个私有项目 · 安装包均可直接下载", font=f_small, fill=MUTED)
+    d.text((98, 430), "10 个公开项目 · 2 个私有项目 · 安装包均可直接下载", font=f_small, fill=MUTED)
     d.text((98, 556), "womanyi.github.io", font=f_small, fill=ROSE)
 
     out = os.path.join(IMG_DIR, "og-cover.jpg")

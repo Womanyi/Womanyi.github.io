@@ -38,6 +38,7 @@ DISPLAY_TEXT = """
 关于 作品 私有项目 更新 联系
 Chatsuper（昔涟） GithubUP 涟音 BiliDown 涟舟 FTP SetupForge Dsh-Retry 自动重试 系统提示词编辑器
 番茄书阁 · Windows 版 番茄书阁 · Android 版
+PinkNote Pro AppCertBlocker DesktopUPsetting · 星启
 用户协议 免责声明 开源许可与第三方声明
 页面不存在
 0123456789

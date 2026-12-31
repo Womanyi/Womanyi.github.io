@@ -104,6 +104,14 @@
     var fc = $('#feedCount'); if (fc) fc.textContent = String(DATA.feed.length);
     var sc = $('#siteCount'); if (sc) sc.textContent = String((DATA.siteChangelog || []).length);
     var synced = $('#syncedAt'); if (synced) synced.textContent = fmtDate(DATA.snapshotAt || DATA.generatedAt).dot;
+    var t = DATA.totals || {};
+    var facts = { factRepos: t.repos, factPrivate: t.privateRepos, factReleases: t.releases, factAssets: t.assets };
+    Object.keys(facts).forEach(function (id) { var el = $('#' + id); if (el && facts[id] != null) el.textContent = String(facts[id]); });
+    $$('.filter-btn').forEach(function (btn) {
+      var f = btn.dataset.filter;
+      var n = f === 'all' ? DATA.projects.length : DATA.projects.filter(function (p) { return p.filters.indexOf(f) !== -1; }).length;
+      var sp = btn.querySelector('span'); if (sp) sp.textContent = String(n);
+    });
   }
 
   /* ---------- 数据辅助 ---------- */

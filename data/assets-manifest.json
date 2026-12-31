@@ -1,16 +1,6 @@
 {
-  "downloadedAt": "2026-12-29T22:18:42+0800",
+  "downloadedAt": "2026-12-31T22:06:43+0800",
   "items": [
-    {
-      "ok": true,
-      "rel": "../fonts/MaShanZheng-Regular.ttf",
-      "bytes": 5857936
-    },
-    {
-      "ok": true,
-      "rel": "../fonts/OFL-MaShanZheng.txt",
-      "bytes": 4397
-    },
     {
       "ok": true,
       "rel": "../fonts/OFL-ZCOOLXiaoWei.txt",
@@ -23,187 +13,251 @@
     },
     {
       "ok": true,
+      "rel": "appcert/apps-dark.webp",
+      "w": 1500,
+      "h": 1000,
+      "bytes": 44654,
+      "src_bytes": 214133
+    },
+    {
+      "ok": true,
+      "rel": "appcert/apps-light.webp",
+      "w": 1500,
+      "h": 1000,
+      "bytes": 43848,
+      "src_bytes": 210480
+    },
+    {
+      "ok": true,
+      "rel": "appcert/certs-dark.webp",
+      "w": 1500,
+      "h": 1000,
+      "bytes": 46268,
+      "src_bytes": 215204
+    },
+    {
+      "ok": true,
+      "rel": "appcert/logs-dark.webp",
+      "w": 1500,
+      "h": 1000,
+      "bytes": 48788,
+      "src_bytes": 214558
+    },
+    {
+      "ok": true,
+      "rel": "appcert/settings-dark.webp",
+      "w": 1500,
+      "h": 1000,
+      "bytes": 88934,
+      "src_bytes": 397046
+    },
+    {
+      "ok": true,
+      "cached": true,
       "rel": "avatar.webp",
       "w": 420,
       "h": 420,
-      "bytes": 1260,
-      "src_bytes": 3282
+      "bytes": 1260
     },
     {
       "ok": true,
+      "cached": true,
       "rel": "bili/bangumi.webp",
       "w": 1200,
       "h": 810,
-      "bytes": 60844,
-      "src_bytes": 188146
+      "bytes": 60844
     },
     {
       "ok": true,
+      "cached": true,
       "rel": "bili/batch-import.webp",
       "w": 696,
       "h": 689,
-      "bytes": 10400,
-      "src_bytes": 23285
+      "bytes": 10400
     },
     {
       "ok": true,
+      "cached": true,
       "rel": "bili/direct-links.webp",
       "w": 836,
       "h": 649,
-      "bytes": 55960,
-      "src_bytes": 49166
+      "bytes": 55960
     },
     {
       "ok": true,
+      "cached": true,
       "rel": "bili/library.webp",
       "w": 1200,
       "h": 810,
-      "bytes": 21776,
-      "src_bytes": 47228
+      "bytes": 21776
     },
     {
       "ok": true,
+      "cached": true,
       "rel": "bili/login.webp",
       "w": 796,
       "h": 919,
-      "bytes": 48346,
-      "src_bytes": 120890
+      "bytes": 48346
     },
     {
       "ok": true,
+      "cached": true,
       "rel": "bili/main-download.webp",
       "w": 1200,
       "h": 810,
-      "bytes": 47346,
-      "src_bytes": 153957
+      "bytes": 47346
     },
     {
       "ok": true,
+      "cached": true,
       "rel": "bili/preview.webp",
       "w": 1016,
       "h": 719,
-      "bytes": 39122,
-      "src_bytes": 969439
+      "bytes": 39122
     },
     {
       "ok": true,
+      "cached": true,
       "rel": "bili/queue.webp",
       "w": 1200,
       "h": 810,
-      "bytes": 29326,
-      "src_bytes": 88685
+      "bytes": 29326
     },
     {
       "ok": true,
+      "cached": true,
       "rel": "cyrene/artwork.webp",
       "w": 880,
       "h": 1060,
-      "bytes": 129252,
-      "src_bytes": 195859
+      "bytes": 129252
     },
     {
       "ok": true,
+      "cached": true,
       "rel": "cyrene/chrysos.webp",
       "w": 737,
       "h": 1080,
-      "bytes": 95326,
-      "src_bytes": 145104
+      "bytes": 95326
     },
     {
       "ok": true,
+      "cached": true,
       "rel": "cyrene/hero.webp",
       "w": 1200,
       "h": 2094,
-      "bytes": 410974,
-      "src_bytes": 578525
+      "bytes": 410974
     },
     {
       "ok": true,
+      "cached": true,
       "rel": "cyrene/night.webp",
       "w": 880,
       "h": 496,
-      "bytes": 45108,
-      "src_bytes": 67952
+      "bytes": 45108
     },
     {
       "ok": true,
+      "cached": true,
       "rel": "cyrene/ripples.webp",
       "w": 880,
       "h": 880,
-      "bytes": 108206,
-      "src_bytes": 169725
+      "bytes": 108206
     },
     {
       "ok": true,
+      "cached": true,
       "rel": "cyrene/wallpaper.webp",
       "w": 880,
       "h": 496,
-      "bytes": 54900,
-      "src_bytes": 84976
+      "bytes": 54900
     },
     {
       "ok": true,
+      "rel": "desktopup/main.webp",
+      "w": 1500,
+      "h": 941,
+      "bytes": 60776,
+      "src_bytes": 226336
+    },
+    {
+      "ok": true,
+      "cached": true,
       "rel": "ftp/account-edit.webp",
       "w": 900,
       "h": 1600,
-      "bytes": 30146,
-      "src_bytes": 104826
+      "bytes": 30146
     },
     {
       "ok": true,
+      "cached": true,
       "rel": "ftp/file-icons.webp",
       "w": 900,
       "h": 1600,
-      "bytes": 31934,
-      "src_bytes": 92967
+      "bytes": 31934
     },
     {
       "ok": true,
+      "cached": true,
       "rel": "ftp/home-dark.webp",
       "w": 900,
       "h": 1600,
-      "bytes": 22138,
-      "src_bytes": 82232
+      "bytes": 22138
     },
     {
       "ok": true,
+      "cached": true,
       "rel": "ftp/home.webp",
       "w": 900,
       "h": 1600,
-      "bytes": 21438,
-      "src_bytes": 81309
+      "bytes": 21438
     },
     {
       "ok": true,
+      "cached": true,
       "rel": "ftp/preview-image.webp",
       "w": 900,
       "h": 1600,
-      "bytes": 11416,
-      "src_bytes": 30813
+      "bytes": 11416
     },
     {
       "ok": true,
+      "cached": true,
       "rel": "ftp/settings.webp",
       "w": 900,
       "h": 1600,
-      "bytes": 43212,
-      "src_bytes": 158461
+      "bytes": 43212
     },
     {
       "ok": true,
+      "cached": true,
       "rel": "ftp/transfers.webp",
       "w": 900,
       "h": 1600,
-      "bytes": 48832,
-      "src_bytes": 176646
+      "bytes": 48832
     },
     {
       "ok": true,
+      "rel": "icons/appcert.webp",
+      "w": 256,
+      "h": 256,
+      "bytes": 4378,
+      "src_bytes": 9986
+    },
+    {
+      "ok": true,
+      "cached": true,
       "rel": "icons/bili.webp",
       "w": 512,
       "h": 512,
-      "bytes": 13666,
-      "src_bytes": 129894
+      "bytes": 13666
+    },
+    {
+      "ok": true,
+      "rel": "icons/desktopup.webp",
+      "w": 256,
+      "h": 256,
+      "bytes": 5558,
+      "src_bytes": 27940
     },
     {
       "ok": true,
@@ -217,75 +271,123 @@
     },
     {
       "ok": true,
+      "cached": true,
       "rel": "icons/githubup.webp",
       "w": 256,
       "h": 256,
-      "bytes": 7124,
-      "src_bytes": 20549
+      "bytes": 7124
     },
     {
       "ok": true,
+      "cached": true,
       "rel": "icons/setupforge.webp",
       "w": 512,
       "h": 512,
-      "bytes": 10642,
-      "src_bytes": 59509
+      "bytes": 10642
     },
     {
       "ok": true,
+      "rel": "pinknote/editor-toolbar-collapsed.webp",
+      "w": 720,
+      "h": 1280,
+      "bytes": 34150,
+      "src_bytes": 97559
+    },
+    {
+      "ok": true,
+      "rel": "pinknote/editor-v101.webp",
+      "w": 720,
+      "h": 1280,
+      "bytes": 38230,
+      "src_bytes": 104432
+    },
+    {
+      "ok": true,
+      "rel": "pinknote/home-v101.webp",
+      "w": 720,
+      "h": 1280,
+      "bytes": 34864,
+      "src_bytes": 130551
+    },
+    {
+      "ok": true,
+      "rel": "pinknote/preview-selection.webp",
+      "w": 720,
+      "h": 1280,
+      "bytes": 44204,
+      "src_bytes": 136691
+    },
+    {
+      "ok": true,
+      "rel": "pinknote/preview-v101.webp",
+      "w": 720,
+      "h": 1280,
+      "bytes": 48792,
+      "src_bytes": 145307
+    },
+    {
+      "ok": true,
+      "rel": "pinknote/table-sheet-v101.webp",
+      "w": 720,
+      "h": 1280,
+      "bytes": 33534,
+      "src_bytes": 101418
+    },
+    {
+      "ok": true,
+      "cached": true,
       "rel": "setupforge/tab-appearance.webp",
       "w": 1500,
       "h": 873,
-      "bytes": 50294,
-      "src_bytes": 106308
+      "bytes": 50294
     },
     {
       "ok": true,
+      "cached": true,
       "rel": "setupforge/tab-basic.webp",
       "w": 1500,
       "h": 873,
-      "bytes": 40324,
-      "src_bytes": 64318
+      "bytes": 40324
     },
     {
       "ok": true,
+      "cached": true,
       "rel": "setupforge/tab-build.webp",
       "w": 1500,
       "h": 873,
-      "bytes": 26292,
-      "src_bytes": 49729
+      "bytes": 26292
     },
     {
       "ok": true,
+      "cached": true,
       "rel": "setupforge/tab-console.webp",
       "w": 1500,
       "h": 873,
-      "bytes": 25484,
-      "src_bytes": 57584
+      "bytes": 25484
     },
     {
       "ok": true,
+      "cached": true,
       "rel": "setupforge/tab-license.webp",
       "w": 1500,
       "h": 873,
-      "bytes": 29262,
-      "src_bytes": 53360
+      "bytes": 29262
     },
     {
       "ok": true,
+      "cached": true,
       "rel": "setupforge/tab-registry.webp",
       "w": 1500,
       "h": 873,
-      "bytes": 36750,
-      "src_bytes": 57818
+      "bytes": 36750
     },
     {
       "ok": true,
+      "cached": true,
       "rel": "setupforge/tab-security.webp",
       "w": 1500,
       "h": 873,
-      "bytes": 38276,
-      "src_bytes": 62171
+      "bytes": 38276
     }
   ],
   "failures": []
