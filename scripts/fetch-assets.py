@@ -67,13 +67,12 @@ JOBS = [
     # —— 插件图标（SVG 原样保存）——
     (f"{RAW}/Dsh-Retry/main/icon.svg", "icons/dsh-retry.svg", "raw", 0),
     (f"{RAW}/dsh-prompts-fix/main/icon.svg", "icons/dsh-prompt.svg", "raw", 0),
-    # —— PinkNote Pro（v1.4.0 新增）——
-    (f"{RAW}/PinkNote-Pro/main/docs/screenshots/20-preview-v101.png", "pinknote/preview-v101.webp", "webp", 820),
-    (f"{RAW}/PinkNote-Pro/main/docs/screenshots/15-home-v101.png", "pinknote/home-v101.webp", "webp", 820),
-    (f"{RAW}/PinkNote-Pro/main/docs/screenshots/21-release-v101-editor.png", "pinknote/editor-v101.webp", "webp", 820),
-    (f"{RAW}/PinkNote-Pro/main/docs/screenshots/17-editor-toolbar-collapsed.png", "pinknote/editor-toolbar-collapsed.webp", "webp", 820),
-    (f"{RAW}/PinkNote-Pro/main/docs/screenshots/19-table-sheet-v101.png", "pinknote/table-sheet-v101.webp", "webp", 820),
-    (f"{RAW}/PinkNote-Pro/main/docs/screenshots/07-preview-selection-bar.png", "pinknote/preview-selection.webp", "webp", 820),
+    # —— PinkNote Pro（v1.5.0 更新为 v1.1.0 截图）——
+    (f"{RAW}/PinkNote-Pro/main/docs/screenshots/29-v110-autotitle-h1.png", "pinknote/v110-autotitle-h1.webp", "webp", 820),
+    (f"{RAW}/PinkNote-Pro/main/docs/screenshots/30-v110-source-hello.png", "pinknote/v110-source-hello.webp", "webp", 820),
+    (f"{RAW}/PinkNote-Pro/main/docs/screenshots/33-v110-table-cell-typed.png", "pinknote/v110-table-cell-typed.webp", "webp", 820),
+    (f"{RAW}/PinkNote-Pro/main/docs/screenshots/34-v110-code-edit-sheet.png", "pinknote/v110-code-edit-sheet.webp", "webp", 820),
+    (f"{RAW}/PinkNote-Pro/main/docs/screenshots/35-v110-formula-edit-sheet.png", "pinknote/v110-formula-edit-sheet.webp", "webp", 820),
     # —— DesktopUPsetting（v1.4.0 新增）——
     (f"{RAW}/DesktopUPsetting/main/docs/screenshots/main.png", "desktopup/main.webp", "webp", 1500),
     (f"{RAW}/DesktopUPsetting/main/assets/icon-256.png", "icons/desktopup.webp", "webp", 256),

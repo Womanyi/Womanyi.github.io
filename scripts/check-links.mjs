@@ -1,12 +1,12 @@
 #!/usr/bin/env node
 /**
- * 涟光集 · 站内资源、直链下载与隐私校验（v1.2.0）
+ * 涟光集 · 站内资源、直链下载与隐私校验（v1.5.0）
  * 用法：node scripts/check-links.mjs [--online]
  *   --online 额外检查线上页面与全部最新附件的直链是否可下载（HEAD，跟随跳转）
  * 校验要点：
  *   1) HTML / CSS / data.js 中引用的本地文件全部存在，锚点全部有效
  *   2) 每个项目（公开 + 私有）最新版本的每个文件都有直链地址
- *   3) 公开项目直链必须是各自 GitHub Releases 的下载地址；私有项目直链必须是本站 GitHub Release（v1.2.0）的下载地址
+ *   3) 公开项目直链必须是各自 GitHub Releases 的下载地址；私有项目直链必须是本站 GitHub Release（v1.5.0）的下载地址
  *   4) 私有项目不包含私有仓库链接或 Release 链接；不出现被排除的仓库名
  *   5) 页面中不再有邮件获取 / 邮箱联系获取的下载按钮
  */
@@ -20,7 +20,7 @@ const ONLINE = process.argv.includes('--online');
 const errors = [];
 const stats = { localFiles: 0, anchors: 0, mailto: 0, projects: 0, privateProjects: 0, latestAssets: 0, onlineAssets: 0, onlineOk: 0, onlinePages: 0, onlinePageOk: 0 };
 const exists = (rel) => fs.existsSync(path.join(ROOT, rel));
-const SITE_RELEASE_PREFIX = 'https://github.com/Womanyi/Womanyi.github.io/releases/download/v1.2.0/';
+const SITE_RELEASE_PREFIX = 'https://github.com/Womanyi/Womanyi.github.io/releases/download/v1.5.0/';
 
 // 1) 读取 data.js
 const dataSrc = fs.readFileSync(path.join(ROOT, 'assets', 'js', 'data.js'), 'utf8');
@@ -100,7 +100,7 @@ for (const p of DATA.privateProjects || []) {
   if (!latest.assets.length) errors.push(`${p.name}: 私有项目最新版本缺少文件列表`);
   for (const a of latest.assets) {
     stats.latestAssets++;
-    if (!a.url || !a.url.startsWith(SITE_RELEASE_PREFIX) || !a.url.endsWith('/' + a.name)) errors.push(`私有项目直链未指向本站 v1.2.0 Release：${p.id} ${a.name} -> ${a.url}`);
+    if (!a.url || !a.url.startsWith(SITE_RELEASE_PREFIX) || !a.url.endsWith('/' + a.name)) errors.push(`私有项目直链未指向本站 v1.5.0 Release：${p.id} ${a.name} -> ${a.url}`);
     latestUrls.push({ project: p.name, ...a });
   }
   if (!(p.highlights && p.highlights.length)) errors.push(`${p.name}: 私有项目缺少亮点介绍`);

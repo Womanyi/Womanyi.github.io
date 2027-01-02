@@ -1,16 +1,31 @@
 {
-  "generatedAt": "2026-12-31T14:08:54.679Z",
+  "generatedAt": "2027-01-02T00:05:19.222Z",
   "totals": {
     "repos": 10,
-    "releases": 27,
-    "assets": 79,
+    "releases": 28,
+    "assets": 81,
     "platforms": 3,
     "stars": 1,
     "privateRepos": 2,
-    "privateReleases": 9,
+    "privateReleases": 15,
     "totalWorks": 12
   },
   "feed": [
+    {
+      "projectId": "pinknote",
+      "projectName": "PinkNote Pro",
+      "accent": "#f08ab5",
+      "accent2": "#b79cff",
+      "tag": "v1.1.0",
+      "title": "PinkNote Pro 1.1.0 · 所见即所得与自动源码识别",
+      "text": "删除独立编辑模式，打开笔记即进入可编辑预览；顶栏可切换只读源码视图，自动生成 Markdown 并支持复制；新增标题自动识别与公式 / 代码块点按编辑。",
+      "tags": [
+        "功能"
+      ],
+      "publishedAt": "2026-12-31T14:35:46Z",
+      "htmlUrl": "https://github.com/Womanyi/PinkNote-Pro/releases/tag/v1.1.0",
+      "assetCount": 2
+    },
     {
       "projectId": "cyrenechat",
       "projectName": "Chatsuper（昔涟）",

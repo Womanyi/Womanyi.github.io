@@ -176,15 +176,15 @@ async function main() {
     })`);
     check('标题与语言正确', d.title.includes('涟光集') && d.lang === 'zh-CN', d.title);
     check('10 张公开项目卡片', d.cards === 10, `cards=${d.cards}`);
-    check('更新日志默认折叠显示 5 条 / 共 27 条', d.feedItems === 5 && d.feedCount === '27', `items=${d.feedItems} count=${d.feedCount}`);
+    check('更新日志默认折叠显示 5 条 / 共 28 条', d.feedItems === 5 && d.feedCount === '28', `items=${d.feedItems} count=${d.feedCount}`);
     check('私有星藏 2 张卡片（番茄书阁 Windows / Android）', d.privateCards === 2 && d.privateTitles.some(t => t.includes('Windows')) && d.privateTitles.some(t => t.includes('Android')), d.privateTitles.join(' / '));
     check('全站卡片均有直链下载（10 公开 + 2 私有 = 12 个）、无邮件获取按钮', d.directDownloads === 12 && d.mailLinks > 0 && d.oldMailGet === false, `direct=${d.directDownloads} mailto=${d.mailLinks}`);
     check('页面不包含被排除的 wode-backup 仓库', d.leakedRepo === false);
-    check('本站日志 6 条（最新 v1.4.0）', d.siteLog === 6, `log=${d.siteLog}`);
+    check('本站日志 7 条（最新 v1.5.0）', d.siteLog === 7, `log=${d.siteLog}`);
     check('桌面 1440px 无横向溢出', d.overflow <= 1, `overflow=${d.overflow}`);
     check('标题字体加载成功（仅站酷小薇体子集，无手写体）', d.fonts.display && !d.fontsLoaded.includes('Ma Shan Zheng'), JSON.stringify(d.fonts));
     check('首屏主视觉图片加载成功', !!d.heroImg);
-    check('数据统计与实际一致（公开 10 / 27 / 79，私有 2 个 9 个版本，合计 12 个作品）', d.totals.repos === 10 && d.totals.releases === 27 && d.totals.assets === 79 && d.totals.privateRepos === 2 && d.totals.privateReleases === 9 && d.totals.totalWorks === 12, JSON.stringify(d.totals));
+    check('数据统计与实际一致（公开 10 / 28 / 81，私有 2 个 15 个版本，合计 12 个作品）', d.totals.repos === 10 && d.totals.releases === 28 && d.totals.assets === 81 && d.totals.privateRepos === 2 && d.totals.privateReleases === 15 && d.totals.totalWorks === 12, JSON.stringify(d.totals));
 
     // 滚动整页触发懒加载与显现
     const broken = await evalJS(`(async()=>{ const out=[]; const sleep=ms=>new Promise(r=>setTimeout(r,ms)); const prev=document.documentElement.style.scrollBehavior; document.documentElement.style.scrollBehavior='auto'; const h=document.documentElement.scrollHeight; for(let y=0;y<h;y+=420){ window.scrollTo(0,y); await sleep(110); } await sleep(500); window.scrollTo(0,0); await sleep(400); document.documentElement.style.scrollBehavior=prev; for(const i of Array.from(document.images)){ if(i.getAttribute('src') && (!i.complete || i.naturalWidth===0)) out.push(i.currentSrc||i.src); } return out; })()`);
@@ -253,7 +253,7 @@ async function main() {
       check(`公开项目 ${p.id}：弹层 / 直链下载 ${p.expectedAssets} / 版本 ${p.expectedHistory} / 图文 ${p.expectedGallery}`, ok, ok ? p.title : JSON.stringify(p));
     }
 
-    const privateProjects = await evalJS(`(async()=>{ const out=[]; const sleep=ms=>new Promise(r=>setTimeout(r,ms)); for(const p of window.CY_HOME_DATA.privateProjects){ const btn=document.querySelector('#privateGrid [data-detail="'+p.id+'"]'); if(!btn){ out.push({id:p.id,missing:true}); continue; } btn.click(); await sleep(100); const modal=document.querySelector('#projectModal'); const dls=Array.from(modal.querySelectorAll('.dl-item__btn')).map(a=>a.getAttribute('href')); const names=p.releases[0].assets.map(a=>a.name); out.push({ id:p.id, open:modal.classList.contains('is-open'), title:(document.querySelector('#modalTitle')||{}).textContent||'', assets:dls, expectedAssets:p.releases[0].assets.length, assetsOk:dls.length===names.length && dls.every((h,i)=>h.startsWith('https://github.com/Womanyi/Womanyi.github.io/releases/download/v1.2.0/') && h.endsWith('/'+names[i])), history:modal.querySelectorAll('.pd-hist').length, expectedHistory:p.releaseCount, historyLinks:modal.querySelectorAll('.pd-hist a').length, gallery:modal.querySelectorAll('.gal-item').length, expectedGallery:p.gallery.length, highlights:modal.querySelectorAll('.pd-highlights li').length, notice:((modal.querySelector('.pd-notice')||{}).textContent||'').length, downloadTitle:(modal.querySelector('#pd-downloads h3')||{}).textContent||'', metaText:Array.from(modal.querySelectorAll('.pd-meta__item')).map(e=>e.textContent).join('|'), privateRepoLinks:modal.querySelectorAll('a[href*="Tomato-book-Windows"], a[href*="Tomato-book-Android"]').length, direct:modal.querySelectorAll('a[href*="releases/download/"]').length }); document.dispatchEvent(new KeyboardEvent('keydown',{key:'Escape',bubbles:true})); await sleep(80); } return out; })()`);
+    const privateProjects = await evalJS(`(async()=>{ const out=[]; const sleep=ms=>new Promise(r=>setTimeout(r,ms)); for(const p of window.CY_HOME_DATA.privateProjects){ const btn=document.querySelector('#privateGrid [data-detail="'+p.id+'"]'); if(!btn){ out.push({id:p.id,missing:true}); continue; } btn.click(); await sleep(100); const modal=document.querySelector('#projectModal'); const dls=Array.from(modal.querySelectorAll('.dl-item__btn')).map(a=>a.getAttribute('href')); const names=p.releases[0].assets.map(a=>a.name); out.push({ id:p.id, open:modal.classList.contains('is-open'), title:(document.querySelector('#modalTitle')||{}).textContent||'', assets:dls, expectedAssets:p.releases[0].assets.length, assetsOk:dls.length===names.length && dls.every((h,i)=>h.startsWith('https://github.com/Womanyi/Womanyi.github.io/releases/download/v1.5.0/') && h.endsWith('/'+names[i])), history:modal.querySelectorAll('.pd-hist').length, expectedHistory:p.releaseCount, historyLinks:modal.querySelectorAll('.pd-hist a').length, gallery:modal.querySelectorAll('.gal-item').length, expectedGallery:p.gallery.length, highlights:modal.querySelectorAll('.pd-highlights li').length, notice:((modal.querySelector('.pd-notice')||{}).textContent||'').length, downloadTitle:(modal.querySelector('#pd-downloads h3')||{}).textContent||'', metaText:Array.from(modal.querySelectorAll('.pd-meta__item')).map(e=>e.textContent).join('|'), privateRepoLinks:modal.querySelectorAll('a[href*="Tomato-book-Windows"], a[href*="Tomato-book-Android"]').length, direct:modal.querySelectorAll('a[href*="releases/download/"]').length }); document.dispatchEvent(new KeyboardEvent('keydown',{key:'Escape',bubbles:true})); await sleep(80); } return out; })()`);
     for (const p of privateProjects) {
       const ok = !p.missing && p.open && /番茄书阁/.test(p.title) && p.assets.length === p.expectedAssets && p.assetsOk && p.direct >= p.expectedAssets && p.history === p.expectedHistory && p.historyLinks === 0 && p.privateRepoLinks === 0 && p.gallery === p.expectedGallery && p.highlights >= 5 && p.notice > 10 && p.downloadTitle.includes('下载最新版') && p.metaText.includes('仓库状态') && p.metaText.includes('私有仓库（源码不公开）');
       check(`私有项目 ${p.id}：弹层 / 本站 Release 直链 ${p.expectedAssets} / 版本 ${p.expectedHistory} / 无私有仓库链接`, ok, ok ? p.title : JSON.stringify(p));
@@ -262,14 +262,14 @@ async function main() {
     console.log('\n[4] 更新日志与本站日志');
     await click('#feedMore'); await sleep(400);
     let feed = await evalJS(`({ n: document.querySelectorAll('#feedList .feed-item').length, expanded: document.querySelector('#feedMore').getAttribute('aria-expanded'), hidden: document.querySelector('#feedMore').hidden })`);
-    check('展开全部 27 条', feed.n === 27 && feed.expanded === 'true', JSON.stringify(feed));
+    check('展开全部 28 条', feed.n === 28 && feed.expanded === 'true', JSON.stringify(feed));
     await click('[data-feed-proj="githubup"]'); await sleep(400);
     feed = await evalJS(`({ n: document.querySelectorAll('#feedList .feed-item').length, hidden: document.querySelector('#feedMore').hidden, tags: Array.from(document.querySelectorAll('#feedList .feed-ver')).map(e=>e.textContent) })`);
     check('按 GithubUP 筛选显示 8 条且隐藏展开按钮', feed.n === 8 && feed.hidden === true, feed.tags.join(' '));
     await click('[data-feed-proj="all"]'); await sleep(400);
     await click('#tabSite'); await sleep(350);
     feed = await evalJS(`({ feedHidden: document.querySelector('#panelFeed').hidden, siteHidden: document.querySelector('#panelSite').hidden, log: document.querySelectorAll('#siteLogList .sitelog__item').length, ver: document.querySelector('.sitelog__ver').textContent })`);
-    check('切换到本站更新并显示 6 条（最新 v1.4.0）', feed.feedHidden && !feed.siteHidden && feed.log === 6 && feed.ver === 'v1.4.0', JSON.stringify(feed));
+    check('切换到本站更新并显示 7 条（最新 v1.5.0）', feed.feedHidden && !feed.siteHidden && feed.log === 7 && feed.ver === 'v1.5.0', JSON.stringify(feed));
     await click('#tabFeed'); await sleep(300);
 
     console.log('\n[5] 主题切换与持久化');

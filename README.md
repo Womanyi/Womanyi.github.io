@@ -4,7 +4,7 @@
 
 - 在线访问：<https://womanyi.github.io/>
 - 作者：ManYi（LuLu） · <womanyi2023@outlook.com> · GitHub：[@Womanyi](https://github.com/Womanyi)
-- 当前版本：**v1.4.0**（2026-12-31）· 站点源码 GNU GPL-3.0-or-later
+- 当前版本：**v1.5.0**（2027-01-02）· 站点源码 GNU GPL-3.0-or-later
 
 ![首页截图](docs/screenshot-home.png)
 
@@ -18,9 +18,9 @@
 | --- | --- |
 | 首屏 | 自我介绍、GitHub 链接、作品数量、昔涟壁纸（来自 CyreneChatAndroid 仓库内置图库） |
 | 关于 | 头像、联系方式、几段平实的自述 |
-| 公开项目 | 10 个开源项目（含新增的 PinkNote Pro、DesktopUPsetting · 星启、AppCertBlocker），可按 Android / Windows / DSH 插件筛选；卡片直接下载主文件，点标题或图片看详情 |
-| 私有项目 | 番茄书阁 Windows 版 v2.97.0、Android 版 v3.38.0：源码在私有仓库，最新安装包已公开上传到本站 Release，可直接下载 |
-| 更新记录 | 公开项目的 27 条 GitHub Release 时间轴（按项目筛选、展开全部）+ 本站更新日志 |
+| 公开项目 | 10 个开源项目（CyreneChatAndroid、PinkNote Pro、GithubUP、DesktopUPsetting · 星启、AppCertBlocker、涟音 BiliDown、涟舟 FTP、SetupForge、Dsh-Retry、系统提示词编辑器），可按 Android / Windows / DSH 插件筛选；卡片直接下载主文件，点标题或图片看详情 |
+| 私有项目 | 番茄书阁 Windows 版 v2.99.0、Android 版 v3.41.0：源码在私有仓库，最新安装包已公开上传到本站 Release v1.5.0，可直接下载 |
+| 更新记录 | 公开项目的 28 条 GitHub Release 时间轴（按项目筛选、展开全部）+ 本站更新日志 |
 | 联系 | 邮箱、复制邮箱、GitHub |
 | 详情弹层 | 项目说明、主要功能、截图与图片（灯箱可放大）、最新版本的完整文件列表与直链下载、历史版本 |
 | 法务页面 | `terms.html` 用户协议、`disclaimer.html` 免责声明、`licenses.html` 开源许可与第三方声明、`404.html` |
@@ -28,9 +28,11 @@
 所有下载按钮都是真实文件直链：
 
 - 公开项目：`https://github.com/Womanyi/<仓库>/releases/download/<标签>/<文件名>`
-- 番茄书阁：`https://github.com/Womanyi/Womanyi.github.io/releases/download/v1.2.0/<文件名>`
+- 番茄书阁：`https://github.com/Womanyi/Womanyi.github.io/releases/download/v1.5.0/<文件名>`
 
 ## 关于 v1.3.x 的改动
+
+v1.5.0：同步新年更新。PinkNote Pro 更新到 1.1.0（所见即所得预览编辑、只读源码视图、自动标题识别，截图换为 v1.1.0）；番茄书阁 Windows 2.99.0 / Android 3.41.0 新安装包公开上传到本站 Release v1.5.0，直链与历史版本同步；公开数据刷新为 10 个项目 / 28 条 Release / 81 个附件。
 
 v1.4.0：公开项目增加到 10 个，新增 PinkNote Pro（Android 离线 Markdown 笔记）、DesktopUPsetting · 星启（Windows 开机自启动管家）、AppCertBlocker（Windows 应用与证书黑名单管理器），Chatsuper（昔涟）同步到 14.8；首页数量、筛选计数与开源许可表格同步更新。
 

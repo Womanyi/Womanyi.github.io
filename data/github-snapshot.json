@@ -1,5 +1,5 @@
 {
-  "syncedAt": "2026-12-31T14:03:09.520Z",
+  "syncedAt": "2027-01-01T23:58:02.654Z",
   "owner": "Womanyi",
   "profile": {
     "login": "Womanyi",
@@ -22,7 +22,7 @@
       "topics": [],
       "archived": false,
       "fork": false,
-      "sizeKB": 39089,
+      "sizeKB": 39109,
       "createdAt": "2026-12-27T06:13:22Z",
       "updatedAt": "2026-12-27T06:20:44Z",
       "pushedAt": "2026-12-31T13:18:03Z",
@@ -39,7 +39,7 @@
               "name": "DeepSeekxCyrene-14.8.apk",
               "size": 41646337,
               "contentType": "application/vnd.android.package-archive",
-              "downloadCount": 2,
+              "downloadCount": 3,
               "updatedAt": "2026-12-31T13:18:20Z",
               "url": "https://github.com/Womanyi/CyreneChatAndroid/releases/download/v14.8/DeepSeekxCyrene-14.8.apk"
             }
@@ -80,11 +80,37 @@
       "topics": [],
       "archived": false,
       "fork": false,
-      "sizeKB": 14377,
+      "sizeKB": 20057,
       "createdAt": "2026-12-31T12:20:04Z",
       "updatedAt": "2026-12-31T12:24:48Z",
-      "pushedAt": "2026-12-31T12:41:51Z",
+      "pushedAt": "2026-12-31T14:35:46Z",
       "releases": [
+        {
+          "tag": "v1.1.0",
+          "name": "PinkNote Pro v1.1.0 · 所见即所得预览编辑与自动源码识别",
+          "body": "## PinkNote Pro v1.1.0（2026-12-31）\n\n删除独立编辑模式，打开笔记即所见即所得预览编辑 · 微涟 M3 · 完全离线 · GPL-3.0 · 作者 ManYi（LuLu）\n\n### 本版更新\n\n**删掉编辑页面，预览直接编辑**\n- 移除源码 EditText、Markwon 编辑高亮、编辑/预览双模式与旧编辑工具栏；顶栏统一为 返回｜状态｜[预览 | 源码]｜保存｜更多；返回键直接保存退出\n- 预览内直接点按段落、H1–H3、引用、无序/有序列表、任务列表、表格单元格改字；回车拆段、空段退格、任务复选框可勾选\n- 选中文字后通过工具栏或选区格式条套用：加粗 / 斜体 / 删除线 / 行内代码；H1/H2/H3/正文再次点击同级取消；引用、列表、分割线、链接、图片、贴纸、公式、代码块、表格、附件工具全部作用于当前块/光标\n- 公式块、代码块点按弹出原编辑面板并回填内容，确认后原位替换（不再整篇刷新）\n- 表格保留点单元格编辑与 ＋行/＋列/－行/－列/删表，实时回写 GFM 并保留列对齐\n- 保真序列化：未修改块保留原始 Markdown；只序列化被修改的块；远程图片离线占位可在改动同段后还原；键入 `* _ ` [ ] $` 等正确转义\n- 旧版富文本笔记打开时自动转换为 Markdown\n\n**只读源码自动识别**\n- 顶栏「预览 | 源码」一键切换；源码由当前内容自动生成，原样保留 `#`、`**`、代码围栏、表格管道符、`$$…$$` 等全部字符，等宽行级着色\n- 可长按选择或点「复制源码」；切回预览不重新加载，编辑后实时刷新\n\n**标题逻辑优化**\n- 标题栏独立，正文 H1 不再在页头重复渲染（PDF/打印仍保留标题）\n- 标题为空时自动识别显示标题：优先正文第一个 H1（跳过代码块内 `#` 注释），没有 H1 则取第一行正文，最长 24 字\n- 首次添加 H1（工具栏或直接输入）时自动回填标题栏；已有/手填标题不会被覆盖\n\n**保存、撤销与其他**\n- 预览输入即时回传 Markdown，1 秒防抖自动保存；保存徽标与状态文字保留；撤销/重做改为全文快照（80 步，连续输入合并），原子块替换可撤销\n- 「更多」新增「附件管理（N）」：查看、添加、插入引用、重命名、分享、移除\n- 移除 Markwon / commonmark 依赖，APK 体积减小约 86KB；清理旧源码编辑代码；版本号 1.1.0（versionCode 3）\n\n### 附件\n\n- `PinkNotePro-v1.1.0.apk`（**6,033,184 字节**，versionCode 3 / versionName 1.1.0，minSdk 25 / targetSdk 34，RSA 4096 签名，证书与 v1.0.x 相同可直接覆盖安装）\n- `SHA256.txt`：`46ec0f30fb4164c8098aafa0d2fecbcc64a3161c0426460fc87e33f74b66fe5e`\n\n### 测试\n\n- 无头 Edge/Chromium 自动化回归 `tools/editor-web-test.js`：**53 项全部通过**（直接输入、回车拆段、加粗/斜体/删除线/行内代码、标题内加粗与取消、标题切换、引用与三种列表、任务勾选、表格改字/加减行列/删表、插入图片/公式/任务/表格、替换代码块/公式块、原子块点击回传、外链/附件/复制、特殊字符转义、远程图片保留）\n- JVM 单测 **39 个用例全部通过**（新增自动标题/H1 识别/空标题回退 3 例）；预览基础脚本自测 17 项通过\n- MuMu 模拟器 Android 12 实测（debug + release 冒烟）：新建空笔记点按输入 `Hello` → 点 H1 变 `# Hello` 且标题栏自动回填 `Hello`；源码视图原样显示 `# Hello`；插入表格后点单元格输入 `A1` 回写 GFM；点代码块弹「编辑代码块」回填 `val x = 1`，更新为 `val x = 1XYZ` 原位替换保存；点公式块弹「编辑公式」回填 `E=mc^2`；普通段选区加粗 `**段落**`、H1 内加粗 `# **Hel**lo`；撤销/重做往返正常；release 包真实触摸输入 `Z` 后源码同步并自动保存，logcat 无崩溃\n- 未重测项如实说明：PDF/.md 导出 UI 流程、局域网分享、附件/备份完整 UI、深色主题与旧版 Android 真机未在 v1.1.0 逐项复测；详见仓库 [docs/测试报告.md](https://github.com/Womanyi/PinkNote-Pro/blob/main/docs/测试报告.md) 第八章\n\n**仓库**：https://github.com/Womanyi/PinkNote-Pro · **作者**：ManYi（LuLu）· womanyi2023@outlook.com",
+          "publishedAt": "2026-12-31T14:35:46Z",
+          "prerelease": false,
+          "htmlUrl": "https://github.com/Womanyi/PinkNote-Pro/releases/tag/v1.1.0",
+          "assets": [
+            {
+              "name": "PinkNotePro-v1.1.0.apk",
+              "size": 6033184,
+              "contentType": "application/vnd.android.package-archive",
+              "downloadCount": 1,
+              "updatedAt": "2026-12-31T14:36:05Z",
+              "url": "https://github.com/Womanyi/PinkNote-Pro/releases/download/v1.1.0/PinkNotePro-v1.1.0.apk"
+            },
+            {
+              "name": "SHA256.txt",
+              "size": 90,
+              "contentType": "application/octet-stream",
+              "downloadCount": 1,
+              "updatedAt": "2026-12-31T14:36:07Z",
+              "url": "https://github.com/Womanyi/PinkNote-Pro/releases/download/v1.1.0/SHA256.txt"
+            }
+          ]
+        },
         {
           "tag": "v1.0.1",
           "name": "PinkNote Pro v1.0.1 · 界面统一与交互优化",
@@ -97,7 +123,7 @@
               "name": "PinkNotePro-v1.0.1.apk",
               "size": 6120478,
               "contentType": "application/vnd.android.package-archive",
-              "downloadCount": 1,
+              "downloadCount": 3,
               "updatedAt": "2026-12-31T12:41:56Z",
               "url": "https://github.com/Womanyi/PinkNote-Pro/releases/download/v1.0.1/PinkNotePro-v1.0.1.apk"
             },
@@ -105,7 +131,7 @@
               "name": "SHA256.txt",
               "size": 90,
               "contentType": "application/octet-stream",
-              "downloadCount": 1,
+              "downloadCount": 2,
               "updatedAt": "2026-12-31T12:41:57Z",
               "url": "https://github.com/Womanyi/PinkNote-Pro/releases/download/v1.0.1/SHA256.txt"
             }
@@ -171,7 +197,7 @@
               "name": "Dsh-GitHub-UP-0.8.0-standalone-plugin.zip",
               "size": 190527036,
               "contentType": "application/octet-stream",
-              "downloadCount": 2,
+              "downloadCount": 3,
               "updatedAt": "2026-12-28T15:42:03Z",
               "url": "https://github.com/Womanyi/GithubUP/releases/download/v0.8.0/Dsh-GitHub-UP-0.8.0-standalone-plugin.zip"
             },
@@ -179,7 +205,7 @@
               "name": "GithubUP-0.8.0-win-x64-fdd-portable.7z",
               "size": 97214180,
               "contentType": "application/octet-stream",
-              "downloadCount": 2,
+              "downloadCount": 3,
               "updatedAt": "2026-12-27T22:47:27Z",
               "url": "https://github.com/Womanyi/GithubUP/releases/download/v0.8.0/GithubUP-0.8.0-win-x64-fdd-portable.7z"
             },
@@ -187,7 +213,7 @@
               "name": "GithubUP-0.8.0-win-x64-fdd-setup.exe",
               "size": 100851789,
               "contentType": "application/octet-stream",
-              "downloadCount": 2,
+              "downloadCount": 3,
               "updatedAt": "2026-12-27T22:46:09Z",
               "url": "https://github.com/Womanyi/GithubUP/releases/download/v0.8.0/GithubUP-0.8.0-win-x64-fdd-setup.exe"
             }
@@ -409,7 +435,7 @@
               "name": "DesktopUPsetting-Portable-1.1.0.7z",
               "size": 314318,
               "contentType": "application/octet-stream",
-              "downloadCount": 1,
+              "downloadCount": 2,
               "updatedAt": "2026-12-31T13:04:05Z",
               "url": "https://github.com/Womanyi/DesktopUPsetting/releases/download/v1.1.0/DesktopUPsetting-Portable-1.1.0.7z"
             },
@@ -417,7 +443,7 @@
               "name": "DesktopUPsetting-Setup-1.1.0.exe",
               "size": 2474378,
               "contentType": "application/octet-stream",
-              "downloadCount": 1,
+              "downloadCount": 2,
               "updatedAt": "2026-12-31T13:04:01Z",
               "url": "https://github.com/Womanyi/DesktopUPsetting/releases/download/v1.1.0/DesktopUPsetting-Setup-1.1.0.exe"
             },
@@ -425,7 +451,7 @@
               "name": "DesktopUPsetting-Setup-Lite-1.1.0.exe",
               "size": 2260987,
               "contentType": "application/octet-stream",
-              "downloadCount": 1,
+              "downloadCount": 2,
               "updatedAt": "2026-12-31T13:04:04Z",
               "url": "https://github.com/Womanyi/DesktopUPsetting/releases/download/v1.1.0/DesktopUPsetting-Setup-Lite-1.1.0.exe"
             },
@@ -433,7 +459,7 @@
               "name": "SHA256SUMS.txt",
               "size": 307,
               "contentType": "application/octet-stream",
-              "downloadCount": 1,
+              "downloadCount": 2,
               "updatedAt": "2026-12-31T13:04:06Z",
               "url": "https://github.com/Womanyi/DesktopUPsetting/releases/download/v1.1.0/SHA256SUMS.txt"
             }
@@ -515,7 +541,7 @@
               "name": "AppCertBlocker-1.0.5-single-win-x64.exe",
               "size": 251904,
               "contentType": "application/octet-stream",
-              "downloadCount": 1,
+              "downloadCount": 2,
               "updatedAt": "2026-12-31T12:01:41Z",
               "url": "https://github.com/Womanyi/AppCertBlocker/releases/download/v1.0.5/AppCertBlocker-1.0.5-single-win-x64.exe"
             },
@@ -523,7 +549,7 @@
               "name": "AppCertBlocker-1.0.5-win-x64-portable.7z",
               "size": 107816,
               "contentType": "application/octet-stream",
-              "downloadCount": 1,
+              "downloadCount": 2,
               "updatedAt": "2026-12-31T12:01:42Z",
               "url": "https://github.com/Womanyi/AppCertBlocker/releases/download/v1.0.5/AppCertBlocker-1.0.5-win-x64-portable.7z"
             },
@@ -531,7 +557,7 @@
               "name": "AppCertBlocker-Setup-1.0.5.exe",
               "size": 1952448,
               "contentType": "application/octet-stream",
-              "downloadCount": 1,
+              "downloadCount": 2,
               "updatedAt": "2026-12-31T12:01:40Z",
               "url": "https://github.com/Womanyi/AppCertBlocker/releases/download/v1.0.5/AppCertBlocker-Setup-1.0.5.exe"
             },
@@ -539,7 +565,7 @@
               "name": "SHA256SUMS.txt",
               "size": 310,
               "contentType": "application/octet-stream",
-              "downloadCount": 1,
+              "downloadCount": 2,
               "updatedAt": "2026-12-31T12:01:43Z",
               "url": "https://github.com/Womanyi/AppCertBlocker/releases/download/v1.0.5/SHA256SUMS.txt"
             }
@@ -789,7 +815,7 @@
               "name": "LianyinBiliDown-1.2.1-android-universal.apk",
               "size": 45504513,
               "contentType": "application/vnd.android.package-archive",
-              "downloadCount": 3,
+              "downloadCount": 7,
               "updatedAt": "2026-12-27T09:57:01Z",
               "url": "https://github.com/Womanyi/BiliBilidownload-YIMAN/releases/download/v1.3.0-1.2.1/LianyinBiliDown-1.2.1-android-universal.apk"
             },
@@ -797,7 +823,7 @@
               "name": "LianyinBiliDown-1.3.0-Setup-x64.exe",
               "size": 53070164,
               "contentType": "application/octet-stream",
-              "downloadCount": 6,
+              "downloadCount": 7,
               "updatedAt": "2026-12-27T09:56:48Z",
               "url": "https://github.com/Womanyi/BiliBilidownload-YIMAN/releases/download/v1.3.0-1.2.1/LianyinBiliDown-1.3.0-Setup-x64.exe"
             },
@@ -805,7 +831,7 @@
               "name": "LianyinBiliDown-1.3.0-win-x64.7z",
               "size": 49770249,
               "contentType": "application/octet-stream",
-              "downloadCount": 3,
+              "downloadCount": 4,
               "updatedAt": "2026-12-27T09:56:53Z",
               "url": "https://github.com/Womanyi/BiliBilidownload-YIMAN/releases/download/v1.3.0-1.2.1/LianyinBiliDown-1.3.0-win-x64.7z"
             },
@@ -813,7 +839,7 @@
               "name": "LianyinBiliDown-Docs-1.3.0-1.2.1.7z",
               "size": 35811,
               "contentType": "application/octet-stream",
-              "downloadCount": 4,
+              "downloadCount": 5,
               "updatedAt": "2026-12-27T09:57:02Z",
               "url": "https://github.com/Womanyi/BiliBilidownload-YIMAN/releases/download/v1.3.0-1.2.1/LianyinBiliDown-Docs-1.3.0-1.2.1.7z"
             },
@@ -821,7 +847,7 @@
               "name": "SHA256SUMS.txt",
               "size": 314,
               "contentType": "application/octet-stream",
-              "downloadCount": 3,
+              "downloadCount": 4,
               "updatedAt": "2026-12-27T09:57:03Z",
               "url": "https://github.com/Womanyi/BiliBilidownload-YIMAN/releases/download/v1.3.0-1.2.1/SHA256SUMS.txt"
             }
@@ -861,7 +887,7 @@
               "name": "LianzhouFTP-v1.0.3.apk",
               "size": 5068769,
               "contentType": "application/vnd.android.package-archive",
-              "downloadCount": 8,
+              "downloadCount": 9,
               "updatedAt": "2026-12-27T09:42:52Z",
               "url": "https://github.com/Womanyi/FPTBrowser/releases/download/v1.0.3/LianzhouFTP-v1.0.3.apk"
             }
@@ -901,7 +927,7 @@
               "name": "SetupForge_2.0.0_SelfContained.exe",
               "size": 121017970,
               "contentType": "application/octet-stream",
-              "downloadCount": 3,
+              "downloadCount": 4,
               "updatedAt": "2026-12-27T22:13:55Z",
               "url": "https://github.com/Womanyi/SetUPForge/releases/download/v2.0.0/SetupForge_2.0.0_SelfContained.exe"
             },
@@ -909,7 +935,7 @@
               "name": "SetupForge_2.0.0_Setup.exe",
               "size": 8677851,
               "contentType": "application/octet-stream",
-              "downloadCount": 3,
+              "downloadCount": 4,
               "updatedAt": "2026-12-27T22:11:54Z",
               "url": "https://github.com/Womanyi/SetUPForge/releases/download/v2.0.0/SetupForge_2.0.0_Setup.exe"
             },
@@ -917,7 +943,7 @@
               "name": "SetupForge_2.0.0_SingleFile.exe",
               "size": 46129778,
               "contentType": "application/octet-stream",
-              "downloadCount": 4,
+              "downloadCount": 5,
               "updatedAt": "2026-12-27T22:12:06Z",
               "url": "https://github.com/Womanyi/SetUPForge/releases/download/v2.0.0/SetupForge_2.0.0_SingleFile.exe"
             },
@@ -925,7 +951,7 @@
               "name": "SetupForge_2.0.0_Standard.exe",
               "size": 46137970,
               "contentType": "application/octet-stream",
-              "downloadCount": 3,
+              "downloadCount": 4,
               "updatedAt": "2026-12-27T22:12:00Z",
               "url": "https://github.com/Womanyi/SetUPForge/releases/download/v2.0.0/SetupForge_2.0.0_Standard.exe"
             }
@@ -965,7 +991,7 @@
               "name": "Dsh-Retry-1.1.1.7z",
               "size": 64186,
               "contentType": "application/octet-stream",
-              "downloadCount": 4,
+              "downloadCount": 5,
               "updatedAt": "2026-12-28T22:12:37Z",
               "url": "https://github.com/Womanyi/Dsh-Retry/releases/download/v1.1.1/Dsh-Retry-1.1.1.7z"
             },
@@ -973,7 +999,7 @@
               "name": "dsh-retry-1.1.1.tgz",
               "size": 33021,
               "contentType": "application/octet-stream",
-              "downloadCount": 3,
+              "downloadCount": 4,
               "updatedAt": "2026-12-28T22:12:38Z",
               "url": "https://github.com/Womanyi/Dsh-Retry/releases/download/v1.1.1/dsh-retry-1.1.1.tgz"
             },
@@ -981,7 +1007,7 @@
               "name": "SHA256SUMS.txt",
               "size": 173,
               "contentType": "application/octet-stream",
-              "downloadCount": 3,
+              "downloadCount": 4,
               "updatedAt": "2026-12-28T22:12:39Z",
               "url": "https://github.com/Womanyi/Dsh-Retry/releases/download/v1.1.1/SHA256SUMS.txt"
             }
@@ -1093,7 +1119,7 @@
               "name": "dsh-prompt-editor-1.0.1.7z",
               "size": 13238,
               "contentType": "application/octet-stream",
-              "downloadCount": 4,
+              "downloadCount": 5,
               "updatedAt": "2026-12-27T14:45:30Z",
               "url": "https://github.com/Womanyi/dsh-prompts-fix/releases/download/v1.0.1/dsh-prompt-editor-1.0.1.7z"
             },
@@ -1101,7 +1127,7 @@
               "name": "dsh-prompt-editor-1.0.1.tgz",
               "size": 15174,
               "contentType": "application/octet-stream",
-              "downloadCount": 4,
+              "downloadCount": 5,
               "updatedAt": "2026-12-27T14:45:28Z",
               "url": "https://github.com/Womanyi/dsh-prompts-fix/releases/download/v1.0.1/dsh-prompt-editor-1.0.1.tgz"
             },
@@ -1109,7 +1135,7 @@
               "name": "dsh-prompt-editor-1.0.1.zip",
               "size": 19966,
               "contentType": "application/octet-stream",
-              "downloadCount": 6,
+              "downloadCount": 7,
               "updatedAt": "2026-12-27T14:45:29Z",
               "url": "https://github.com/Womanyi/dsh-prompts-fix/releases/download/v1.0.1/dsh-prompt-editor-1.0.1.zip"
             },
@@ -1117,7 +1143,7 @@
               "name": "INSTALL.md",
               "size": 2462,
               "contentType": "application/octet-stream",
-              "downloadCount": 3,
+              "downloadCount": 4,
               "updatedAt": "2026-12-27T14:45:32Z",
               "url": "https://github.com/Womanyi/dsh-prompts-fix/releases/download/v1.0.1/INSTALL.md"
             },
@@ -1125,7 +1151,7 @@
               "name": "SHA256SUMS.txt",
               "size": 329,
               "contentType": "application/octet-stream",
-              "downloadCount": 4,
+              "downloadCount": 5,
               "updatedAt": "2026-12-27T14:45:31Z",
               "url": "https://github.com/Womanyi/dsh-prompts-fix/releases/download/v1.0.1/SHA256SUMS.txt"
             }
@@ -1136,8 +1162,8 @@
   ],
   "totals": {
     "repos": 10,
-    "releases": 27,
-    "assets": 79,
+    "releases": 28,
+    "assets": 81,
     "languages": [
       "Kotlin",
       "C#",

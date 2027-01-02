@@ -1,4 +1,4 @@
-/* 涟光集 Cyrene Home · 数据由 scripts/build-data.mjs 生成（GitHub 快照 2026-12-31T14:03:09.520Z），请勿手改 */
+/* 涟光集 Cyrene Home · 数据由 scripts/build-data.mjs 生成（GitHub 快照 2027-01-01T23:58:02.654Z），请勿手改 */
 window.CY_HOME_DATA = {
   "site": {
     "name": "涟光集",
@@ -7,8 +7,8 @@ window.CY_HOME_DATA = {
     "tagline": "自己用得上的小工具。",
     "description": "ManYi（LuLu）的个人站点：Android、Windows 应用和 DSH 插件，包含 10 个开源项目和 2 个私有项目。",
     "url": "https://womanyi.github.io/",
-    "version": "v1.4.0",
-    "updated": "2026-12-31",
+    "version": "v1.5.0",
+    "updated": "2027-01-02",
     "keywords": "ManYi, LuLu, Womanyi, 涟光集, Cyrene Home, 昔涟主题, 个人主页, 作品集, GithubUP, 涟音 BiliDown, 涟舟 FTP, SetupForge, Dsh-Retry, Chatsuper",
     "author": {
       "name": "ManYi（LuLu）",
@@ -24,16 +24,16 @@ window.CY_HOME_DATA = {
       "独立开发者"
     ]
   },
-  "generatedAt": "2026-12-31T14:08:54.679Z",
-  "snapshotAt": "2026-12-31T14:03:09.520Z",
+  "generatedAt": "2027-01-02T00:05:19.222Z",
+  "snapshotAt": "2027-01-01T23:58:02.654Z",
   "totals": {
     "repos": 10,
-    "releases": 27,
-    "assets": 79,
+    "releases": 28,
+    "assets": 81,
     "platforms": 3,
     "stars": 1,
     "privateRepos": 2,
-    "privateReleases": 9,
+    "privateReleases": 15,
     "totalWorks": 12
   },
   "projects": [
@@ -164,8 +164,8 @@ window.CY_HOME_DATA = {
       "badge": "Android",
       "accent": "#f08ab5",
       "accent2": "#b79cff",
-      "tagline": "离线优先的 Markdown 笔记应用。",
-      "summary": "微涟 M3 设计的 Android 笔记应用：支持 Markdown 编辑与实时高亮、离线预览（表格、公式、代码高亮）、PDF / Markdown 导出、附件与局域网分享。所有渲染资源内置，全程离线可用。",
+      "tagline": "所见即所得的离线 Markdown 笔记应用。",
+      "summary": "微涟 M3 设计的 Android 笔记应用：打开笔记即进入可编辑预览，支持 Markdown 所见即所得、只读源码视图、离线预览（表格、公式、代码高亮）、PDF / Markdown 导出与局域网分享。",
       "tags": [
         "Kotlin",
         "Android 7.1+",
@@ -177,46 +177,46 @@ window.CY_HOME_DATA = {
       ],
       "layout": "normal",
       "primaryAsset": "\\.apk$",
-      "cover": "assets/img/pinknote/home-v101.webp",
-      "coverAlt": "PinkNote Pro 首页：粉紫渐变标题与笔记列表",
+      "cover": "assets/img/pinknote/v110-autotitle-h1.webp",
+      "coverAlt": "PinkNote Pro 1.1.0 预览编辑界面截图",
       "coverMode": "phone",
       "highlights": [
-        "Markdown 编辑与实时语法高亮，离线预览支持表格、KaTeX 公式与代码高亮",
-        "选中文字即可套用标题、加粗等格式，预览中也能直接改表格",
-        "支持导出单篇 Markdown / A4 PDF，以及全部笔记打包 zip / txt",
-        "附件、贴纸、回收站、文件夹与本地完整备份",
-        "微涟 M3 界面，浅色 / 暮色双主题，完全离线、零收集"
+        "所见即所得：在预览里直接点段落、标题、列表与表格改字",
+        "选中文字即可加粗、斜体、删除线或套用标题；公式、代码块点按编辑",
+        "只读源码视图一键切换，自动生成 Markdown 并可复制",
+        "离线预览支持表格、KaTeX 公式与代码高亮；可导出 Markdown / PDF / zip / txt",
+        "附件、贴纸、回收站、本地完整备份与局域网分享"
       ],
-      "notice": "约 5.84 MB，Android 7.1+，通用 APK，不含 native so。完全离线，无统计或广告 SDK。",
+      "notice": "约 5.8 MB，Android 7.1+，通用 APK，不含 native so。完全离线，无统计或广告 SDK。",
       "assetHints": {
-        ".apk": "Android 通用 APK（约 5.84 MB，Android 7.1+）",
+        ".apk": "Android 通用 APK（约 5.8 MB，Android 7.1+）",
         "SHA256": "APK 的 SHA-256 校验值"
       },
       "galleryNote": "以下为 Android 真实界面截图，来自仓库 main 分支。",
       "gallery": [
         {
-          "src": "assets/img/pinknote/home-v101.webp",
-          "caption": "首页",
+          "src": "assets/img/pinknote/v110-autotitle-h1.webp",
+          "caption": "预览编辑与标题识别",
           "kind": "phone"
         },
         {
-          "src": "assets/img/pinknote/editor-v101.webp",
-          "caption": "Markdown 编辑器",
+          "src": "assets/img/pinknote/v110-table-cell-typed.webp",
+          "caption": "表格直接编辑",
           "kind": "phone"
         },
         {
-          "src": "assets/img/pinknote/editor-toolbar-collapsed.webp",
-          "caption": "折叠工具栏",
+          "src": "assets/img/pinknote/v110-source-hello.webp",
+          "caption": "只读源码视图",
           "kind": "phone"
         },
         {
-          "src": "assets/img/pinknote/table-sheet-v101.webp",
-          "caption": "添加表格",
+          "src": "assets/img/pinknote/v110-code-edit-sheet.webp",
+          "caption": "代码块编辑",
           "kind": "phone"
         },
         {
-          "src": "assets/img/pinknote/preview-selection.webp",
-          "caption": "预览与选区格式条",
+          "src": "assets/img/pinknote/v110-formula-edit-sheet.webp",
+          "caption": "公式编辑",
           "kind": "phone"
         }
       ],
@@ -228,13 +228,39 @@ window.CY_HOME_DATA = {
       "stars": 0,
       "forks": 0,
       "createdAt": "2026-12-31T12:20:04Z",
-      "pushedAt": "2026-12-31T12:41:51Z",
+      "pushedAt": "2026-12-31T14:35:46Z",
       "repoDesc": "Created by GithubUP",
-      "latestTag": "v1.0.1",
-      "latestAt": "2026-12-31T12:41:52Z",
-      "latestName": "PinkNote Pro v1.0.1 · 界面统一与交互优化",
-      "releaseCount": 2,
+      "latestTag": "v1.1.0",
+      "latestAt": "2026-12-31T14:35:46Z",
+      "latestName": "PinkNote Pro v1.1.0 · 所见即所得预览编辑与自动源码识别",
+      "releaseCount": 3,
       "releases": [
+        {
+          "tag": "v1.1.0",
+          "name": "PinkNote Pro v1.1.0 · 所见即所得预览编辑与自动源码识别",
+          "publishedAt": "2026-12-31T14:35:46Z",
+          "htmlUrl": "https://github.com/Womanyi/PinkNote-Pro/releases/tag/v1.1.0",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "PinkNotePro-v1.1.0.apk",
+              "size": 6033184,
+              "url": "https://github.com/Womanyi/PinkNote-Pro/releases/download/v1.1.0/PinkNotePro-v1.1.0.apk"
+            },
+            {
+              "name": "SHA256.txt",
+              "size": 90,
+              "url": "https://github.com/Womanyi/PinkNote-Pro/releases/download/v1.1.0/SHA256.txt"
+            }
+          ],
+          "note": {
+            "title": "PinkNote Pro 1.1.0 · 所见即所得与自动源码识别",
+            "text": "删除独立编辑模式，打开笔记即进入可编辑预览；顶栏可切换只读源码视图，自动生成 Markdown 并支持复制；新增标题自动识别与公式 / 代码块点按编辑。",
+            "tags": [
+              "功能"
+            ]
+          }
+        },
         {
           "tag": "v1.0.1",
           "name": "PinkNote Pro v1.0.1 · 界面统一与交互优化",
@@ -1680,15 +1706,16 @@ window.CY_HOME_DATA = {
       "icon": "assets/img/concepts/icon-tomato.svg",
       "language": "C#",
       "license": "GPL-3.0",
-      "latestTag": "v2.97.0",
-      "latestAt": "2026-12-29T15:24:13Z",
-      "releaseCount": 5,
+      "latestTag": "v2.99.0",
+      "latestAt": "2027-01-01T23:53:08Z",
+      "releaseCount": 7,
       "highlights": [
         "支持搜索、推荐、详情、阅读、听书、下载与书架",
         "多 AI 音色与真人讲书，支持批量缓存",
         "支持划线、复制、段评 / 章评与续读",
         "SMTC 系统媒体控制、耳机媒体键与本地 TTS 朗读",
-        "支持高 DPI、托盘最小化与 Cookie 登录"
+        "支持高 DPI、托盘最小化与 Cookie 登录",
+        "v2.99.0：IPv4 优先 DNS、多主机多 IP 竞速与请求分层超时"
       ],
       "notice": "私有仓库，源码不公开；安装包公开在本站 Release。第三方学习研究工具，与番茄小说官方无关，请遵守法规与平台协议、支持正版。",
       "assetHints": {
@@ -1707,6 +1734,53 @@ window.CY_HOME_DATA = {
       ],
       "repoNote": "私有仓库，源代码不公开；安装包公开在本站 Releases。介绍整理自 README。",
       "releases": [
+        {
+          "tag": "v2.99.0",
+          "name": "番茄书阁 v2.99.0 (Windows)",
+          "publishedAt": "2027-01-01T23:53:08Z",
+          "htmlUrl": "",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "TomatoBook-WinForms-v2.99.0-installer.exe",
+              "size": 27807471,
+              "url": "https://github.com/Womanyi/Womanyi.github.io/releases/download/v1.5.0/TomatoBook-WinForms-v2.99.0-installer.exe"
+            },
+            {
+              "name": "TomatoBook-WinForms-v2.99.0-portable.7z",
+              "size": 25767060,
+              "url": "https://github.com/Womanyi/Womanyi.github.io/releases/download/v1.5.0/TomatoBook-WinForms-v2.99.0-portable.7z"
+            },
+            {
+              "name": "TomatoBook-WinForms-v2.99.0-runtime-check.exe",
+              "size": 27808999,
+              "url": "https://github.com/Womanyi/Womanyi.github.io/releases/download/v1.5.0/TomatoBook-WinForms-v2.99.0-runtime-check.exe"
+            },
+            {
+              "name": "TomatoBook-WinForms-v2.99.0-full-bundled.exe",
+              "size": 650306752,
+              "url": "https://github.com/Womanyi/Womanyi.github.io/releases/download/v1.5.0/TomatoBook-WinForms-v2.99.0-full-bundled.exe"
+            }
+          ],
+          "note": {
+            "title": "番茄书阁 v2.99.0 (Windows)",
+            "text": "",
+            "tags": []
+          }
+        },
+        {
+          "tag": "v2.98.0",
+          "name": "番茄书阁 v2.98.0 (Windows)",
+          "publishedAt": "2027-01-01T16:08:35Z",
+          "htmlUrl": "",
+          "prerelease": false,
+          "assets": [],
+          "note": {
+            "title": "番茄书阁 v2.98.0 (Windows)",
+            "text": "",
+            "tags": []
+          }
+        },
         {
           "tag": "v2.97.0",
           "name": "番茄书阁 v2.97.0 (Windows)",
@@ -1799,8 +1873,8 @@ window.CY_HOME_DATA = {
       "stars": 0,
       "forks": 0,
       "createdAt": "",
-      "pushedAt": "2026-12-29T15:24:13Z",
-      "latestName": "番茄书阁 v2.97.0 (Windows)"
+      "pushedAt": "2027-01-01T23:53:08Z",
+      "latestName": "番茄书阁 v2.99.0 (Windows)"
     },
     {
       "id": "tomato-android",
@@ -1830,15 +1904,16 @@ window.CY_HOME_DATA = {
       "icon": "assets/img/concepts/icon-tomato.svg",
       "language": "Kotlin",
       "license": "GPL-3.0",
-      "latestTag": "v3.38.0",
-      "latestAt": "2026-12-29T15:46:28Z",
-      "releaseCount": 4,
+      "latestTag": "v3.41.0",
+      "latestAt": "2027-01-01T23:34:17Z",
+      "releaseCount": 8,
       "highlights": [
         "推荐、搜索、排行榜与详情",
         "沉浸式阅读，支持段评、章评与图片回复",
         "多 AI 音色 / 真人讲书，耳机与通知栏控制",
         "整本或区间下载、断点续跑、TXT 导出",
-        "微涟 M3 多主题、毛玻璃效果与诊断日志"
+        "微涟 M3 多主题、毛玻璃效果与诊断日志",
+        "v3.41.0：IPv4 优先 DNS、跨运营商种子 IP 与多解析 IP 对冲竞速"
       ],
       "notice": "私有仓库，源码不公开；安装包公开在本站 Release。第三方学习研究工具，与番茄小说官方无关，请遵守法规与平台协议、支持正版。",
       "assetHints": {
@@ -1854,6 +1929,64 @@ window.CY_HOME_DATA = {
       ],
       "repoNote": "私有仓库，源代码不公开；安装包公开在本站 Releases。介绍整理自 README。",
       "releases": [
+        {
+          "tag": "v3.41.0",
+          "name": "v3.41.0 · 电信网络加载专项：IPv4 优先 DNS + 跨运营商种子 IP + 多解析 IP 对冲竞速",
+          "publishedAt": "2027-01-01T23:34:17Z",
+          "htmlUrl": "",
+          "prerelease": false,
+          "assets": [
+            {
+              "name": "FanqieShelf-3.41.0-android-universal.apk",
+              "size": 38270102,
+              "url": "https://github.com/Womanyi/Womanyi.github.io/releases/download/v1.5.0/FanqieShelf-3.41.0-android-universal.apk"
+            }
+          ],
+          "note": {
+            "title": "v3.41.0 · 电信网络加载专项：IPv4 优先 DNS + 跨运营商种子 IP + 多解析 IP 对冲竞速",
+            "text": "",
+            "tags": []
+          }
+        },
+        {
+          "tag": "v3.40.0",
+          "name": "v3.40.0 · 网络加载专项：多主机对冲竞速 + 详情并行 + 去除自加节流/全局熔断",
+          "publishedAt": "2027-01-01T23:15:59Z",
+          "htmlUrl": "",
+          "prerelease": false,
+          "assets": [],
+          "note": {
+            "title": "v3.40.0 · 网络加载专项：多主机对冲竞速 + 详情并行 + 去除自加节流/全局熔断",
+            "text": "",
+            "tags": []
+          }
+        },
+        {
+          "tag": "v3.39.1",
+          "name": "v3.39.1 · 番茄书阁 · 安卓实测修复与性能优化",
+          "publishedAt": "2027-01-01T15:53:22Z",
+          "htmlUrl": "",
+          "prerelease": false,
+          "assets": [],
+          "note": {
+            "title": "v3.39.1 · 番茄书阁 · 安卓实测修复与性能优化",
+            "text": "",
+            "tags": []
+          }
+        },
+        {
+          "tag": "v3.39.0",
+          "name": "v3.39.0 · 番茄书阁 · 加载失败修复与提速 / 退出登录仅删 Cookie / 登录态检测 / 导入已下载听书与小说",
+          "publishedAt": "2027-01-01T15:17:39Z",
+          "htmlUrl": "",
+          "prerelease": false,
+          "assets": [],
+          "note": {
+            "title": "v3.39.0 · 番茄书阁 · 加载失败修复与提速 / 退出登录仅删 Cookie / 登录态检测 / 导入已下载听书与小说",
+            "text": "",
+            "tags": []
+          }
+        },
         {
           "tag": "v3.38.0",
           "name": "v3.38.0 · AI 音色真正生效 / 纯听书 / 耳机控制 / 评论发图 / 搜索优化",
@@ -1918,11 +2051,26 @@ window.CY_HOME_DATA = {
       "stars": 0,
       "forks": 0,
       "createdAt": "",
-      "pushedAt": "2026-12-29T15:46:28Z",
-      "latestName": "v3.38.0 · AI 音色真正生效 / 纯听书 / 耳机控制 / 评论发图 / 搜索优化"
+      "pushedAt": "2027-01-01T23:34:17Z",
+      "latestName": "v3.41.0 · 电信网络加载专项：IPv4 优先 DNS + 跨运营商种子 IP + 多解析 IP 对冲竞速"
     }
   ],
   "feed": [
+    {
+      "projectId": "pinknote",
+      "projectName": "PinkNote Pro",
+      "accent": "#f08ab5",
+      "accent2": "#b79cff",
+      "tag": "v1.1.0",
+      "title": "PinkNote Pro 1.1.0 · 所见即所得与自动源码识别",
+      "text": "删除独立编辑模式，打开笔记即进入可编辑预览；顶栏可切换只读源码视图，自动生成 Markdown 并支持复制；新增标题自动识别与公式 / 代码块点按编辑。",
+      "tags": [
+        "功能"
+      ],
+      "publishedAt": "2026-12-31T14:35:46Z",
+      "htmlUrl": "https://github.com/Womanyi/PinkNote-Pro/releases/tag/v1.1.0",
+      "assetCount": 2
+    },
     {
       "projectId": "cyrenechat",
       "projectName": "Chatsuper（昔涟）",
@@ -2331,6 +2479,18 @@ window.CY_HOME_DATA = {
     }
   ],
   "siteChangelog": [
+    {
+      "version": "v1.5.0",
+      "date": "2027-01-02",
+      "title": "同步新年更新",
+      "text": "PinkNote Pro 更新到 1.1.0，番茄书阁 Windows / Android 更新到 2.99.0 / 3.41.0，新安装包已上传到本站 Release。",
+      "items": [
+        "PinkNote Pro 1.1.0：改为所见即所得预览编辑，新增只读源码视图与自动标题识别，替换为 v1.1.0 截图",
+        "番茄书阁 Windows 2.99.0 / Android 3.41.0：IPv4 优先 DNS、多线路竞速与网络加载优化，新版安装包公开直链下载",
+        "公开项目数据刷新为 10 个项目、28 条 Release、81 个附件",
+        "首页数量与更新记录同步更新"
+      ]
+    },
     {
       "version": "v1.4.0",
       "date": "2026-12-31",
